@@ -1,0 +1,6085 @@
+[
+  {
+    "batch": 0,
+    "sample_ids": [
+      "000038",
+      "000235"
+    ],
+    "asset": "batches_v2/batch_000.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 1,
+    "sample_ids": [
+      "000289",
+      "000376"
+    ],
+    "asset": "batches_v2/batch_001.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 2,
+    "sample_ids": [
+      "000524",
+      "000569"
+    ],
+    "asset": "batches_v2/batch_002.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 3,
+    "sample_ids": [
+      "000581",
+      "001314"
+    ],
+    "asset": "batches_v2/batch_003.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 4,
+    "sample_ids": [
+      "001571",
+      "001670"
+    ],
+    "asset": "batches_v2/batch_004.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 5,
+    "sample_ids": [
+      "001680",
+      "001968"
+    ],
+    "asset": "batches_v2/batch_005.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 6,
+    "sample_ids": [
+      "002183",
+      "002523"
+    ],
+    "asset": "batches_v2/batch_006.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 7,
+    "sample_ids": [
+      "002794",
+      "002879"
+    ],
+    "asset": "batches_v2/batch_007.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 8,
+    "sample_ids": [
+      "002930",
+      "003371"
+    ],
+    "asset": "batches_v2/batch_008.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 9,
+    "sample_ids": [
+      "003497",
+      "003541"
+    ],
+    "asset": "batches_v2/batch_009.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 10,
+    "sample_ids": [
+      "003559",
+      "003620"
+    ],
+    "asset": "batches_v2/batch_010.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 11,
+    "sample_ids": [
+      "003627",
+      "003672"
+    ],
+    "asset": "batches_v2/batch_011.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 12,
+    "sample_ids": [
+      "003887",
+      "003916"
+    ],
+    "asset": "batches_v2/batch_012.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 13,
+    "sample_ids": [
+      "004088",
+      "004127"
+    ],
+    "asset": "batches_v2/batch_013.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 14,
+    "sample_ids": [
+      "004166",
+      "004343"
+    ],
+    "asset": "batches_v2/batch_014.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 15,
+    "sample_ids": [
+      "004409",
+      "004424"
+    ],
+    "asset": "batches_v2/batch_015.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 16,
+    "sample_ids": [
+      "004479",
+      "004603"
+    ],
+    "asset": "batches_v2/batch_016.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 17,
+    "sample_ids": [
+      "004608",
+      "004621"
+    ],
+    "asset": "batches_v2/batch_017.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 18,
+    "sample_ids": [
+      "004742",
+      "004770"
+    ],
+    "asset": "batches_v2/batch_018.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 19,
+    "sample_ids": [
+      "004877",
+      "004987"
+    ],
+    "asset": "batches_v2/batch_019.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 20,
+    "sample_ids": [
+      "005134",
+      "005166"
+    ],
+    "asset": "batches_v2/batch_020.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 21,
+    "sample_ids": [
+      "005338",
+      "005717"
+    ],
+    "asset": "batches_v2/batch_021.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 22,
+    "sample_ids": [
+      "005731",
+      "005778"
+    ],
+    "asset": "batches_v2/batch_022.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 23,
+    "sample_ids": [
+      "005942",
+      "005959"
+    ],
+    "asset": "batches_v2/batch_023.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 24,
+    "sample_ids": [
+      "006022",
+      "006092"
+    ],
+    "asset": "batches_v2/batch_024.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 25,
+    "sample_ids": [
+      "006123",
+      "006166"
+    ],
+    "asset": "batches_v2/batch_025.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 26,
+    "sample_ids": [
+      "006234",
+      "006339"
+    ],
+    "asset": "batches_v2/batch_026.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 27,
+    "sample_ids": [
+      "006456",
+      "006483"
+    ],
+    "asset": "batches_v2/batch_027.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 28,
+    "sample_ids": [
+      "006644",
+      "006652"
+    ],
+    "asset": "batches_v2/batch_028.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 29,
+    "sample_ids": [
+      "006720",
+      "006783"
+    ],
+    "asset": "batches_v2/batch_029.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 30,
+    "sample_ids": [
+      "006785",
+      "006808"
+    ],
+    "asset": "batches_v2/batch_030.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 31,
+    "sample_ids": [
+      "006849",
+      "006963"
+    ],
+    "asset": "batches_v2/batch_031.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 32,
+    "sample_ids": [
+      "007024",
+      "007094"
+    ],
+    "asset": "batches_v2/batch_032.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 33,
+    "sample_ids": [
+      "007117",
+      "007129"
+    ],
+    "asset": "batches_v2/batch_033.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 34,
+    "sample_ids": [
+      "007138",
+      "007536"
+    ],
+    "asset": "batches_v2/batch_034.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 35,
+    "sample_ids": [
+      "007563",
+      "007593"
+    ],
+    "asset": "batches_v2/batch_035.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 36,
+    "sample_ids": [
+      "007613",
+      "007792"
+    ],
+    "asset": "batches_v2/batch_036.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 37,
+    "sample_ids": [
+      "007814",
+      "001022"
+    ],
+    "asset": "batches_v2/batch_037.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 38,
+    "sample_ids": [
+      "002255",
+      "002622"
+    ],
+    "asset": "batches_v2/batch_038.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 39,
+    "sample_ids": [
+      "002758",
+      "002935"
+    ],
+    "asset": "batches_v2/batch_039.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 40,
+    "sample_ids": [
+      "002975",
+      "003001"
+    ],
+    "asset": "batches_v2/batch_040.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 41,
+    "sample_ids": [
+      "003007",
+      "003026"
+    ],
+    "asset": "batches_v2/batch_041.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 42,
+    "sample_ids": [
+      "003824",
+      "003925"
+    ],
+    "asset": "batches_v2/batch_042.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 43,
+    "sample_ids": [
+      "004044",
+      "004049"
+    ],
+    "asset": "batches_v2/batch_043.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 44,
+    "sample_ids": [
+      "004130",
+      "004174"
+    ],
+    "asset": "batches_v2/batch_044.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 45,
+    "sample_ids": [
+      "004178",
+      "004182"
+    ],
+    "asset": "batches_v2/batch_045.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 46,
+    "sample_ids": [
+      "004199",
+      "004382"
+    ],
+    "asset": "batches_v2/batch_046.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 47,
+    "sample_ids": [
+      "004486",
+      "004557"
+    ],
+    "asset": "batches_v2/batch_047.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 48,
+    "sample_ids": [
+      "004595",
+      "004687"
+    ],
+    "asset": "batches_v2/batch_048.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 49,
+    "sample_ids": [
+      "004803",
+      "004808"
+    ],
+    "asset": "batches_v2/batch_049.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 50,
+    "sample_ids": [
+      "004828",
+      "004890"
+    ],
+    "asset": "batches_v2/batch_050.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 51,
+    "sample_ids": [
+      "004891",
+      "004970"
+    ],
+    "asset": "batches_v2/batch_051.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 52,
+    "sample_ids": [
+      "005168",
+      "005250"
+    ],
+    "asset": "batches_v2/batch_052.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 53,
+    "sample_ids": [
+      "005255",
+      "005269"
+    ],
+    "asset": "batches_v2/batch_053.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 54,
+    "sample_ids": [
+      "005324",
+      "005392"
+    ],
+    "asset": "batches_v2/batch_054.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 55,
+    "sample_ids": [
+      "005543",
+      "005563"
+    ],
+    "asset": "batches_v2/batch_055.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 56,
+    "sample_ids": [
+      "005566",
+      "005612"
+    ],
+    "asset": "batches_v2/batch_056.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 57,
+    "sample_ids": [
+      "005641",
+      "005960"
+    ],
+    "asset": "batches_v2/batch_057.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 58,
+    "sample_ids": [
+      "006168",
+      "006355"
+    ],
+    "asset": "batches_v2/batch_058.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 59,
+    "sample_ids": [
+      "006529",
+      "006873"
+    ],
+    "asset": "batches_v2/batch_059.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 60,
+    "sample_ids": [
+      "006953",
+      "006960"
+    ],
+    "asset": "batches_v2/batch_060.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 61,
+    "sample_ids": [
+      "007064",
+      "007470"
+    ],
+    "asset": "batches_v2/batch_061.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 62,
+    "sample_ids": [
+      "007675",
+      "000124"
+    ],
+    "asset": "batches_v2/batch_062.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 63,
+    "sample_ids": [
+      "000467",
+      "001269"
+    ],
+    "asset": "batches_v2/batch_063.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 64,
+    "sample_ids": [
+      "001327",
+      "001572"
+    ],
+    "asset": "batches_v2/batch_064.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 65,
+    "sample_ids": [
+      "002242",
+      "002403"
+    ],
+    "asset": "batches_v2/batch_065.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 66,
+    "sample_ids": [
+      "002430",
+      "002620"
+    ],
+    "asset": "batches_v2/batch_066.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 67,
+    "sample_ids": [
+      "002626",
+      "002663"
+    ],
+    "asset": "batches_v2/batch_067.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 68,
+    "sample_ids": [
+      "002665",
+      "004480"
+    ],
+    "asset": "batches_v2/batch_068.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 69,
+    "sample_ids": [
+      "004546",
+      "005494"
+    ],
+    "asset": "batches_v2/batch_069.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 70,
+    "sample_ids": [
+      "006128",
+      "006133"
+    ],
+    "asset": "batches_v2/batch_070.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 71,
+    "sample_ids": [
+      "006896",
+      "007085"
+    ],
+    "asset": "batches_v2/batch_071.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 72,
+    "sample_ids": [
+      "000091",
+      "000096"
+    ],
+    "asset": "batches_v2/batch_072.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 73,
+    "sample_ids": [
+      "000136",
+      "000341"
+    ],
+    "asset": "batches_v2/batch_073.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 74,
+    "sample_ids": [
+      "000540",
+      "000721"
+    ],
+    "asset": "batches_v2/batch_074.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 75,
+    "sample_ids": [
+      "000778",
+      "000849"
+    ],
+    "asset": "batches_v2/batch_075.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 76,
+    "sample_ids": [
+      "000899",
+      "001114"
+    ],
+    "asset": "batches_v2/batch_076.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 77,
+    "sample_ids": [
+      "001137",
+      "001281"
+    ],
+    "asset": "batches_v2/batch_077.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 78,
+    "sample_ids": [
+      "001289",
+      "001466"
+    ],
+    "asset": "batches_v2/batch_078.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 79,
+    "sample_ids": [
+      "001554",
+      "001588"
+    ],
+    "asset": "batches_v2/batch_079.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 80,
+    "sample_ids": [
+      "001786",
+      "001811"
+    ],
+    "asset": "batches_v2/batch_080.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 81,
+    "sample_ids": [
+      "001886",
+      "001964"
+    ],
+    "asset": "batches_v2/batch_081.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 82,
+    "sample_ids": [
+      "001980",
+      "002061"
+    ],
+    "asset": "batches_v2/batch_082.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 83,
+    "sample_ids": [
+      "002078",
+      "002111"
+    ],
+    "asset": "batches_v2/batch_083.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 84,
+    "sample_ids": [
+      "002262",
+      "002363"
+    ],
+    "asset": "batches_v2/batch_084.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 85,
+    "sample_ids": [
+      "002404",
+      "002560"
+    ],
+    "asset": "batches_v2/batch_085.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 86,
+    "sample_ids": [
+      "002600",
+      "002624"
+    ],
+    "asset": "batches_v2/batch_086.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 87,
+    "sample_ids": [
+      "002625",
+      "002649"
+    ],
+    "asset": "batches_v2/batch_087.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 88,
+    "sample_ids": [
+      "002660",
+      "002681"
+    ],
+    "asset": "batches_v2/batch_088.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 89,
+    "sample_ids": [
+      "002722",
+      "002791"
+    ],
+    "asset": "batches_v2/batch_089.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 90,
+    "sample_ids": [
+      "002792",
+      "002793"
+    ],
+    "asset": "batches_v2/batch_090.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 91,
+    "sample_ids": [
+      "003323",
+      "003343"
+    ],
+    "asset": "batches_v2/batch_091.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 92,
+    "sample_ids": [
+      "003348",
+      "003356"
+    ],
+    "asset": "batches_v2/batch_092.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 93,
+    "sample_ids": [
+      "003363",
+      "003374"
+    ],
+    "asset": "batches_v2/batch_093.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 94,
+    "sample_ids": [
+      "003417",
+      "003463"
+    ],
+    "asset": "batches_v2/batch_094.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 95,
+    "sample_ids": [
+      "003547",
+      "003570"
+    ],
+    "asset": "batches_v2/batch_095.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 96,
+    "sample_ids": [
+      "003590",
+      "003663"
+    ],
+    "asset": "batches_v2/batch_096.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 97,
+    "sample_ids": [
+      "003667",
+      "003686"
+    ],
+    "asset": "batches_v2/batch_097.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 98,
+    "sample_ids": [
+      "003710",
+      "003785"
+    ],
+    "asset": "batches_v2/batch_098.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 99,
+    "sample_ids": [
+      "003829",
+      "003834"
+    ],
+    "asset": "batches_v2/batch_099.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 100,
+    "sample_ids": [
+      "003840",
+      "003858"
+    ],
+    "asset": "batches_v2/batch_100.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 101,
+    "sample_ids": [
+      "003936",
+      "003995"
+    ],
+    "asset": "batches_v2/batch_101.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 102,
+    "sample_ids": [
+      "004017",
+      "004023"
+    ],
+    "asset": "batches_v2/batch_102.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 103,
+    "sample_ids": [
+      "004034",
+      "004154"
+    ],
+    "asset": "batches_v2/batch_103.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 104,
+    "sample_ids": [
+      "004162",
+      "004254"
+    ],
+    "asset": "batches_v2/batch_104.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 105,
+    "sample_ids": [
+      "004284",
+      "004299"
+    ],
+    "asset": "batches_v2/batch_105.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 106,
+    "sample_ids": [
+      "004363",
+      "004398"
+    ],
+    "asset": "batches_v2/batch_106.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 107,
+    "sample_ids": [
+      "004458",
+      "004529"
+    ],
+    "asset": "batches_v2/batch_107.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 108,
+    "sample_ids": [
+      "004616",
+      "004631"
+    ],
+    "asset": "batches_v2/batch_108.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 109,
+    "sample_ids": [
+      "004810",
+      "004843"
+    ],
+    "asset": "batches_v2/batch_109.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 110,
+    "sample_ids": [
+      "004936",
+      "004954"
+    ],
+    "asset": "batches_v2/batch_110.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 111,
+    "sample_ids": [
+      "004960",
+      "004985"
+    ],
+    "asset": "batches_v2/batch_111.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 112,
+    "sample_ids": [
+      "005009",
+      "005078"
+    ],
+    "asset": "batches_v2/batch_112.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 113,
+    "sample_ids": [
+      "005124",
+      "005129"
+    ],
+    "asset": "batches_v2/batch_113.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 114,
+    "sample_ids": [
+      "005198",
+      "005240"
+    ],
+    "asset": "batches_v2/batch_114.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 115,
+    "sample_ids": [
+      "005297",
+      "005376"
+    ],
+    "asset": "batches_v2/batch_115.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 116,
+    "sample_ids": [
+      "005381",
+      "005454"
+    ],
+    "asset": "batches_v2/batch_116.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 117,
+    "sample_ids": [
+      "005462",
+      "005533"
+    ],
+    "asset": "batches_v2/batch_117.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 118,
+    "sample_ids": [
+      "005605",
+      "005619"
+    ],
+    "asset": "batches_v2/batch_118.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 119,
+    "sample_ids": [
+      "005633",
+      "005694"
+    ],
+    "asset": "batches_v2/batch_119.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 120,
+    "sample_ids": [
+      "005728",
+      "005785"
+    ],
+    "asset": "batches_v2/batch_120.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 121,
+    "sample_ids": [
+      "005845",
+      "005852"
+    ],
+    "asset": "batches_v2/batch_121.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 122,
+    "sample_ids": [
+      "005862",
+      "005917"
+    ],
+    "asset": "batches_v2/batch_122.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 123,
+    "sample_ids": [
+      "006024",
+      "006025"
+    ],
+    "asset": "batches_v2/batch_123.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 124,
+    "sample_ids": [
+      "006122",
+      "006135"
+    ],
+    "asset": "batches_v2/batch_124.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 125,
+    "sample_ids": [
+      "006196",
+      "006227"
+    ],
+    "asset": "batches_v2/batch_125.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 126,
+    "sample_ids": [
+      "006310",
+      "007415"
+    ],
+    "asset": "batches_v2/batch_126.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 127,
+    "sample_ids": [
+      "007498",
+      "007607"
+    ],
+    "asset": "batches_v2/batch_127.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 128,
+    "sample_ids": [
+      "007623",
+      "003827"
+    ],
+    "asset": "batches_v2/batch_128.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 129,
+    "sample_ids": [
+      "004042",
+      "002142"
+    ],
+    "asset": "batches_v2/batch_129.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 130,
+    "sample_ids": [
+      "000004",
+      "000044"
+    ],
+    "asset": "batches_v2/batch_130.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 131,
+    "sample_ids": [
+      "000052",
+      "000081"
+    ],
+    "asset": "batches_v2/batch_131.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 132,
+    "sample_ids": [
+      "000101",
+      "000106"
+    ],
+    "asset": "batches_v2/batch_132.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 133,
+    "sample_ids": [
+      "000126",
+      "000153"
+    ],
+    "asset": "batches_v2/batch_133.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 134,
+    "sample_ids": [
+      "000169",
+      "000180"
+    ],
+    "asset": "batches_v2/batch_134.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 135,
+    "sample_ids": [
+      "000211",
+      "000219"
+    ],
+    "asset": "batches_v2/batch_135.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 136,
+    "sample_ids": [
+      "000236",
+      "000254"
+    ],
+    "asset": "batches_v2/batch_136.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 137,
+    "sample_ids": [
+      "000298",
+      "000336"
+    ],
+    "asset": "batches_v2/batch_137.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 138,
+    "sample_ids": [
+      "000366",
+      "000465"
+    ],
+    "asset": "batches_v2/batch_138.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 139,
+    "sample_ids": [
+      "000472",
+      "000495"
+    ],
+    "asset": "batches_v2/batch_139.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 140,
+    "sample_ids": [
+      "000522",
+      "000525"
+    ],
+    "asset": "batches_v2/batch_140.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 141,
+    "sample_ids": [
+      "000539",
+      "000620"
+    ],
+    "asset": "batches_v2/batch_141.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 142,
+    "sample_ids": [
+      "000828",
+      "000846"
+    ],
+    "asset": "batches_v2/batch_142.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 143,
+    "sample_ids": [
+      "000883",
+      "000950"
+    ],
+    "asset": "batches_v2/batch_143.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 144,
+    "sample_ids": [
+      "000999",
+      "001003"
+    ],
+    "asset": "batches_v2/batch_144.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 145,
+    "sample_ids": [
+      "001026",
+      "001031"
+    ],
+    "asset": "batches_v2/batch_145.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 146,
+    "sample_ids": [
+      "001089",
+      "001126"
+    ],
+    "asset": "batches_v2/batch_146.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 147,
+    "sample_ids": [
+      "001190",
+      "001191"
+    ],
+    "asset": "batches_v2/batch_147.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 148,
+    "sample_ids": [
+      "001218",
+      "001232"
+    ],
+    "asset": "batches_v2/batch_148.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 149,
+    "sample_ids": [
+      "001242",
+      "001249"
+    ],
+    "asset": "batches_v2/batch_149.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 150,
+    "sample_ids": [
+      "001255",
+      "001259"
+    ],
+    "asset": "batches_v2/batch_150.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 151,
+    "sample_ids": [
+      "001262",
+      "001274"
+    ],
+    "asset": "batches_v2/batch_151.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 152,
+    "sample_ids": [
+      "001288",
+      "001302"
+    ],
+    "asset": "batches_v2/batch_152.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 153,
+    "sample_ids": [
+      "001307",
+      "001315"
+    ],
+    "asset": "batches_v2/batch_153.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 154,
+    "sample_ids": [
+      "001318",
+      "001331"
+    ],
+    "asset": "batches_v2/batch_154.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 155,
+    "sample_ids": [
+      "001332",
+      "001338"
+    ],
+    "asset": "batches_v2/batch_155.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 156,
+    "sample_ids": [
+      "001353",
+      "001359"
+    ],
+    "asset": "batches_v2/batch_156.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 157,
+    "sample_ids": [
+      "001360",
+      "001372"
+    ],
+    "asset": "batches_v2/batch_157.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 158,
+    "sample_ids": [
+      "001396",
+      "001415"
+    ],
+    "asset": "batches_v2/batch_158.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 159,
+    "sample_ids": [
+      "001424",
+      "001425"
+    ],
+    "asset": "batches_v2/batch_159.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 160,
+    "sample_ids": [
+      "001429",
+      "001431"
+    ],
+    "asset": "batches_v2/batch_160.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 161,
+    "sample_ids": [
+      "001434",
+      "001437"
+    ],
+    "asset": "batches_v2/batch_161.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 162,
+    "sample_ids": [
+      "001440",
+      "001463"
+    ],
+    "asset": "batches_v2/batch_162.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 163,
+    "sample_ids": [
+      "001468",
+      "001469"
+    ],
+    "asset": "batches_v2/batch_163.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 164,
+    "sample_ids": [
+      "001470",
+      "001473"
+    ],
+    "asset": "batches_v2/batch_164.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 165,
+    "sample_ids": [
+      "001482",
+      "001491"
+    ],
+    "asset": "batches_v2/batch_165.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 166,
+    "sample_ids": [
+      "001499",
+      "001509"
+    ],
+    "asset": "batches_v2/batch_166.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 167,
+    "sample_ids": [
+      "001527",
+      "001543"
+    ],
+    "asset": "batches_v2/batch_167.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 168,
+    "sample_ids": [
+      "001550",
+      "001562"
+    ],
+    "asset": "batches_v2/batch_168.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 169,
+    "sample_ids": [
+      "001569",
+      "001579"
+    ],
+    "asset": "batches_v2/batch_169.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 170,
+    "sample_ids": [
+      "001589",
+      "001615"
+    ],
+    "asset": "batches_v2/batch_170.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 171,
+    "sample_ids": [
+      "001624",
+      "001626"
+    ],
+    "asset": "batches_v2/batch_171.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 172,
+    "sample_ids": [
+      "001627",
+      "001661"
+    ],
+    "asset": "batches_v2/batch_172.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 173,
+    "sample_ids": [
+      "001668",
+      "001696"
+    ],
+    "asset": "batches_v2/batch_173.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 174,
+    "sample_ids": [
+      "001733",
+      "001766"
+    ],
+    "asset": "batches_v2/batch_174.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 175,
+    "sample_ids": [
+      "001789",
+      "001806"
+    ],
+    "asset": "batches_v2/batch_175.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 176,
+    "sample_ids": [
+      "001840",
+      "001848"
+    ],
+    "asset": "batches_v2/batch_176.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 177,
+    "sample_ids": [
+      "001861",
+      "001874"
+    ],
+    "asset": "batches_v2/batch_177.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 178,
+    "sample_ids": [
+      "001878",
+      "001893"
+    ],
+    "asset": "batches_v2/batch_178.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 179,
+    "sample_ids": [
+      "001897",
+      "001900"
+    ],
+    "asset": "batches_v2/batch_179.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 180,
+    "sample_ids": [
+      "001919",
+      "001924"
+    ],
+    "asset": "batches_v2/batch_180.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 181,
+    "sample_ids": [
+      "001936",
+      "001941"
+    ],
+    "asset": "batches_v2/batch_181.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 182,
+    "sample_ids": [
+      "001949",
+      "001966"
+    ],
+    "asset": "batches_v2/batch_182.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 183,
+    "sample_ids": [
+      "001976",
+      "001978"
+    ],
+    "asset": "batches_v2/batch_183.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 184,
+    "sample_ids": [
+      "001997",
+      "002008"
+    ],
+    "asset": "batches_v2/batch_184.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 185,
+    "sample_ids": [
+      "002021",
+      "002022"
+    ],
+    "asset": "batches_v2/batch_185.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 186,
+    "sample_ids": [
+      "002024",
+      "002046"
+    ],
+    "asset": "batches_v2/batch_186.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 187,
+    "sample_ids": [
+      "002065",
+      "002072"
+    ],
+    "asset": "batches_v2/batch_187.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 188,
+    "sample_ids": [
+      "002073",
+      "002074"
+    ],
+    "asset": "batches_v2/batch_188.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 189,
+    "sample_ids": [
+      "002081",
+      "002083"
+    ],
+    "asset": "batches_v2/batch_189.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 190,
+    "sample_ids": [
+      "002084",
+      "002108"
+    ],
+    "asset": "batches_v2/batch_190.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 191,
+    "sample_ids": [
+      "002125",
+      "002143"
+    ],
+    "asset": "batches_v2/batch_191.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 192,
+    "sample_ids": [
+      "002152",
+      "002167"
+    ],
+    "asset": "batches_v2/batch_192.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 193,
+    "sample_ids": [
+      "002173",
+      "002182"
+    ],
+    "asset": "batches_v2/batch_193.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 194,
+    "sample_ids": [
+      "002184",
+      "002193"
+    ],
+    "asset": "batches_v2/batch_194.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 195,
+    "sample_ids": [
+      "002198",
+      "002219"
+    ],
+    "asset": "batches_v2/batch_195.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 196,
+    "sample_ids": [
+      "002220",
+      "002252"
+    ],
+    "asset": "batches_v2/batch_196.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 197,
+    "sample_ids": [
+      "002275",
+      "002279"
+    ],
+    "asset": "batches_v2/batch_197.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 198,
+    "sample_ids": [
+      "002281",
+      "002286"
+    ],
+    "asset": "batches_v2/batch_198.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 199,
+    "sample_ids": [
+      "002322",
+      "002326"
+    ],
+    "asset": "batches_v2/batch_199.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 200,
+    "sample_ids": [
+      "002332",
+      "002335"
+    ],
+    "asset": "batches_v2/batch_200.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 201,
+    "sample_ids": [
+      "002340",
+      "002360"
+    ],
+    "asset": "batches_v2/batch_201.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 202,
+    "sample_ids": [
+      "002364",
+      "002366"
+    ],
+    "asset": "batches_v2/batch_202.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 203,
+    "sample_ids": [
+      "002370",
+      "002381"
+    ],
+    "asset": "batches_v2/batch_203.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 204,
+    "sample_ids": [
+      "002396",
+      "002397"
+    ],
+    "asset": "batches_v2/batch_204.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 205,
+    "sample_ids": [
+      "002405",
+      "002423"
+    ],
+    "asset": "batches_v2/batch_205.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 206,
+    "sample_ids": [
+      "002432",
+      "002477"
+    ],
+    "asset": "batches_v2/batch_206.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 207,
+    "sample_ids": [
+      "002490",
+      "002521"
+    ],
+    "asset": "batches_v2/batch_207.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 208,
+    "sample_ids": [
+      "002533",
+      "002632"
+    ],
+    "asset": "batches_v2/batch_208.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 209,
+    "sample_ids": [
+      "002652",
+      "002657"
+    ],
+    "asset": "batches_v2/batch_209.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 210,
+    "sample_ids": [
+      "002680",
+      "002691"
+    ],
+    "asset": "batches_v2/batch_210.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 211,
+    "sample_ids": [
+      "002693",
+      "002695"
+    ],
+    "asset": "batches_v2/batch_211.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 212,
+    "sample_ids": [
+      "002718",
+      "002760"
+    ],
+    "asset": "batches_v2/batch_212.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 213,
+    "sample_ids": [
+      "002765",
+      "002767"
+    ],
+    "asset": "batches_v2/batch_213.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 214,
+    "sample_ids": [
+      "002785",
+      "002800"
+    ],
+    "asset": "batches_v2/batch_214.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 215,
+    "sample_ids": [
+      "002804",
+      "002813"
+    ],
+    "asset": "batches_v2/batch_215.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 216,
+    "sample_ids": [
+      "002818",
+      "002851"
+    ],
+    "asset": "batches_v2/batch_216.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 217,
+    "sample_ids": [
+      "002858",
+      "002869"
+    ],
+    "asset": "batches_v2/batch_217.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 218,
+    "sample_ids": [
+      "002894",
+      "002917"
+    ],
+    "asset": "batches_v2/batch_218.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 219,
+    "sample_ids": [
+      "002920",
+      "002921"
+    ],
+    "asset": "batches_v2/batch_219.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 220,
+    "sample_ids": [
+      "002924",
+      "002927"
+    ],
+    "asset": "batches_v2/batch_220.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 221,
+    "sample_ids": [
+      "002942",
+      "002943"
+    ],
+    "asset": "batches_v2/batch_221.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 222,
+    "sample_ids": [
+      "002985",
+      "002995"
+    ],
+    "asset": "batches_v2/batch_222.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 223,
+    "sample_ids": [
+      "003020",
+      "003021"
+    ],
+    "asset": "batches_v2/batch_223.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 224,
+    "sample_ids": [
+      "003043",
+      "003044"
+    ],
+    "asset": "batches_v2/batch_224.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 225,
+    "sample_ids": [
+      "003053",
+      "003074"
+    ],
+    "asset": "batches_v2/batch_225.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 226,
+    "sample_ids": [
+      "003078",
+      "003079"
+    ],
+    "asset": "batches_v2/batch_226.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 227,
+    "sample_ids": [
+      "003081",
+      "003087"
+    ],
+    "asset": "batches_v2/batch_227.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 228,
+    "sample_ids": [
+      "003093",
+      "003101"
+    ],
+    "asset": "batches_v2/batch_228.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 229,
+    "sample_ids": [
+      "003104",
+      "003117"
+    ],
+    "asset": "batches_v2/batch_229.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 230,
+    "sample_ids": [
+      "003125",
+      "003136"
+    ],
+    "asset": "batches_v2/batch_230.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 231,
+    "sample_ids": [
+      "003138",
+      "003165"
+    ],
+    "asset": "batches_v2/batch_231.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 232,
+    "sample_ids": [
+      "003180",
+      "003184"
+    ],
+    "asset": "batches_v2/batch_232.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 233,
+    "sample_ids": [
+      "003196",
+      "003201"
+    ],
+    "asset": "batches_v2/batch_233.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 234,
+    "sample_ids": [
+      "003213",
+      "003227"
+    ],
+    "asset": "batches_v2/batch_234.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 235,
+    "sample_ids": [
+      "003236",
+      "003238"
+    ],
+    "asset": "batches_v2/batch_235.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 236,
+    "sample_ids": [
+      "003244",
+      "003250"
+    ],
+    "asset": "batches_v2/batch_236.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 237,
+    "sample_ids": [
+      "003261",
+      "003262"
+    ],
+    "asset": "batches_v2/batch_237.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 238,
+    "sample_ids": [
+      "003264",
+      "003268"
+    ],
+    "asset": "batches_v2/batch_238.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 239,
+    "sample_ids": [
+      "003274",
+      "003277"
+    ],
+    "asset": "batches_v2/batch_239.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 240,
+    "sample_ids": [
+      "003282",
+      "003304"
+    ],
+    "asset": "batches_v2/batch_240.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 241,
+    "sample_ids": [
+      "003322",
+      "003333"
+    ],
+    "asset": "batches_v2/batch_241.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 242,
+    "sample_ids": [
+      "003344",
+      "003365"
+    ],
+    "asset": "batches_v2/batch_242.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 243,
+    "sample_ids": [
+      "003366",
+      "003370"
+    ],
+    "asset": "batches_v2/batch_243.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 244,
+    "sample_ids": [
+      "003384",
+      "003385"
+    ],
+    "asset": "batches_v2/batch_244.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 245,
+    "sample_ids": [
+      "003389",
+      "003392"
+    ],
+    "asset": "batches_v2/batch_245.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 246,
+    "sample_ids": [
+      "003399",
+      "003400"
+    ],
+    "asset": "batches_v2/batch_246.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 247,
+    "sample_ids": [
+      "003401",
+      "003404"
+    ],
+    "asset": "batches_v2/batch_247.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 248,
+    "sample_ids": [
+      "003408",
+      "003413"
+    ],
+    "asset": "batches_v2/batch_248.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 249,
+    "sample_ids": [
+      "003421",
+      "003434"
+    ],
+    "asset": "batches_v2/batch_249.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 250,
+    "sample_ids": [
+      "003450",
+      "003459"
+    ],
+    "asset": "batches_v2/batch_250.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 251,
+    "sample_ids": [
+      "003464",
+      "003475"
+    ],
+    "asset": "batches_v2/batch_251.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 252,
+    "sample_ids": [
+      "003485",
+      "003503"
+    ],
+    "asset": "batches_v2/batch_252.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 253,
+    "sample_ids": [
+      "003525",
+      "003528"
+    ],
+    "asset": "batches_v2/batch_253.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 254,
+    "sample_ids": [
+      "003534",
+      "003537"
+    ],
+    "asset": "batches_v2/batch_254.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 255,
+    "sample_ids": [
+      "003538",
+      "003557"
+    ],
+    "asset": "batches_v2/batch_255.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 256,
+    "sample_ids": [
+      "003561",
+      "003562"
+    ],
+    "asset": "batches_v2/batch_256.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 257,
+    "sample_ids": [
+      "003564",
+      "003576"
+    ],
+    "asset": "batches_v2/batch_257.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 258,
+    "sample_ids": [
+      "003577",
+      "003592"
+    ],
+    "asset": "batches_v2/batch_258.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 259,
+    "sample_ids": [
+      "003599",
+      "003621"
+    ],
+    "asset": "batches_v2/batch_259.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 260,
+    "sample_ids": [
+      "003632",
+      "003640"
+    ],
+    "asset": "batches_v2/batch_260.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 261,
+    "sample_ids": [
+      "003643",
+      "003649"
+    ],
+    "asset": "batches_v2/batch_261.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 262,
+    "sample_ids": [
+      "003665",
+      "003679"
+    ],
+    "asset": "batches_v2/batch_262.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 263,
+    "sample_ids": [
+      "003682",
+      "003684"
+    ],
+    "asset": "batches_v2/batch_263.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 264,
+    "sample_ids": [
+      "003685",
+      "003687"
+    ],
+    "asset": "batches_v2/batch_264.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 265,
+    "sample_ids": [
+      "003689",
+      "003690"
+    ],
+    "asset": "batches_v2/batch_265.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 266,
+    "sample_ids": [
+      "003696",
+      "003699"
+    ],
+    "asset": "batches_v2/batch_266.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 267,
+    "sample_ids": [
+      "003705",
+      "003731"
+    ],
+    "asset": "batches_v2/batch_267.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 268,
+    "sample_ids": [
+      "003735",
+      "003737"
+    ],
+    "asset": "batches_v2/batch_268.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 269,
+    "sample_ids": [
+      "003742",
+      "003746"
+    ],
+    "asset": "batches_v2/batch_269.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 270,
+    "sample_ids": [
+      "003750",
+      "003752"
+    ],
+    "asset": "batches_v2/batch_270.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 271,
+    "sample_ids": [
+      "003753",
+      "003779"
+    ],
+    "asset": "batches_v2/batch_271.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 272,
+    "sample_ids": [
+      "003795",
+      "003798"
+    ],
+    "asset": "batches_v2/batch_272.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 273,
+    "sample_ids": [
+      "003805",
+      "003815"
+    ],
+    "asset": "batches_v2/batch_273.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 274,
+    "sample_ids": [
+      "003816",
+      "003819"
+    ],
+    "asset": "batches_v2/batch_274.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 275,
+    "sample_ids": [
+      "003822",
+      "003833"
+    ],
+    "asset": "batches_v2/batch_275.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 276,
+    "sample_ids": [
+      "003837",
+      "003842"
+    ],
+    "asset": "batches_v2/batch_276.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 277,
+    "sample_ids": [
+      "003848",
+      "003856"
+    ],
+    "asset": "batches_v2/batch_277.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 278,
+    "sample_ids": [
+      "003863",
+      "003873"
+    ],
+    "asset": "batches_v2/batch_278.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 279,
+    "sample_ids": [
+      "003874",
+      "003875"
+    ],
+    "asset": "batches_v2/batch_279.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 280,
+    "sample_ids": [
+      "003896",
+      "003907"
+    ],
+    "asset": "batches_v2/batch_280.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 281,
+    "sample_ids": [
+      "003918",
+      "003922"
+    ],
+    "asset": "batches_v2/batch_281.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 282,
+    "sample_ids": [
+      "003923",
+      "003941"
+    ],
+    "asset": "batches_v2/batch_282.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 283,
+    "sample_ids": [
+      "003946",
+      "003955"
+    ],
+    "asset": "batches_v2/batch_283.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 284,
+    "sample_ids": [
+      "003957",
+      "003962"
+    ],
+    "asset": "batches_v2/batch_284.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 285,
+    "sample_ids": [
+      "003994",
+      "003998"
+    ],
+    "asset": "batches_v2/batch_285.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 286,
+    "sample_ids": [
+      "004002",
+      "004008"
+    ],
+    "asset": "batches_v2/batch_286.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 287,
+    "sample_ids": [
+      "004010",
+      "004012"
+    ],
+    "asset": "batches_v2/batch_287.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 288,
+    "sample_ids": [
+      "004038",
+      "004082"
+    ],
+    "asset": "batches_v2/batch_288.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 289,
+    "sample_ids": [
+      "004084",
+      "004091"
+    ],
+    "asset": "batches_v2/batch_289.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 290,
+    "sample_ids": [
+      "004099",
+      "004100"
+    ],
+    "asset": "batches_v2/batch_290.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 291,
+    "sample_ids": [
+      "004105",
+      "004111"
+    ],
+    "asset": "batches_v2/batch_291.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 292,
+    "sample_ids": [
+      "004129",
+      "004134"
+    ],
+    "asset": "batches_v2/batch_292.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 293,
+    "sample_ids": [
+      "004135",
+      "004148"
+    ],
+    "asset": "batches_v2/batch_293.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 294,
+    "sample_ids": [
+      "004175",
+      "004195"
+    ],
+    "asset": "batches_v2/batch_294.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 295,
+    "sample_ids": [
+      "004202",
+      "004205"
+    ],
+    "asset": "batches_v2/batch_295.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 296,
+    "sample_ids": [
+      "004222",
+      "004224"
+    ],
+    "asset": "batches_v2/batch_296.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 297,
+    "sample_ids": [
+      "004228",
+      "004230"
+    ],
+    "asset": "batches_v2/batch_297.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 298,
+    "sample_ids": [
+      "004244",
+      "004260"
+    ],
+    "asset": "batches_v2/batch_298.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 299,
+    "sample_ids": [
+      "004276",
+      "004277"
+    ],
+    "asset": "batches_v2/batch_299.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 300,
+    "sample_ids": [
+      "004282",
+      "004285"
+    ],
+    "asset": "batches_v2/batch_300.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 301,
+    "sample_ids": [
+      "004286",
+      "004305"
+    ],
+    "asset": "batches_v2/batch_301.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 302,
+    "sample_ids": [
+      "004309",
+      "004311"
+    ],
+    "asset": "batches_v2/batch_302.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 303,
+    "sample_ids": [
+      "004330",
+      "004342"
+    ],
+    "asset": "batches_v2/batch_303.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 304,
+    "sample_ids": [
+      "004346",
+      "004362"
+    ],
+    "asset": "batches_v2/batch_304.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 305,
+    "sample_ids": [
+      "004371",
+      "004375"
+    ],
+    "asset": "batches_v2/batch_305.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 306,
+    "sample_ids": [
+      "004389",
+      "004393"
+    ],
+    "asset": "batches_v2/batch_306.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 307,
+    "sample_ids": [
+      "004419",
+      "004425"
+    ],
+    "asset": "batches_v2/batch_307.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 308,
+    "sample_ids": [
+      "004433",
+      "004434"
+    ],
+    "asset": "batches_v2/batch_308.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 309,
+    "sample_ids": [
+      "004440",
+      "004455"
+    ],
+    "asset": "batches_v2/batch_309.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 310,
+    "sample_ids": [
+      "004463",
+      "004472"
+    ],
+    "asset": "batches_v2/batch_310.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 311,
+    "sample_ids": [
+      "004475",
+      "004477"
+    ],
+    "asset": "batches_v2/batch_311.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 312,
+    "sample_ids": [
+      "004506",
+      "004517"
+    ],
+    "asset": "batches_v2/batch_312.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 313,
+    "sample_ids": [
+      "004522",
+      "004528"
+    ],
+    "asset": "batches_v2/batch_313.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 314,
+    "sample_ids": [
+      "004538",
+      "004547"
+    ],
+    "asset": "batches_v2/batch_314.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 315,
+    "sample_ids": [
+      "004554",
+      "004567"
+    ],
+    "asset": "batches_v2/batch_315.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 316,
+    "sample_ids": [
+      "004578",
+      "004582"
+    ],
+    "asset": "batches_v2/batch_316.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 317,
+    "sample_ids": [
+      "004587",
+      "004596"
+    ],
+    "asset": "batches_v2/batch_317.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 318,
+    "sample_ids": [
+      "004607",
+      "004611"
+    ],
+    "asset": "batches_v2/batch_318.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 319,
+    "sample_ids": [
+      "004613",
+      "004615"
+    ],
+    "asset": "batches_v2/batch_319.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 320,
+    "sample_ids": [
+      "004617",
+      "004619"
+    ],
+    "asset": "batches_v2/batch_320.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 321,
+    "sample_ids": [
+      "004627",
+      "004630"
+    ],
+    "asset": "batches_v2/batch_321.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 322,
+    "sample_ids": [
+      "004657",
+      "004669"
+    ],
+    "asset": "batches_v2/batch_322.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 323,
+    "sample_ids": [
+      "004672",
+      "004685"
+    ],
+    "asset": "batches_v2/batch_323.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 324,
+    "sample_ids": [
+      "004694",
+      "004714"
+    ],
+    "asset": "batches_v2/batch_324.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 325,
+    "sample_ids": [
+      "004715",
+      "004722"
+    ],
+    "asset": "batches_v2/batch_325.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 326,
+    "sample_ids": [
+      "004723",
+      "004732"
+    ],
+    "asset": "batches_v2/batch_326.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 327,
+    "sample_ids": [
+      "004739",
+      "004745"
+    ],
+    "asset": "batches_v2/batch_327.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 328,
+    "sample_ids": [
+      "004797",
+      "004839"
+    ],
+    "asset": "batches_v2/batch_328.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 329,
+    "sample_ids": [
+      "004841",
+      "004845"
+    ],
+    "asset": "batches_v2/batch_329.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 330,
+    "sample_ids": [
+      "004846",
+      "004847"
+    ],
+    "asset": "batches_v2/batch_330.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 331,
+    "sample_ids": [
+      "004850",
+      "004879"
+    ],
+    "asset": "batches_v2/batch_331.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 332,
+    "sample_ids": [
+      "004888",
+      "004900"
+    ],
+    "asset": "batches_v2/batch_332.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 333,
+    "sample_ids": [
+      "004913",
+      "004920"
+    ],
+    "asset": "batches_v2/batch_333.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 334,
+    "sample_ids": [
+      "004922",
+      "004941"
+    ],
+    "asset": "batches_v2/batch_334.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 335,
+    "sample_ids": [
+      "004977",
+      "004979"
+    ],
+    "asset": "batches_v2/batch_335.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 336,
+    "sample_ids": [
+      "004988",
+      "005002"
+    ],
+    "asset": "batches_v2/batch_336.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 337,
+    "sample_ids": [
+      "005013",
+      "005028"
+    ],
+    "asset": "batches_v2/batch_337.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 338,
+    "sample_ids": [
+      "005034",
+      "005074"
+    ],
+    "asset": "batches_v2/batch_338.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 339,
+    "sample_ids": [
+      "005086",
+      "005093"
+    ],
+    "asset": "batches_v2/batch_339.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 340,
+    "sample_ids": [
+      "005096",
+      "005098"
+    ],
+    "asset": "batches_v2/batch_340.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 341,
+    "sample_ids": [
+      "005102",
+      "005121"
+    ],
+    "asset": "batches_v2/batch_341.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 342,
+    "sample_ids": [
+      "005130",
+      "005139"
+    ],
+    "asset": "batches_v2/batch_342.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 343,
+    "sample_ids": [
+      "005147",
+      "005149"
+    ],
+    "asset": "batches_v2/batch_343.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 344,
+    "sample_ids": [
+      "005152",
+      "005155"
+    ],
+    "asset": "batches_v2/batch_344.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 345,
+    "sample_ids": [
+      "005160",
+      "005167"
+    ],
+    "asset": "batches_v2/batch_345.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 346,
+    "sample_ids": [
+      "005171",
+      "005173"
+    ],
+    "asset": "batches_v2/batch_346.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 347,
+    "sample_ids": [
+      "005190",
+      "005192"
+    ],
+    "asset": "batches_v2/batch_347.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 348,
+    "sample_ids": [
+      "005230",
+      "005232"
+    ],
+    "asset": "batches_v2/batch_348.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 349,
+    "sample_ids": [
+      "005243",
+      "005251"
+    ],
+    "asset": "batches_v2/batch_349.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 350,
+    "sample_ids": [
+      "005259",
+      "005280"
+    ],
+    "asset": "batches_v2/batch_350.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 351,
+    "sample_ids": [
+      "005327",
+      "005330"
+    ],
+    "asset": "batches_v2/batch_351.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 352,
+    "sample_ids": [
+      "005336",
+      "005342"
+    ],
+    "asset": "batches_v2/batch_352.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 353,
+    "sample_ids": [
+      "005400",
+      "005406"
+    ],
+    "asset": "batches_v2/batch_353.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 354,
+    "sample_ids": [
+      "005407",
+      "005408"
+    ],
+    "asset": "batches_v2/batch_354.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 355,
+    "sample_ids": [
+      "005410",
+      "005421"
+    ],
+    "asset": "batches_v2/batch_355.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 356,
+    "sample_ids": [
+      "005436",
+      "005453"
+    ],
+    "asset": "batches_v2/batch_356.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 357,
+    "sample_ids": [
+      "005455",
+      "005457"
+    ],
+    "asset": "batches_v2/batch_357.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 358,
+    "sample_ids": [
+      "005471",
+      "005475"
+    ],
+    "asset": "batches_v2/batch_358.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 359,
+    "sample_ids": [
+      "005477",
+      "005479"
+    ],
+    "asset": "batches_v2/batch_359.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 360,
+    "sample_ids": [
+      "005480",
+      "005510"
+    ],
+    "asset": "batches_v2/batch_360.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 361,
+    "sample_ids": [
+      "005536",
+      "005542"
+    ],
+    "asset": "batches_v2/batch_361.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 362,
+    "sample_ids": [
+      "005567",
+      "005571"
+    ],
+    "asset": "batches_v2/batch_362.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 363,
+    "sample_ids": [
+      "005580",
+      "005581"
+    ],
+    "asset": "batches_v2/batch_363.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 364,
+    "sample_ids": [
+      "005585",
+      "005591"
+    ],
+    "asset": "batches_v2/batch_364.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 365,
+    "sample_ids": [
+      "005596",
+      "005601"
+    ],
+    "asset": "batches_v2/batch_365.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 366,
+    "sample_ids": [
+      "005611",
+      "005616"
+    ],
+    "asset": "batches_v2/batch_366.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 367,
+    "sample_ids": [
+      "005625",
+      "005660"
+    ],
+    "asset": "batches_v2/batch_367.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 368,
+    "sample_ids": [
+      "005672",
+      "005678"
+    ],
+    "asset": "batches_v2/batch_368.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 369,
+    "sample_ids": [
+      "005690",
+      "005691"
+    ],
+    "asset": "batches_v2/batch_369.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 370,
+    "sample_ids": [
+      "005699",
+      "005701"
+    ],
+    "asset": "batches_v2/batch_370.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 371,
+    "sample_ids": [
+      "005718",
+      "005735"
+    ],
+    "asset": "batches_v2/batch_371.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 372,
+    "sample_ids": [
+      "005747",
+      "005756"
+    ],
+    "asset": "batches_v2/batch_372.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 373,
+    "sample_ids": [
+      "005760",
+      "005767"
+    ],
+    "asset": "batches_v2/batch_373.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 374,
+    "sample_ids": [
+      "005777",
+      "005787"
+    ],
+    "asset": "batches_v2/batch_374.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 375,
+    "sample_ids": [
+      "005790",
+      "005797"
+    ],
+    "asset": "batches_v2/batch_375.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 376,
+    "sample_ids": [
+      "005813",
+      "005832"
+    ],
+    "asset": "batches_v2/batch_376.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 377,
+    "sample_ids": [
+      "005838",
+      "005851"
+    ],
+    "asset": "batches_v2/batch_377.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 378,
+    "sample_ids": [
+      "005863",
+      "005878"
+    ],
+    "asset": "batches_v2/batch_378.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 379,
+    "sample_ids": [
+      "005880",
+      "005881"
+    ],
+    "asset": "batches_v2/batch_379.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 380,
+    "sample_ids": [
+      "005883",
+      "005898"
+    ],
+    "asset": "batches_v2/batch_380.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 381,
+    "sample_ids": [
+      "005910",
+      "005911"
+    ],
+    "asset": "batches_v2/batch_381.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 382,
+    "sample_ids": [
+      "005918",
+      "005929"
+    ],
+    "asset": "batches_v2/batch_382.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 383,
+    "sample_ids": [
+      "005932",
+      "005933"
+    ],
+    "asset": "batches_v2/batch_383.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 384,
+    "sample_ids": [
+      "005934",
+      "005950"
+    ],
+    "asset": "batches_v2/batch_384.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 385,
+    "sample_ids": [
+      "005967",
+      "005969"
+    ],
+    "asset": "batches_v2/batch_385.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 386,
+    "sample_ids": [
+      "005970",
+      "005972"
+    ],
+    "asset": "batches_v2/batch_386.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 387,
+    "sample_ids": [
+      "005982",
+      "005983"
+    ],
+    "asset": "batches_v2/batch_387.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 388,
+    "sample_ids": [
+      "005986",
+      "006005"
+    ],
+    "asset": "batches_v2/batch_388.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 389,
+    "sample_ids": [
+      "006013",
+      "006015"
+    ],
+    "asset": "batches_v2/batch_389.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 390,
+    "sample_ids": [
+      "006016",
+      "006020"
+    ],
+    "asset": "batches_v2/batch_390.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 391,
+    "sample_ids": [
+      "006027",
+      "006056"
+    ],
+    "asset": "batches_v2/batch_391.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 392,
+    "sample_ids": [
+      "006064",
+      "006085"
+    ],
+    "asset": "batches_v2/batch_392.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 393,
+    "sample_ids": [
+      "006091",
+      "006096"
+    ],
+    "asset": "batches_v2/batch_393.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 394,
+    "sample_ids": [
+      "006098",
+      "006105"
+    ],
+    "asset": "batches_v2/batch_394.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 395,
+    "sample_ids": [
+      "006108",
+      "006117"
+    ],
+    "asset": "batches_v2/batch_395.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 396,
+    "sample_ids": [
+      "006118",
+      "006126"
+    ],
+    "asset": "batches_v2/batch_396.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 397,
+    "sample_ids": [
+      "006131",
+      "006140"
+    ],
+    "asset": "batches_v2/batch_397.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 398,
+    "sample_ids": [
+      "006145",
+      "006147"
+    ],
+    "asset": "batches_v2/batch_398.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 399,
+    "sample_ids": [
+      "006150",
+      "006154"
+    ],
+    "asset": "batches_v2/batch_399.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 400,
+    "sample_ids": [
+      "006164",
+      "006181"
+    ],
+    "asset": "batches_v2/batch_400.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 401,
+    "sample_ids": [
+      "006189",
+      "006202"
+    ],
+    "asset": "batches_v2/batch_401.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 402,
+    "sample_ids": [
+      "006208",
+      "006225"
+    ],
+    "asset": "batches_v2/batch_402.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 403,
+    "sample_ids": [
+      "006228",
+      "006229"
+    ],
+    "asset": "batches_v2/batch_403.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 404,
+    "sample_ids": [
+      "006232",
+      "006239"
+    ],
+    "asset": "batches_v2/batch_404.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 405,
+    "sample_ids": [
+      "006244",
+      "006247"
+    ],
+    "asset": "batches_v2/batch_405.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 406,
+    "sample_ids": [
+      "006250",
+      "006254"
+    ],
+    "asset": "batches_v2/batch_406.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 407,
+    "sample_ids": [
+      "006255",
+      "006258"
+    ],
+    "asset": "batches_v2/batch_407.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 408,
+    "sample_ids": [
+      "006259",
+      "006262"
+    ],
+    "asset": "batches_v2/batch_408.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 409,
+    "sample_ids": [
+      "006277",
+      "006287"
+    ],
+    "asset": "batches_v2/batch_409.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 410,
+    "sample_ids": [
+      "006292",
+      "006296"
+    ],
+    "asset": "batches_v2/batch_410.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 411,
+    "sample_ids": [
+      "006308",
+      "006326"
+    ],
+    "asset": "batches_v2/batch_411.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 412,
+    "sample_ids": [
+      "006372",
+      "006382"
+    ],
+    "asset": "batches_v2/batch_412.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 413,
+    "sample_ids": [
+      "006399",
+      "006402"
+    ],
+    "asset": "batches_v2/batch_413.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 414,
+    "sample_ids": [
+      "006418",
+      "006421"
+    ],
+    "asset": "batches_v2/batch_414.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 415,
+    "sample_ids": [
+      "006432",
+      "006450"
+    ],
+    "asset": "batches_v2/batch_415.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 416,
+    "sample_ids": [
+      "006459",
+      "006470"
+    ],
+    "asset": "batches_v2/batch_416.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 417,
+    "sample_ids": [
+      "006474",
+      "006481"
+    ],
+    "asset": "batches_v2/batch_417.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 418,
+    "sample_ids": [
+      "006487",
+      "006492"
+    ],
+    "asset": "batches_v2/batch_418.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 419,
+    "sample_ids": [
+      "006496",
+      "006503"
+    ],
+    "asset": "batches_v2/batch_419.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 420,
+    "sample_ids": [
+      "006514",
+      "006520"
+    ],
+    "asset": "batches_v2/batch_420.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 421,
+    "sample_ids": [
+      "006523",
+      "006524"
+    ],
+    "asset": "batches_v2/batch_421.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 422,
+    "sample_ids": [
+      "006546",
+      "006548"
+    ],
+    "asset": "batches_v2/batch_422.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 423,
+    "sample_ids": [
+      "006572",
+      "006575"
+    ],
+    "asset": "batches_v2/batch_423.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 424,
+    "sample_ids": [
+      "006593",
+      "006600"
+    ],
+    "asset": "batches_v2/batch_424.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 425,
+    "sample_ids": [
+      "006614",
+      "006616"
+    ],
+    "asset": "batches_v2/batch_425.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 426,
+    "sample_ids": [
+      "006624",
+      "006632"
+    ],
+    "asset": "batches_v2/batch_426.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 427,
+    "sample_ids": [
+      "006633",
+      "006635"
+    ],
+    "asset": "batches_v2/batch_427.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 428,
+    "sample_ids": [
+      "006636",
+      "006645"
+    ],
+    "asset": "batches_v2/batch_428.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 429,
+    "sample_ids": [
+      "006666",
+      "006671"
+    ],
+    "asset": "batches_v2/batch_429.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 430,
+    "sample_ids": [
+      "006674",
+      "006675"
+    ],
+    "asset": "batches_v2/batch_430.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 431,
+    "sample_ids": [
+      "006677",
+      "006692"
+    ],
+    "asset": "batches_v2/batch_431.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 432,
+    "sample_ids": [
+      "006700",
+      "006707"
+    ],
+    "asset": "batches_v2/batch_432.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 433,
+    "sample_ids": [
+      "006708",
+      "006711"
+    ],
+    "asset": "batches_v2/batch_433.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 434,
+    "sample_ids": [
+      "006713",
+      "006721"
+    ],
+    "asset": "batches_v2/batch_434.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 435,
+    "sample_ids": [
+      "006725",
+      "006726"
+    ],
+    "asset": "batches_v2/batch_435.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 436,
+    "sample_ids": [
+      "006730",
+      "006738"
+    ],
+    "asset": "batches_v2/batch_436.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 437,
+    "sample_ids": [
+      "006744",
+      "006753"
+    ],
+    "asset": "batches_v2/batch_437.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 438,
+    "sample_ids": [
+      "006767",
+      "006769"
+    ],
+    "asset": "batches_v2/batch_438.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 439,
+    "sample_ids": [
+      "006772",
+      "006773"
+    ],
+    "asset": "batches_v2/batch_439.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 440,
+    "sample_ids": [
+      "006775",
+      "006787"
+    ],
+    "asset": "batches_v2/batch_440.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 441,
+    "sample_ids": [
+      "006797",
+      "006804"
+    ],
+    "asset": "batches_v2/batch_441.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 442,
+    "sample_ids": [
+      "006805",
+      "006813"
+    ],
+    "asset": "batches_v2/batch_442.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 443,
+    "sample_ids": [
+      "006828",
+      "006833"
+    ],
+    "asset": "batches_v2/batch_443.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 444,
+    "sample_ids": [
+      "006840",
+      "006847"
+    ],
+    "asset": "batches_v2/batch_444.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 445,
+    "sample_ids": [
+      "006848",
+      "006859"
+    ],
+    "asset": "batches_v2/batch_445.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 446,
+    "sample_ids": [
+      "006863",
+      "006869"
+    ],
+    "asset": "batches_v2/batch_446.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 447,
+    "sample_ids": [
+      "006874",
+      "006879"
+    ],
+    "asset": "batches_v2/batch_447.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 448,
+    "sample_ids": [
+      "006886",
+      "006892"
+    ],
+    "asset": "batches_v2/batch_448.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 449,
+    "sample_ids": [
+      "006897",
+      "006905"
+    ],
+    "asset": "batches_v2/batch_449.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 450,
+    "sample_ids": [
+      "006911",
+      "006915"
+    ],
+    "asset": "batches_v2/batch_450.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 451,
+    "sample_ids": [
+      "006929",
+      "006949"
+    ],
+    "asset": "batches_v2/batch_451.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 452,
+    "sample_ids": [
+      "006955",
+      "006964"
+    ],
+    "asset": "batches_v2/batch_452.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 453,
+    "sample_ids": [
+      "006965",
+      "006968"
+    ],
+    "asset": "batches_v2/batch_453.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 454,
+    "sample_ids": [
+      "006974",
+      "006980"
+    ],
+    "asset": "batches_v2/batch_454.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 455,
+    "sample_ids": [
+      "006997",
+      "006998"
+    ],
+    "asset": "batches_v2/batch_455.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 456,
+    "sample_ids": [
+      "007001",
+      "007008"
+    ],
+    "asset": "batches_v2/batch_456.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 457,
+    "sample_ids": [
+      "007009",
+      "007016"
+    ],
+    "asset": "batches_v2/batch_457.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 458,
+    "sample_ids": [
+      "007018",
+      "007028"
+    ],
+    "asset": "batches_v2/batch_458.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 459,
+    "sample_ids": [
+      "007029",
+      "007034"
+    ],
+    "asset": "batches_v2/batch_459.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 460,
+    "sample_ids": [
+      "007035",
+      "007073"
+    ],
+    "asset": "batches_v2/batch_460.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 461,
+    "sample_ids": [
+      "007075",
+      "007080"
+    ],
+    "asset": "batches_v2/batch_461.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 462,
+    "sample_ids": [
+      "007096",
+      "007102"
+    ],
+    "asset": "batches_v2/batch_462.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 463,
+    "sample_ids": [
+      "007107",
+      "007108"
+    ],
+    "asset": "batches_v2/batch_463.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 464,
+    "sample_ids": [
+      "007111",
+      "007119"
+    ],
+    "asset": "batches_v2/batch_464.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 465,
+    "sample_ids": [
+      "007128",
+      "007140"
+    ],
+    "asset": "batches_v2/batch_465.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 466,
+    "sample_ids": [
+      "007141",
+      "007161"
+    ],
+    "asset": "batches_v2/batch_466.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 467,
+    "sample_ids": [
+      "007168",
+      "007169"
+    ],
+    "asset": "batches_v2/batch_467.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 468,
+    "sample_ids": [
+      "007174",
+      "007183"
+    ],
+    "asset": "batches_v2/batch_468.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 469,
+    "sample_ids": [
+      "007186",
+      "007190"
+    ],
+    "asset": "batches_v2/batch_469.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 470,
+    "sample_ids": [
+      "007193",
+      "007200"
+    ],
+    "asset": "batches_v2/batch_470.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 471,
+    "sample_ids": [
+      "007208",
+      "007211"
+    ],
+    "asset": "batches_v2/batch_471.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 472,
+    "sample_ids": [
+      "007217",
+      "007230"
+    ],
+    "asset": "batches_v2/batch_472.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 473,
+    "sample_ids": [
+      "007235",
+      "007252"
+    ],
+    "asset": "batches_v2/batch_473.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 474,
+    "sample_ids": [
+      "007259",
+      "007260"
+    ],
+    "asset": "batches_v2/batch_474.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 475,
+    "sample_ids": [
+      "007272",
+      "007295"
+    ],
+    "asset": "batches_v2/batch_475.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 476,
+    "sample_ids": [
+      "007298",
+      "007321"
+    ],
+    "asset": "batches_v2/batch_476.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 477,
+    "sample_ids": [
+      "007326",
+      "007346"
+    ],
+    "asset": "batches_v2/batch_477.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 478,
+    "sample_ids": [
+      "007355",
+      "007370"
+    ],
+    "asset": "batches_v2/batch_478.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 479,
+    "sample_ids": [
+      "007389",
+      "007409"
+    ],
+    "asset": "batches_v2/batch_479.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 480,
+    "sample_ids": [
+      "007413",
+      "007417"
+    ],
+    "asset": "batches_v2/batch_480.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 481,
+    "sample_ids": [
+      "007429",
+      "007444"
+    ],
+    "asset": "batches_v2/batch_481.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 482,
+    "sample_ids": [
+      "007451",
+      "007460"
+    ],
+    "asset": "batches_v2/batch_482.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 483,
+    "sample_ids": [
+      "007473",
+      "007474"
+    ],
+    "asset": "batches_v2/batch_483.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 484,
+    "sample_ids": [
+      "007487",
+      "007489"
+    ],
+    "asset": "batches_v2/batch_484.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 485,
+    "sample_ids": [
+      "007491",
+      "007497"
+    ],
+    "asset": "batches_v2/batch_485.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 486,
+    "sample_ids": [
+      "007510",
+      "007516"
+    ],
+    "asset": "batches_v2/batch_486.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 487,
+    "sample_ids": [
+      "007517",
+      "007526"
+    ],
+    "asset": "batches_v2/batch_487.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 488,
+    "sample_ids": [
+      "007528",
+      "007531"
+    ],
+    "asset": "batches_v2/batch_488.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 489,
+    "sample_ids": [
+      "007544",
+      "007549"
+    ],
+    "asset": "batches_v2/batch_489.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 490,
+    "sample_ids": [
+      "007559",
+      "007571"
+    ],
+    "asset": "batches_v2/batch_490.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 491,
+    "sample_ids": [
+      "007572",
+      "007576"
+    ],
+    "asset": "batches_v2/batch_491.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 492,
+    "sample_ids": [
+      "007584",
+      "007592"
+    ],
+    "asset": "batches_v2/batch_492.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 493,
+    "sample_ids": [
+      "007604",
+      "007609"
+    ],
+    "asset": "batches_v2/batch_493.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 494,
+    "sample_ids": [
+      "007612",
+      "007621"
+    ],
+    "asset": "batches_v2/batch_494.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 495,
+    "sample_ids": [
+      "007635",
+      "007636"
+    ],
+    "asset": "batches_v2/batch_495.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 496,
+    "sample_ids": [
+      "007637",
+      "007666"
+    ],
+    "asset": "batches_v2/batch_496.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 497,
+    "sample_ids": [
+      "007679",
+      "007688"
+    ],
+    "asset": "batches_v2/batch_497.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 498,
+    "sample_ids": [
+      "007720",
+      "007730"
+    ],
+    "asset": "batches_v2/batch_498.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 499,
+    "sample_ids": [
+      "007746",
+      "007767"
+    ],
+    "asset": "batches_v2/batch_499.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 500,
+    "sample_ids": [
+      "007772",
+      "007788"
+    ],
+    "asset": "batches_v2/batch_500.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 501,
+    "sample_ids": [
+      "007789",
+      "007790"
+    ],
+    "asset": "batches_v2/batch_501.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 502,
+    "sample_ids": [
+      "007794",
+      "007795"
+    ],
+    "asset": "batches_v2/batch_502.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 503,
+    "sample_ids": [
+      "007808",
+      "007811"
+    ],
+    "asset": "batches_v2/batch_503.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 504,
+    "sample_ids": [
+      "007823",
+      "007829"
+    ],
+    "asset": "batches_v2/batch_504.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 505,
+    "sample_ids": [
+      "007832",
+      "007853"
+    ],
+    "asset": "batches_v2/batch_505.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  },
+  {
+    "batch": 506,
+    "sample_ids": [
+      "007858"
+    ],
+    "asset": "batches_v2/batch_506.jpg",
+    "temporal_samples_per_role": 8,
+    "view_scheme": "front/side alternating",
+    "complete_native_video_watched": false,
+    "review_completion_inferred": false
+  }
+]
