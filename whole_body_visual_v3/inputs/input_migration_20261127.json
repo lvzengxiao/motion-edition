@@ -1,0 +1,36 @@
+{
+  "copied_inputs": [
+    {
+      "source": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\exhaustive_v2\\all_sample_checks.csv",
+      "destination": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\inputs\\numeric_audit\\all_sample_checks.csv",
+      "sha256": "afd75a209443178331a96990d51e68cc0423928593c9e27cbeb59538ea481028"
+    },
+    {
+      "source": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\exhaustive_v2\\all_attribute_checks.csv",
+      "destination": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\inputs\\numeric_audit\\all_attribute_checks.csv",
+      "sha256": "ca4af55db032aad506e45d4fec7038bbd66244b961d2722a2d8b91a072f106aa"
+    },
+    {
+      "source": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\exhaustive_v2\\coverage_recheck_all_samples.csv",
+      "destination": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\inputs\\numeric_audit\\coverage_recheck_all_samples.csv",
+      "sha256": "84bb19d4b31cd84aabd3057c0db5761562f2cbb2ab044c9d773abd407a7d9a1c"
+    },
+    {
+      "source": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\exhaustive_v2\\provenance.json",
+      "destination": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\inputs\\numeric_audit\\provenance.json",
+      "sha256": "6c016c0d3072f02fbf3ff03998a68a992077f854400b96d954165dc4ba53adf5"
+    },
+    {
+      "source": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\exhaustive_v2\\summary.json",
+      "destination": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\inputs\\numeric_audit\\summary.json",
+      "sha256": "a9c8fc7dc0c29f004231e6de215754cb24bc678c1bfdb7aec2216fe15989fe27"
+    },
+    {
+      "source": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\exhaustive_v2\\001022_review_correction.json",
+      "destination": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\inputs\\numeric_audit\\001022_review_correction.json",
+      "sha256": "457dfde1de9248ea32cc4f4b2cbd5a07c29ec5966d9ccda4e9ebf69c2c647fe8"
+    }
+  ],
+  "curve_files": 1013,
+  "curve_hashes_verified": true
+}

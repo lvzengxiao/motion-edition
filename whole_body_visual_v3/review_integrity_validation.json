@@ -1,0 +1,171 @@
+{
+  "expected_samples": 1013,
+  "unique_reviewed_samples": 1013,
+  "review_records": 1235,
+  "unique_hashed_assets": 1371,
+  "missing_samples": [],
+  "missing_initial_screens": [],
+  "initial_screens_per_sample": {
+    "1": 1013
+  },
+  "multiple_ledger_samples": {
+    "000101": [
+      "review_ledger.jsonl",
+      "review_ledger_agent1.jsonl"
+    ],
+    "000106": [
+      "review_ledger.jsonl",
+      "review_ledger_agent1.jsonl"
+    ],
+    "000336": [
+      "review_ledger.jsonl",
+      "review_ledger_agent1.jsonl"
+    ],
+    "000883": [
+      "review_ledger.jsonl",
+      "review_ledger_agent1.jsonl"
+    ],
+    "003710": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "003824": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004044": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004480": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004546": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004557": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004687": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004803": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004808": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "004891": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "005255": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "005269": [
+      "review_ledger.jsonl",
+      "review_ledger_agent2.jsonl"
+    ],
+    "005543": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "005612": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "005641": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "005960": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "006005": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "006025": [
+      "review_ledger.jsonl",
+      "review_ledger_agent1.jsonl"
+    ],
+    "006168": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "006840": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "006953": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "006960": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007064": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007470": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007487": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007489": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007571": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007576": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007607": [
+      "review_ledger.jsonl",
+      "review_ledger_agent1.jsonl"
+    ],
+    "007675": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007679": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007746": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ],
+    "007767": [
+      "review_ledger.jsonl",
+      "review_ledger_agent3.jsonl"
+    ]
+  },
+  "multiple_ledger_explanation": "Explicit handoffs and root follow-up review; latest UTC record takes effect. Initial screen ownership remains separate.",
+  "decision_counts": {
+    "confirmed_candidate": 166,
+    "uncertain": 286,
+    "sampled_no_clear_extra": 551,
+    "requested_or_GT_change": 10
+  },
+  "errors": [],
+  "passed": true,
+  "scope": "File, coverage, hash and scope checks only; does not independently validate motion semantics or human labels."
+}

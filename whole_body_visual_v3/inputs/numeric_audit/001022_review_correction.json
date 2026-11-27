@@ -1,0 +1,17 @@
+{
+  "sample_id": "001022",
+  "attribute": "left_arm_elevation",
+  "old_status": "requested",
+  "new_status": "strong",
+  "reason": "用户指出后复核：先前将此项误列为文本已要求。原文只要求停止手臂环绕，不能把同一身体部位的所有属性都视为可任意改变。左上臂抬高在 Source 与 GT 中基本保持，模型却持续额外抬高，因此改为非预期编辑候选。此项检查的是上臂角度，不是手指或手腕高度。",
+  "source_mean_degrees": 13.16270227173986,
+  "GT_mean_degrees": 12.517087306912144,
+  "model_mean_degrees": 41.57743384547994,
+  "extra_frame_fraction": 0.825,
+  "longest_extra_run_seconds": 3.3,
+  "changed_classification_records": 1,
+  "maximum_numeric_difference": 8.526512829121202e-14,
+  "candidate_outputs": 69,
+  "candidate_attribute_records_before": 87,
+  "candidate_attribute_records_after": 88
+}

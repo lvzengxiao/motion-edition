@@ -1,0 +1,6 @@
+{
+  "sagittal_lateral_components": true,
+  "constant_global_yaw_and_translation_invariance": true,
+  "global_Z_drift_separated_from_posture_height": true,
+  "scope": "Numerical definition checks only, not semantic labels"
+}

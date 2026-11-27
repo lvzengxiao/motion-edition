@@ -1,0 +1,62 @@
+{
+  "sample_id": "002681",
+  "render_version": 3,
+  "settings_sha256": "494ac62d85477703c9754d544b3d464b675240369778ff413d34ffd753e9b0ec",
+  "video": "video_results_compare_hd/002681.mp4",
+  "poster": "video_results_compare_hd/002681.png",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 120,
+  "crf": 16,
+  "clip_frame_counts": [
+    120,
+    120,
+    120
+  ],
+  "red_parts": [
+    "pelvis"
+  ],
+  "red_columns": [
+    "source",
+    "GT",
+    "model"
+  ],
+  "show_root_path": true,
+  "poster_frame": 60,
+  "source_shape_fit": {
+    "source_shape_fit_max_bone_error_m": 9.972920502566088e-08,
+    "source_shape_fit_mean_bone_error_m": 2.874579086628404e-08,
+    "shape_coefficients": [
+      8.542428275859493e-08,
+      -5.446458573032942e-08,
+      -2.6239732164867746e-07,
+      2.84618727164343e-06,
+      9.857352551989607e-07,
+      -3.6217802517057862e-06,
+      -5.396114374889294e-06,
+      1.1312425840515061e-06,
+      4.181472831987776e-06,
+      -2.306408362073853e-07,
+      -9.107193363888655e-07,
+      2.27967166210874e-06,
+      4.693786195275607e-06,
+      8.45228714752011e-06,
+      5.179860636417288e-06,
+      1.527197809991776e-06
+    ]
+  },
+  "max_body_joint_fit_error_m": 3.292617236638762e-07,
+  "prediction_sha256": "1e0efdf71b66d8c094fe1adc4a3121e55ce2636b65237b6925d088758a253204",
+  "mask_sha256": "0dfc3d881c02aa1dd1365ede3adb71f57d36fac45e639c5463597c87a1d76c2b",
+  "frame_alignment": "Independent original 30 fps timelines; shorter clips hold their final frame",
+  "temporal_alignment_assumed": false,
+  "camera_follows_horizontal_pelvis": true,
+  "source_and_GT_unmarked": false,
+  "identical_anatomical_mask_in_all_columns": true,
+  "anatomical_observation_only": true,
+  "color_only_cpu_readback": true,
+  "MSAA_samples": 4,
+  "mesh_seconds": 1.45,
+  "seconds": 26.81
+}

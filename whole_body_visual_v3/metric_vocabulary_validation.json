@@ -1,0 +1,9 @@
+{
+  "cases": 166,
+  "fixed_vocabulary_size": 22,
+  "all_displayed_metric_names_canonical": true,
+  "no_hand_speed_to_root_speed_mapping": true,
+  "no_elbow_height_to_elbow_flexion_mapping": true,
+  "no_head_side_tilt_to_head_yaw_mapping": true,
+  "new_measurements_computed": false
+}

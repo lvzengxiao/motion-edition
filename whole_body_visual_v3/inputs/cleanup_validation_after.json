@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "after_cleanup": true,
+  "cases": 166,
+  "current_assets_and_evidence_hashes_unchanged": true,
+  "protected_file_count": 3064,
+  "html_files_checked": 1184,
+  "static_references_checked": 9735,
+  "removed_targets": 91
+}

@@ -1,0 +1,7093 @@
+{
+  "000004": {
+    "path": "motion_traces/000004.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000038": {
+    "path": "motion_traces/000038.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000044": {
+    "path": "motion_traces/000044.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000052": {
+    "path": "motion_traces/000052.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000081": {
+    "path": "motion_traces/000081.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000091": {
+    "path": "motion_traces/000091.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000096": {
+    "path": "motion_traces/000096.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000101": {
+    "path": "motion_traces/000101.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000106": {
+    "path": "motion_traces/000106.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000124": {
+    "path": "motion_traces/000124.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000126": {
+    "path": "motion_traces/000126.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000136": {
+    "path": "motion_traces/000136.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000153": {
+    "path": "motion_traces/000153.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000169": {
+    "path": "motion_traces/000169.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "000180": {
+    "path": "motion_traces/000180.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000211": {
+    "path": "motion_traces/000211.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000219": {
+    "path": "motion_traces/000219.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000235": {
+    "path": "motion_traces/000235.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000236": {
+    "path": "motion_traces/000236.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000254": {
+    "path": "motion_traces/000254.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000289": {
+    "path": "motion_traces/000289.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000298": {
+    "path": "motion_traces/000298.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000336": {
+    "path": "motion_traces/000336.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000341": {
+    "path": "motion_traces/000341.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000366": {
+    "path": "motion_traces/000366.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "000376": {
+    "path": "motion_traces/000376.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000465": {
+    "path": "motion_traces/000465.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000467": {
+    "path": "motion_traces/000467.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000472": {
+    "path": "motion_traces/000472.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000495": {
+    "path": "motion_traces/000495.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000522": {
+    "path": "motion_traces/000522.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000524": {
+    "path": "motion_traces/000524.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000525": {
+    "path": "motion_traces/000525.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000539": {
+    "path": "motion_traces/000539.png",
+    "source_frames": 119,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000540": {
+    "path": "motion_traces/000540.png",
+    "source_frames": 121,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000569": {
+    "path": "motion_traces/000569.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000581": {
+    "path": "motion_traces/000581.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000620": {
+    "path": "motion_traces/000620.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000721": {
+    "path": "motion_traces/000721.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000778": {
+    "path": "motion_traces/000778.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000828": {
+    "path": "motion_traces/000828.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000846": {
+    "path": "motion_traces/000846.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000849": {
+    "path": "motion_traces/000849.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000883": {
+    "path": "motion_traces/000883.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000899": {
+    "path": "motion_traces/000899.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000950": {
+    "path": "motion_traces/000950.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "000999": {
+    "path": "motion_traces/000999.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001003": {
+    "path": "motion_traces/001003.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001022": {
+    "path": "motion_traces/001022.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001026": {
+    "path": "motion_traces/001026.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001031": {
+    "path": "motion_traces/001031.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001089": {
+    "path": "motion_traces/001089.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001114": {
+    "path": "motion_traces/001114.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001126": {
+    "path": "motion_traces/001126.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001137": {
+    "path": "motion_traces/001137.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001190": {
+    "path": "motion_traces/001190.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001191": {
+    "path": "motion_traces/001191.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001218": {
+    "path": "motion_traces/001218.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001232": {
+    "path": "motion_traces/001232.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001242": {
+    "path": "motion_traces/001242.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001249": {
+    "path": "motion_traces/001249.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001255": {
+    "path": "motion_traces/001255.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001259": {
+    "path": "motion_traces/001259.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001262": {
+    "path": "motion_traces/001262.png",
+    "source_frames": 150,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "001269": {
+    "path": "motion_traces/001269.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001274": {
+    "path": "motion_traces/001274.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001281": {
+    "path": "motion_traces/001281.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001288": {
+    "path": "motion_traces/001288.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001289": {
+    "path": "motion_traces/001289.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001302": {
+    "path": "motion_traces/001302.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001307": {
+    "path": "motion_traces/001307.png",
+    "source_frames": 150,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "001314": {
+    "path": "motion_traces/001314.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001315": {
+    "path": "motion_traces/001315.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001318": {
+    "path": "motion_traces/001318.png",
+    "source_frames": 150,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "001327": {
+    "path": "motion_traces/001327.png",
+    "source_frames": 150,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "001331": {
+    "path": "motion_traces/001331.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001332": {
+    "path": "motion_traces/001332.png",
+    "source_frames": 150,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "001338": {
+    "path": "motion_traces/001338.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001353": {
+    "path": "motion_traces/001353.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001359": {
+    "path": "motion_traces/001359.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001360": {
+    "path": "motion_traces/001360.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001372": {
+    "path": "motion_traces/001372.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001396": {
+    "path": "motion_traces/001396.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001415": {
+    "path": "motion_traces/001415.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001424": {
+    "path": "motion_traces/001424.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001425": {
+    "path": "motion_traces/001425.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001429": {
+    "path": "motion_traces/001429.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001431": {
+    "path": "motion_traces/001431.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001434": {
+    "path": "motion_traces/001434.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001437": {
+    "path": "motion_traces/001437.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001440": {
+    "path": "motion_traces/001440.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001463": {
+    "path": "motion_traces/001463.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001466": {
+    "path": "motion_traces/001466.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001468": {
+    "path": "motion_traces/001468.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001469": {
+    "path": "motion_traces/001469.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001470": {
+    "path": "motion_traces/001470.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001473": {
+    "path": "motion_traces/001473.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001482": {
+    "path": "motion_traces/001482.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001491": {
+    "path": "motion_traces/001491.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001499": {
+    "path": "motion_traces/001499.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001509": {
+    "path": "motion_traces/001509.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001527": {
+    "path": "motion_traces/001527.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001543": {
+    "path": "motion_traces/001543.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001550": {
+    "path": "motion_traces/001550.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001554": {
+    "path": "motion_traces/001554.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001562": {
+    "path": "motion_traces/001562.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001569": {
+    "path": "motion_traces/001569.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001571": {
+    "path": "motion_traces/001571.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001572": {
+    "path": "motion_traces/001572.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001579": {
+    "path": "motion_traces/001579.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001588": {
+    "path": "motion_traces/001588.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001589": {
+    "path": "motion_traces/001589.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001615": {
+    "path": "motion_traces/001615.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001624": {
+    "path": "motion_traces/001624.png",
+    "source_frames": 120,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "001626": {
+    "path": "motion_traces/001626.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001627": {
+    "path": "motion_traces/001627.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001661": {
+    "path": "motion_traces/001661.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001668": {
+    "path": "motion_traces/001668.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001670": {
+    "path": "motion_traces/001670.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001680": {
+    "path": "motion_traces/001680.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001696": {
+    "path": "motion_traces/001696.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001733": {
+    "path": "motion_traces/001733.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001766": {
+    "path": "motion_traces/001766.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001786": {
+    "path": "motion_traces/001786.png",
+    "source_frames": 89,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001789": {
+    "path": "motion_traces/001789.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001806": {
+    "path": "motion_traces/001806.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001811": {
+    "path": "motion_traces/001811.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001840": {
+    "path": "motion_traces/001840.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001848": {
+    "path": "motion_traces/001848.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001861": {
+    "path": "motion_traces/001861.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001874": {
+    "path": "motion_traces/001874.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001878": {
+    "path": "motion_traces/001878.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001886": {
+    "path": "motion_traces/001886.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001893": {
+    "path": "motion_traces/001893.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001897": {
+    "path": "motion_traces/001897.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001900": {
+    "path": "motion_traces/001900.png",
+    "source_frames": 89,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001919": {
+    "path": "motion_traces/001919.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001924": {
+    "path": "motion_traces/001924.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001936": {
+    "path": "motion_traces/001936.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "001941": {
+    "path": "motion_traces/001941.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001949": {
+    "path": "motion_traces/001949.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001964": {
+    "path": "motion_traces/001964.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001966": {
+    "path": "motion_traces/001966.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001968": {
+    "path": "motion_traces/001968.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001976": {
+    "path": "motion_traces/001976.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001978": {
+    "path": "motion_traces/001978.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001980": {
+    "path": "motion_traces/001980.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "001997": {
+    "path": "motion_traces/001997.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002008": {
+    "path": "motion_traces/002008.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002021": {
+    "path": "motion_traces/002021.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002022": {
+    "path": "motion_traces/002022.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002024": {
+    "path": "motion_traces/002024.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002046": {
+    "path": "motion_traces/002046.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002061": {
+    "path": "motion_traces/002061.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002065": {
+    "path": "motion_traces/002065.png",
+    "source_frames": 120,
+    "GT_frames": 119,
+    "model_frames": 119,
+    "all_native_frames_used": true
+  },
+  "002072": {
+    "path": "motion_traces/002072.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002073": {
+    "path": "motion_traces/002073.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002074": {
+    "path": "motion_traces/002074.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002078": {
+    "path": "motion_traces/002078.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002081": {
+    "path": "motion_traces/002081.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002083": {
+    "path": "motion_traces/002083.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002084": {
+    "path": "motion_traces/002084.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002108": {
+    "path": "motion_traces/002108.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002111": {
+    "path": "motion_traces/002111.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002125": {
+    "path": "motion_traces/002125.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002142": {
+    "path": "motion_traces/002142.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002143": {
+    "path": "motion_traces/002143.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002152": {
+    "path": "motion_traces/002152.png",
+    "source_frames": 120,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "002167": {
+    "path": "motion_traces/002167.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002173": {
+    "path": "motion_traces/002173.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002182": {
+    "path": "motion_traces/002182.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002183": {
+    "path": "motion_traces/002183.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002184": {
+    "path": "motion_traces/002184.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002193": {
+    "path": "motion_traces/002193.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002198": {
+    "path": "motion_traces/002198.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002219": {
+    "path": "motion_traces/002219.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002220": {
+    "path": "motion_traces/002220.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002242": {
+    "path": "motion_traces/002242.png",
+    "source_frames": 119,
+    "GT_frames": 150,
+    "model_frames": 150,
+    "all_native_frames_used": true
+  },
+  "002252": {
+    "path": "motion_traces/002252.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002255": {
+    "path": "motion_traces/002255.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002262": {
+    "path": "motion_traces/002262.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002275": {
+    "path": "motion_traces/002275.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002279": {
+    "path": "motion_traces/002279.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002281": {
+    "path": "motion_traces/002281.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002286": {
+    "path": "motion_traces/002286.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002322": {
+    "path": "motion_traces/002322.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002326": {
+    "path": "motion_traces/002326.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002332": {
+    "path": "motion_traces/002332.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002335": {
+    "path": "motion_traces/002335.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002340": {
+    "path": "motion_traces/002340.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002360": {
+    "path": "motion_traces/002360.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002363": {
+    "path": "motion_traces/002363.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002364": {
+    "path": "motion_traces/002364.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002366": {
+    "path": "motion_traces/002366.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002370": {
+    "path": "motion_traces/002370.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002381": {
+    "path": "motion_traces/002381.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002396": {
+    "path": "motion_traces/002396.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002397": {
+    "path": "motion_traces/002397.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002403": {
+    "path": "motion_traces/002403.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002404": {
+    "path": "motion_traces/002404.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002405": {
+    "path": "motion_traces/002405.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002423": {
+    "path": "motion_traces/002423.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002430": {
+    "path": "motion_traces/002430.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002432": {
+    "path": "motion_traces/002432.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002477": {
+    "path": "motion_traces/002477.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002490": {
+    "path": "motion_traces/002490.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002521": {
+    "path": "motion_traces/002521.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002523": {
+    "path": "motion_traces/002523.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002533": {
+    "path": "motion_traces/002533.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002560": {
+    "path": "motion_traces/002560.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002600": {
+    "path": "motion_traces/002600.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002620": {
+    "path": "motion_traces/002620.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002622": {
+    "path": "motion_traces/002622.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002624": {
+    "path": "motion_traces/002624.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002625": {
+    "path": "motion_traces/002625.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002626": {
+    "path": "motion_traces/002626.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002632": {
+    "path": "motion_traces/002632.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002649": {
+    "path": "motion_traces/002649.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002652": {
+    "path": "motion_traces/002652.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002657": {
+    "path": "motion_traces/002657.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002660": {
+    "path": "motion_traces/002660.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002663": {
+    "path": "motion_traces/002663.png",
+    "source_frames": 121,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002665": {
+    "path": "motion_traces/002665.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002680": {
+    "path": "motion_traces/002680.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002681": {
+    "path": "motion_traces/002681.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002691": {
+    "path": "motion_traces/002691.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002693": {
+    "path": "motion_traces/002693.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002695": {
+    "path": "motion_traces/002695.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002718": {
+    "path": "motion_traces/002718.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002722": {
+    "path": "motion_traces/002722.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002758": {
+    "path": "motion_traces/002758.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002760": {
+    "path": "motion_traces/002760.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002765": {
+    "path": "motion_traces/002765.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002767": {
+    "path": "motion_traces/002767.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002785": {
+    "path": "motion_traces/002785.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002791": {
+    "path": "motion_traces/002791.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002792": {
+    "path": "motion_traces/002792.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002793": {
+    "path": "motion_traces/002793.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002794": {
+    "path": "motion_traces/002794.png",
+    "source_frames": 60,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002800": {
+    "path": "motion_traces/002800.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002804": {
+    "path": "motion_traces/002804.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002813": {
+    "path": "motion_traces/002813.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002818": {
+    "path": "motion_traces/002818.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002851": {
+    "path": "motion_traces/002851.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002858": {
+    "path": "motion_traces/002858.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002869": {
+    "path": "motion_traces/002869.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002879": {
+    "path": "motion_traces/002879.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002894": {
+    "path": "motion_traces/002894.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002917": {
+    "path": "motion_traces/002917.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002920": {
+    "path": "motion_traces/002920.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002921": {
+    "path": "motion_traces/002921.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002924": {
+    "path": "motion_traces/002924.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002927": {
+    "path": "motion_traces/002927.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002930": {
+    "path": "motion_traces/002930.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002935": {
+    "path": "motion_traces/002935.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002942": {
+    "path": "motion_traces/002942.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "002943": {
+    "path": "motion_traces/002943.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002975": {
+    "path": "motion_traces/002975.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002985": {
+    "path": "motion_traces/002985.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "002995": {
+    "path": "motion_traces/002995.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003001": {
+    "path": "motion_traces/003001.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003007": {
+    "path": "motion_traces/003007.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003020": {
+    "path": "motion_traces/003020.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003021": {
+    "path": "motion_traces/003021.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003026": {
+    "path": "motion_traces/003026.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003043": {
+    "path": "motion_traces/003043.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003044": {
+    "path": "motion_traces/003044.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003053": {
+    "path": "motion_traces/003053.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003074": {
+    "path": "motion_traces/003074.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003078": {
+    "path": "motion_traces/003078.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003079": {
+    "path": "motion_traces/003079.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003081": {
+    "path": "motion_traces/003081.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003087": {
+    "path": "motion_traces/003087.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003093": {
+    "path": "motion_traces/003093.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003101": {
+    "path": "motion_traces/003101.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003104": {
+    "path": "motion_traces/003104.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003117": {
+    "path": "motion_traces/003117.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003125": {
+    "path": "motion_traces/003125.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003136": {
+    "path": "motion_traces/003136.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003138": {
+    "path": "motion_traces/003138.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003165": {
+    "path": "motion_traces/003165.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003180": {
+    "path": "motion_traces/003180.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003184": {
+    "path": "motion_traces/003184.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003196": {
+    "path": "motion_traces/003196.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003201": {
+    "path": "motion_traces/003201.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003213": {
+    "path": "motion_traces/003213.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003227": {
+    "path": "motion_traces/003227.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003236": {
+    "path": "motion_traces/003236.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003238": {
+    "path": "motion_traces/003238.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003244": {
+    "path": "motion_traces/003244.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003250": {
+    "path": "motion_traces/003250.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003261": {
+    "path": "motion_traces/003261.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003262": {
+    "path": "motion_traces/003262.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003264": {
+    "path": "motion_traces/003264.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003268": {
+    "path": "motion_traces/003268.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003274": {
+    "path": "motion_traces/003274.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003277": {
+    "path": "motion_traces/003277.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003282": {
+    "path": "motion_traces/003282.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003304": {
+    "path": "motion_traces/003304.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003322": {
+    "path": "motion_traces/003322.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003323": {
+    "path": "motion_traces/003323.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003333": {
+    "path": "motion_traces/003333.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003343": {
+    "path": "motion_traces/003343.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003344": {
+    "path": "motion_traces/003344.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003348": {
+    "path": "motion_traces/003348.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003356": {
+    "path": "motion_traces/003356.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003363": {
+    "path": "motion_traces/003363.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003365": {
+    "path": "motion_traces/003365.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003366": {
+    "path": "motion_traces/003366.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003370": {
+    "path": "motion_traces/003370.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003371": {
+    "path": "motion_traces/003371.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003374": {
+    "path": "motion_traces/003374.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003384": {
+    "path": "motion_traces/003384.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003385": {
+    "path": "motion_traces/003385.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003389": {
+    "path": "motion_traces/003389.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003392": {
+    "path": "motion_traces/003392.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003399": {
+    "path": "motion_traces/003399.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003400": {
+    "path": "motion_traces/003400.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003401": {
+    "path": "motion_traces/003401.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003404": {
+    "path": "motion_traces/003404.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003408": {
+    "path": "motion_traces/003408.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003413": {
+    "path": "motion_traces/003413.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003417": {
+    "path": "motion_traces/003417.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003421": {
+    "path": "motion_traces/003421.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003434": {
+    "path": "motion_traces/003434.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003450": {
+    "path": "motion_traces/003450.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003459": {
+    "path": "motion_traces/003459.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003463": {
+    "path": "motion_traces/003463.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003464": {
+    "path": "motion_traces/003464.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003475": {
+    "path": "motion_traces/003475.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003485": {
+    "path": "motion_traces/003485.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003497": {
+    "path": "motion_traces/003497.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003503": {
+    "path": "motion_traces/003503.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003525": {
+    "path": "motion_traces/003525.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003528": {
+    "path": "motion_traces/003528.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003534": {
+    "path": "motion_traces/003534.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003537": {
+    "path": "motion_traces/003537.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003538": {
+    "path": "motion_traces/003538.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003541": {
+    "path": "motion_traces/003541.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003547": {
+    "path": "motion_traces/003547.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003557": {
+    "path": "motion_traces/003557.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003559": {
+    "path": "motion_traces/003559.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003561": {
+    "path": "motion_traces/003561.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003562": {
+    "path": "motion_traces/003562.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003564": {
+    "path": "motion_traces/003564.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003570": {
+    "path": "motion_traces/003570.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003576": {
+    "path": "motion_traces/003576.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003577": {
+    "path": "motion_traces/003577.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003590": {
+    "path": "motion_traces/003590.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003592": {
+    "path": "motion_traces/003592.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003599": {
+    "path": "motion_traces/003599.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003620": {
+    "path": "motion_traces/003620.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003621": {
+    "path": "motion_traces/003621.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003627": {
+    "path": "motion_traces/003627.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003632": {
+    "path": "motion_traces/003632.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003640": {
+    "path": "motion_traces/003640.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003643": {
+    "path": "motion_traces/003643.png",
+    "source_frames": 119,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003649": {
+    "path": "motion_traces/003649.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003663": {
+    "path": "motion_traces/003663.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003665": {
+    "path": "motion_traces/003665.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003667": {
+    "path": "motion_traces/003667.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003672": {
+    "path": "motion_traces/003672.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003679": {
+    "path": "motion_traces/003679.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003682": {
+    "path": "motion_traces/003682.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003684": {
+    "path": "motion_traces/003684.png",
+    "source_frames": 119,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003685": {
+    "path": "motion_traces/003685.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003686": {
+    "path": "motion_traces/003686.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003687": {
+    "path": "motion_traces/003687.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003689": {
+    "path": "motion_traces/003689.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003690": {
+    "path": "motion_traces/003690.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003696": {
+    "path": "motion_traces/003696.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003699": {
+    "path": "motion_traces/003699.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003705": {
+    "path": "motion_traces/003705.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003710": {
+    "path": "motion_traces/003710.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003731": {
+    "path": "motion_traces/003731.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003735": {
+    "path": "motion_traces/003735.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003737": {
+    "path": "motion_traces/003737.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003742": {
+    "path": "motion_traces/003742.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003746": {
+    "path": "motion_traces/003746.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003750": {
+    "path": "motion_traces/003750.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003752": {
+    "path": "motion_traces/003752.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003753": {
+    "path": "motion_traces/003753.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003779": {
+    "path": "motion_traces/003779.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003785": {
+    "path": "motion_traces/003785.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003795": {
+    "path": "motion_traces/003795.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003798": {
+    "path": "motion_traces/003798.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003805": {
+    "path": "motion_traces/003805.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003815": {
+    "path": "motion_traces/003815.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003816": {
+    "path": "motion_traces/003816.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003819": {
+    "path": "motion_traces/003819.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003822": {
+    "path": "motion_traces/003822.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003824": {
+    "path": "motion_traces/003824.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003827": {
+    "path": "motion_traces/003827.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003829": {
+    "path": "motion_traces/003829.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003833": {
+    "path": "motion_traces/003833.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003834": {
+    "path": "motion_traces/003834.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003837": {
+    "path": "motion_traces/003837.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003840": {
+    "path": "motion_traces/003840.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003842": {
+    "path": "motion_traces/003842.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003848": {
+    "path": "motion_traces/003848.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003856": {
+    "path": "motion_traces/003856.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003858": {
+    "path": "motion_traces/003858.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003863": {
+    "path": "motion_traces/003863.png",
+    "source_frames": 120,
+    "GT_frames": 121,
+    "model_frames": 121,
+    "all_native_frames_used": true
+  },
+  "003873": {
+    "path": "motion_traces/003873.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003874": {
+    "path": "motion_traces/003874.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003875": {
+    "path": "motion_traces/003875.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003887": {
+    "path": "motion_traces/003887.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003896": {
+    "path": "motion_traces/003896.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003907": {
+    "path": "motion_traces/003907.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003916": {
+    "path": "motion_traces/003916.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003918": {
+    "path": "motion_traces/003918.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003922": {
+    "path": "motion_traces/003922.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003923": {
+    "path": "motion_traces/003923.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003925": {
+    "path": "motion_traces/003925.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "003936": {
+    "path": "motion_traces/003936.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003941": {
+    "path": "motion_traces/003941.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003946": {
+    "path": "motion_traces/003946.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003955": {
+    "path": "motion_traces/003955.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003957": {
+    "path": "motion_traces/003957.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003962": {
+    "path": "motion_traces/003962.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003994": {
+    "path": "motion_traces/003994.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003995": {
+    "path": "motion_traces/003995.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "003998": {
+    "path": "motion_traces/003998.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004002": {
+    "path": "motion_traces/004002.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004008": {
+    "path": "motion_traces/004008.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004010": {
+    "path": "motion_traces/004010.png",
+    "source_frames": 89,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004012": {
+    "path": "motion_traces/004012.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004017": {
+    "path": "motion_traces/004017.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004023": {
+    "path": "motion_traces/004023.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004034": {
+    "path": "motion_traces/004034.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004038": {
+    "path": "motion_traces/004038.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004042": {
+    "path": "motion_traces/004042.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004044": {
+    "path": "motion_traces/004044.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004049": {
+    "path": "motion_traces/004049.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004082": {
+    "path": "motion_traces/004082.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004084": {
+    "path": "motion_traces/004084.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004088": {
+    "path": "motion_traces/004088.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004091": {
+    "path": "motion_traces/004091.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004099": {
+    "path": "motion_traces/004099.png",
+    "source_frames": 120,
+    "GT_frames": 119,
+    "model_frames": 119,
+    "all_native_frames_used": true
+  },
+  "004100": {
+    "path": "motion_traces/004100.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004105": {
+    "path": "motion_traces/004105.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004111": {
+    "path": "motion_traces/004111.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004127": {
+    "path": "motion_traces/004127.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004129": {
+    "path": "motion_traces/004129.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004130": {
+    "path": "motion_traces/004130.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004134": {
+    "path": "motion_traces/004134.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004135": {
+    "path": "motion_traces/004135.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004148": {
+    "path": "motion_traces/004148.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004154": {
+    "path": "motion_traces/004154.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004162": {
+    "path": "motion_traces/004162.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004166": {
+    "path": "motion_traces/004166.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004174": {
+    "path": "motion_traces/004174.png",
+    "source_frames": 120,
+    "GT_frames": 121,
+    "model_frames": 121,
+    "all_native_frames_used": true
+  },
+  "004175": {
+    "path": "motion_traces/004175.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004178": {
+    "path": "motion_traces/004178.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004182": {
+    "path": "motion_traces/004182.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004195": {
+    "path": "motion_traces/004195.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004199": {
+    "path": "motion_traces/004199.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004202": {
+    "path": "motion_traces/004202.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004205": {
+    "path": "motion_traces/004205.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004222": {
+    "path": "motion_traces/004222.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004224": {
+    "path": "motion_traces/004224.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004228": {
+    "path": "motion_traces/004228.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004230": {
+    "path": "motion_traces/004230.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004244": {
+    "path": "motion_traces/004244.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004254": {
+    "path": "motion_traces/004254.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004260": {
+    "path": "motion_traces/004260.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004276": {
+    "path": "motion_traces/004276.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004277": {
+    "path": "motion_traces/004277.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004282": {
+    "path": "motion_traces/004282.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004284": {
+    "path": "motion_traces/004284.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004285": {
+    "path": "motion_traces/004285.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004286": {
+    "path": "motion_traces/004286.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004299": {
+    "path": "motion_traces/004299.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004305": {
+    "path": "motion_traces/004305.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004309": {
+    "path": "motion_traces/004309.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004311": {
+    "path": "motion_traces/004311.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004330": {
+    "path": "motion_traces/004330.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004342": {
+    "path": "motion_traces/004342.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004343": {
+    "path": "motion_traces/004343.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004346": {
+    "path": "motion_traces/004346.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004362": {
+    "path": "motion_traces/004362.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004363": {
+    "path": "motion_traces/004363.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004371": {
+    "path": "motion_traces/004371.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004375": {
+    "path": "motion_traces/004375.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004382": {
+    "path": "motion_traces/004382.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004389": {
+    "path": "motion_traces/004389.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004393": {
+    "path": "motion_traces/004393.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004398": {
+    "path": "motion_traces/004398.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004409": {
+    "path": "motion_traces/004409.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004419": {
+    "path": "motion_traces/004419.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004424": {
+    "path": "motion_traces/004424.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004425": {
+    "path": "motion_traces/004425.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004433": {
+    "path": "motion_traces/004433.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004434": {
+    "path": "motion_traces/004434.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004440": {
+    "path": "motion_traces/004440.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004455": {
+    "path": "motion_traces/004455.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004458": {
+    "path": "motion_traces/004458.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004463": {
+    "path": "motion_traces/004463.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004472": {
+    "path": "motion_traces/004472.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004475": {
+    "path": "motion_traces/004475.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004477": {
+    "path": "motion_traces/004477.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004479": {
+    "path": "motion_traces/004479.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004480": {
+    "path": "motion_traces/004480.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004486": {
+    "path": "motion_traces/004486.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004506": {
+    "path": "motion_traces/004506.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004517": {
+    "path": "motion_traces/004517.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004522": {
+    "path": "motion_traces/004522.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004528": {
+    "path": "motion_traces/004528.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004529": {
+    "path": "motion_traces/004529.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004538": {
+    "path": "motion_traces/004538.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004546": {
+    "path": "motion_traces/004546.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004547": {
+    "path": "motion_traces/004547.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004554": {
+    "path": "motion_traces/004554.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004557": {
+    "path": "motion_traces/004557.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004567": {
+    "path": "motion_traces/004567.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004578": {
+    "path": "motion_traces/004578.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004582": {
+    "path": "motion_traces/004582.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004587": {
+    "path": "motion_traces/004587.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004595": {
+    "path": "motion_traces/004595.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004596": {
+    "path": "motion_traces/004596.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004603": {
+    "path": "motion_traces/004603.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004607": {
+    "path": "motion_traces/004607.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004608": {
+    "path": "motion_traces/004608.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004611": {
+    "path": "motion_traces/004611.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004613": {
+    "path": "motion_traces/004613.png",
+    "source_frames": 120,
+    "GT_frames": 121,
+    "model_frames": 121,
+    "all_native_frames_used": true
+  },
+  "004615": {
+    "path": "motion_traces/004615.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004616": {
+    "path": "motion_traces/004616.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004617": {
+    "path": "motion_traces/004617.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004619": {
+    "path": "motion_traces/004619.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004621": {
+    "path": "motion_traces/004621.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004627": {
+    "path": "motion_traces/004627.png",
+    "source_frames": 119,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004630": {
+    "path": "motion_traces/004630.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004631": {
+    "path": "motion_traces/004631.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004657": {
+    "path": "motion_traces/004657.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004669": {
+    "path": "motion_traces/004669.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004672": {
+    "path": "motion_traces/004672.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004685": {
+    "path": "motion_traces/004685.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004687": {
+    "path": "motion_traces/004687.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004694": {
+    "path": "motion_traces/004694.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004714": {
+    "path": "motion_traces/004714.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004715": {
+    "path": "motion_traces/004715.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004722": {
+    "path": "motion_traces/004722.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004723": {
+    "path": "motion_traces/004723.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004732": {
+    "path": "motion_traces/004732.png",
+    "source_frames": 89,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004739": {
+    "path": "motion_traces/004739.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004742": {
+    "path": "motion_traces/004742.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004745": {
+    "path": "motion_traces/004745.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004770": {
+    "path": "motion_traces/004770.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004797": {
+    "path": "motion_traces/004797.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004803": {
+    "path": "motion_traces/004803.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004808": {
+    "path": "motion_traces/004808.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004810": {
+    "path": "motion_traces/004810.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004828": {
+    "path": "motion_traces/004828.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004839": {
+    "path": "motion_traces/004839.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004841": {
+    "path": "motion_traces/004841.png",
+    "source_frames": 121,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004843": {
+    "path": "motion_traces/004843.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004845": {
+    "path": "motion_traces/004845.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004846": {
+    "path": "motion_traces/004846.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004847": {
+    "path": "motion_traces/004847.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004850": {
+    "path": "motion_traces/004850.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004877": {
+    "path": "motion_traces/004877.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004879": {
+    "path": "motion_traces/004879.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004888": {
+    "path": "motion_traces/004888.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004890": {
+    "path": "motion_traces/004890.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004891": {
+    "path": "motion_traces/004891.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004900": {
+    "path": "motion_traces/004900.png",
+    "source_frames": 119,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004913": {
+    "path": "motion_traces/004913.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004920": {
+    "path": "motion_traces/004920.png",
+    "source_frames": 120,
+    "GT_frames": 119,
+    "model_frames": 119,
+    "all_native_frames_used": true
+  },
+  "004922": {
+    "path": "motion_traces/004922.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004936": {
+    "path": "motion_traces/004936.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004941": {
+    "path": "motion_traces/004941.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004954": {
+    "path": "motion_traces/004954.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004960": {
+    "path": "motion_traces/004960.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004970": {
+    "path": "motion_traces/004970.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004977": {
+    "path": "motion_traces/004977.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004979": {
+    "path": "motion_traces/004979.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "004985": {
+    "path": "motion_traces/004985.png",
+    "source_frames": 120,
+    "GT_frames": 121,
+    "model_frames": 121,
+    "all_native_frames_used": true
+  },
+  "004987": {
+    "path": "motion_traces/004987.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "004988": {
+    "path": "motion_traces/004988.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005002": {
+    "path": "motion_traces/005002.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005009": {
+    "path": "motion_traces/005009.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005013": {
+    "path": "motion_traces/005013.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005028": {
+    "path": "motion_traces/005028.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005034": {
+    "path": "motion_traces/005034.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005074": {
+    "path": "motion_traces/005074.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005078": {
+    "path": "motion_traces/005078.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005086": {
+    "path": "motion_traces/005086.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005093": {
+    "path": "motion_traces/005093.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005096": {
+    "path": "motion_traces/005096.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005098": {
+    "path": "motion_traces/005098.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005102": {
+    "path": "motion_traces/005102.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005121": {
+    "path": "motion_traces/005121.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005124": {
+    "path": "motion_traces/005124.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005129": {
+    "path": "motion_traces/005129.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005130": {
+    "path": "motion_traces/005130.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005134": {
+    "path": "motion_traces/005134.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005139": {
+    "path": "motion_traces/005139.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005147": {
+    "path": "motion_traces/005147.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005149": {
+    "path": "motion_traces/005149.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005152": {
+    "path": "motion_traces/005152.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005155": {
+    "path": "motion_traces/005155.png",
+    "source_frames": 121,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005160": {
+    "path": "motion_traces/005160.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005166": {
+    "path": "motion_traces/005166.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005167": {
+    "path": "motion_traces/005167.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005168": {
+    "path": "motion_traces/005168.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005171": {
+    "path": "motion_traces/005171.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005173": {
+    "path": "motion_traces/005173.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005190": {
+    "path": "motion_traces/005190.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005192": {
+    "path": "motion_traces/005192.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005198": {
+    "path": "motion_traces/005198.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005230": {
+    "path": "motion_traces/005230.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005232": {
+    "path": "motion_traces/005232.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005240": {
+    "path": "motion_traces/005240.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005243": {
+    "path": "motion_traces/005243.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005250": {
+    "path": "motion_traces/005250.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005251": {
+    "path": "motion_traces/005251.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005255": {
+    "path": "motion_traces/005255.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005259": {
+    "path": "motion_traces/005259.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005269": {
+    "path": "motion_traces/005269.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005280": {
+    "path": "motion_traces/005280.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005297": {
+    "path": "motion_traces/005297.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005324": {
+    "path": "motion_traces/005324.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005327": {
+    "path": "motion_traces/005327.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005330": {
+    "path": "motion_traces/005330.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005336": {
+    "path": "motion_traces/005336.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005338": {
+    "path": "motion_traces/005338.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005342": {
+    "path": "motion_traces/005342.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005376": {
+    "path": "motion_traces/005376.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005381": {
+    "path": "motion_traces/005381.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005392": {
+    "path": "motion_traces/005392.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005400": {
+    "path": "motion_traces/005400.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005406": {
+    "path": "motion_traces/005406.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005407": {
+    "path": "motion_traces/005407.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005408": {
+    "path": "motion_traces/005408.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005410": {
+    "path": "motion_traces/005410.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005421": {
+    "path": "motion_traces/005421.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005436": {
+    "path": "motion_traces/005436.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005453": {
+    "path": "motion_traces/005453.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005454": {
+    "path": "motion_traces/005454.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005455": {
+    "path": "motion_traces/005455.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005457": {
+    "path": "motion_traces/005457.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005462": {
+    "path": "motion_traces/005462.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005471": {
+    "path": "motion_traces/005471.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005475": {
+    "path": "motion_traces/005475.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005477": {
+    "path": "motion_traces/005477.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005479": {
+    "path": "motion_traces/005479.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005480": {
+    "path": "motion_traces/005480.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005494": {
+    "path": "motion_traces/005494.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005510": {
+    "path": "motion_traces/005510.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005533": {
+    "path": "motion_traces/005533.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005536": {
+    "path": "motion_traces/005536.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005542": {
+    "path": "motion_traces/005542.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005543": {
+    "path": "motion_traces/005543.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005563": {
+    "path": "motion_traces/005563.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005566": {
+    "path": "motion_traces/005566.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005567": {
+    "path": "motion_traces/005567.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005571": {
+    "path": "motion_traces/005571.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005580": {
+    "path": "motion_traces/005580.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005581": {
+    "path": "motion_traces/005581.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005585": {
+    "path": "motion_traces/005585.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005591": {
+    "path": "motion_traces/005591.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005596": {
+    "path": "motion_traces/005596.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005601": {
+    "path": "motion_traces/005601.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005605": {
+    "path": "motion_traces/005605.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005611": {
+    "path": "motion_traces/005611.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005612": {
+    "path": "motion_traces/005612.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005616": {
+    "path": "motion_traces/005616.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005619": {
+    "path": "motion_traces/005619.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005625": {
+    "path": "motion_traces/005625.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005633": {
+    "path": "motion_traces/005633.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005641": {
+    "path": "motion_traces/005641.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005660": {
+    "path": "motion_traces/005660.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005672": {
+    "path": "motion_traces/005672.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005678": {
+    "path": "motion_traces/005678.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005690": {
+    "path": "motion_traces/005690.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005691": {
+    "path": "motion_traces/005691.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005694": {
+    "path": "motion_traces/005694.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005699": {
+    "path": "motion_traces/005699.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005701": {
+    "path": "motion_traces/005701.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005717": {
+    "path": "motion_traces/005717.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005718": {
+    "path": "motion_traces/005718.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005728": {
+    "path": "motion_traces/005728.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005731": {
+    "path": "motion_traces/005731.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005735": {
+    "path": "motion_traces/005735.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005747": {
+    "path": "motion_traces/005747.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005756": {
+    "path": "motion_traces/005756.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005760": {
+    "path": "motion_traces/005760.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005767": {
+    "path": "motion_traces/005767.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005777": {
+    "path": "motion_traces/005777.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005778": {
+    "path": "motion_traces/005778.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005785": {
+    "path": "motion_traces/005785.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005787": {
+    "path": "motion_traces/005787.png",
+    "source_frames": 89,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005790": {
+    "path": "motion_traces/005790.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005797": {
+    "path": "motion_traces/005797.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005813": {
+    "path": "motion_traces/005813.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005832": {
+    "path": "motion_traces/005832.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005838": {
+    "path": "motion_traces/005838.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005845": {
+    "path": "motion_traces/005845.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005851": {
+    "path": "motion_traces/005851.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005852": {
+    "path": "motion_traces/005852.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005862": {
+    "path": "motion_traces/005862.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005863": {
+    "path": "motion_traces/005863.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005878": {
+    "path": "motion_traces/005878.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005880": {
+    "path": "motion_traces/005880.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005881": {
+    "path": "motion_traces/005881.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005883": {
+    "path": "motion_traces/005883.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005898": {
+    "path": "motion_traces/005898.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005910": {
+    "path": "motion_traces/005910.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005911": {
+    "path": "motion_traces/005911.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005917": {
+    "path": "motion_traces/005917.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005918": {
+    "path": "motion_traces/005918.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005929": {
+    "path": "motion_traces/005929.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005932": {
+    "path": "motion_traces/005932.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005933": {
+    "path": "motion_traces/005933.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005934": {
+    "path": "motion_traces/005934.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005942": {
+    "path": "motion_traces/005942.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005950": {
+    "path": "motion_traces/005950.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005959": {
+    "path": "motion_traces/005959.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005960": {
+    "path": "motion_traces/005960.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005967": {
+    "path": "motion_traces/005967.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005969": {
+    "path": "motion_traces/005969.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005970": {
+    "path": "motion_traces/005970.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005972": {
+    "path": "motion_traces/005972.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005982": {
+    "path": "motion_traces/005982.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "005983": {
+    "path": "motion_traces/005983.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "005986": {
+    "path": "motion_traces/005986.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006005": {
+    "path": "motion_traces/006005.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006013": {
+    "path": "motion_traces/006013.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006015": {
+    "path": "motion_traces/006015.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006016": {
+    "path": "motion_traces/006016.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006020": {
+    "path": "motion_traces/006020.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006022": {
+    "path": "motion_traces/006022.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006024": {
+    "path": "motion_traces/006024.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006025": {
+    "path": "motion_traces/006025.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006027": {
+    "path": "motion_traces/006027.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006056": {
+    "path": "motion_traces/006056.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006064": {
+    "path": "motion_traces/006064.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006085": {
+    "path": "motion_traces/006085.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006091": {
+    "path": "motion_traces/006091.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006092": {
+    "path": "motion_traces/006092.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006096": {
+    "path": "motion_traces/006096.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006098": {
+    "path": "motion_traces/006098.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006105": {
+    "path": "motion_traces/006105.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006108": {
+    "path": "motion_traces/006108.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006117": {
+    "path": "motion_traces/006117.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006118": {
+    "path": "motion_traces/006118.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006122": {
+    "path": "motion_traces/006122.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006123": {
+    "path": "motion_traces/006123.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006126": {
+    "path": "motion_traces/006126.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006128": {
+    "path": "motion_traces/006128.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006131": {
+    "path": "motion_traces/006131.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006133": {
+    "path": "motion_traces/006133.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006135": {
+    "path": "motion_traces/006135.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006140": {
+    "path": "motion_traces/006140.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006145": {
+    "path": "motion_traces/006145.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006147": {
+    "path": "motion_traces/006147.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006150": {
+    "path": "motion_traces/006150.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006154": {
+    "path": "motion_traces/006154.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006164": {
+    "path": "motion_traces/006164.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006166": {
+    "path": "motion_traces/006166.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006168": {
+    "path": "motion_traces/006168.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006181": {
+    "path": "motion_traces/006181.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006189": {
+    "path": "motion_traces/006189.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006196": {
+    "path": "motion_traces/006196.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006202": {
+    "path": "motion_traces/006202.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006208": {
+    "path": "motion_traces/006208.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006225": {
+    "path": "motion_traces/006225.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006227": {
+    "path": "motion_traces/006227.png",
+    "source_frames": 90,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006228": {
+    "path": "motion_traces/006228.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006229": {
+    "path": "motion_traces/006229.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006232": {
+    "path": "motion_traces/006232.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006234": {
+    "path": "motion_traces/006234.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006239": {
+    "path": "motion_traces/006239.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006244": {
+    "path": "motion_traces/006244.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006247": {
+    "path": "motion_traces/006247.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006250": {
+    "path": "motion_traces/006250.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006254": {
+    "path": "motion_traces/006254.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006255": {
+    "path": "motion_traces/006255.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006258": {
+    "path": "motion_traces/006258.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006259": {
+    "path": "motion_traces/006259.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006262": {
+    "path": "motion_traces/006262.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006277": {
+    "path": "motion_traces/006277.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006287": {
+    "path": "motion_traces/006287.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006292": {
+    "path": "motion_traces/006292.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006296": {
+    "path": "motion_traces/006296.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006308": {
+    "path": "motion_traces/006308.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006310": {
+    "path": "motion_traces/006310.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006326": {
+    "path": "motion_traces/006326.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006339": {
+    "path": "motion_traces/006339.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006355": {
+    "path": "motion_traces/006355.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006372": {
+    "path": "motion_traces/006372.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006382": {
+    "path": "motion_traces/006382.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006399": {
+    "path": "motion_traces/006399.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006402": {
+    "path": "motion_traces/006402.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006418": {
+    "path": "motion_traces/006418.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006421": {
+    "path": "motion_traces/006421.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006432": {
+    "path": "motion_traces/006432.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006450": {
+    "path": "motion_traces/006450.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006456": {
+    "path": "motion_traces/006456.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006459": {
+    "path": "motion_traces/006459.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006470": {
+    "path": "motion_traces/006470.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006474": {
+    "path": "motion_traces/006474.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006481": {
+    "path": "motion_traces/006481.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006483": {
+    "path": "motion_traces/006483.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006487": {
+    "path": "motion_traces/006487.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006492": {
+    "path": "motion_traces/006492.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006496": {
+    "path": "motion_traces/006496.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006503": {
+    "path": "motion_traces/006503.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006514": {
+    "path": "motion_traces/006514.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006520": {
+    "path": "motion_traces/006520.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006523": {
+    "path": "motion_traces/006523.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006524": {
+    "path": "motion_traces/006524.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006529": {
+    "path": "motion_traces/006529.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006546": {
+    "path": "motion_traces/006546.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006548": {
+    "path": "motion_traces/006548.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006572": {
+    "path": "motion_traces/006572.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006575": {
+    "path": "motion_traces/006575.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006593": {
+    "path": "motion_traces/006593.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006600": {
+    "path": "motion_traces/006600.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006614": {
+    "path": "motion_traces/006614.png",
+    "source_frames": 120,
+    "GT_frames": 121,
+    "model_frames": 121,
+    "all_native_frames_used": true
+  },
+  "006616": {
+    "path": "motion_traces/006616.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006624": {
+    "path": "motion_traces/006624.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006632": {
+    "path": "motion_traces/006632.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006633": {
+    "path": "motion_traces/006633.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006635": {
+    "path": "motion_traces/006635.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006636": {
+    "path": "motion_traces/006636.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006644": {
+    "path": "motion_traces/006644.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006645": {
+    "path": "motion_traces/006645.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006652": {
+    "path": "motion_traces/006652.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006666": {
+    "path": "motion_traces/006666.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006671": {
+    "path": "motion_traces/006671.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006674": {
+    "path": "motion_traces/006674.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006675": {
+    "path": "motion_traces/006675.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006677": {
+    "path": "motion_traces/006677.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006692": {
+    "path": "motion_traces/006692.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006700": {
+    "path": "motion_traces/006700.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006707": {
+    "path": "motion_traces/006707.png",
+    "source_frames": 120,
+    "GT_frames": 121,
+    "model_frames": 121,
+    "all_native_frames_used": true
+  },
+  "006708": {
+    "path": "motion_traces/006708.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006711": {
+    "path": "motion_traces/006711.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006713": {
+    "path": "motion_traces/006713.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006720": {
+    "path": "motion_traces/006720.png",
+    "source_frames": 119,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006721": {
+    "path": "motion_traces/006721.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006725": {
+    "path": "motion_traces/006725.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006726": {
+    "path": "motion_traces/006726.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006730": {
+    "path": "motion_traces/006730.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006738": {
+    "path": "motion_traces/006738.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006744": {
+    "path": "motion_traces/006744.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006753": {
+    "path": "motion_traces/006753.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006767": {
+    "path": "motion_traces/006767.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006769": {
+    "path": "motion_traces/006769.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006772": {
+    "path": "motion_traces/006772.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006773": {
+    "path": "motion_traces/006773.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006775": {
+    "path": "motion_traces/006775.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006783": {
+    "path": "motion_traces/006783.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006785": {
+    "path": "motion_traces/006785.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006787": {
+    "path": "motion_traces/006787.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006797": {
+    "path": "motion_traces/006797.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006804": {
+    "path": "motion_traces/006804.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006805": {
+    "path": "motion_traces/006805.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006808": {
+    "path": "motion_traces/006808.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006813": {
+    "path": "motion_traces/006813.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006828": {
+    "path": "motion_traces/006828.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006833": {
+    "path": "motion_traces/006833.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006840": {
+    "path": "motion_traces/006840.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006847": {
+    "path": "motion_traces/006847.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006848": {
+    "path": "motion_traces/006848.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006849": {
+    "path": "motion_traces/006849.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006859": {
+    "path": "motion_traces/006859.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006863": {
+    "path": "motion_traces/006863.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006869": {
+    "path": "motion_traces/006869.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006873": {
+    "path": "motion_traces/006873.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006874": {
+    "path": "motion_traces/006874.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006879": {
+    "path": "motion_traces/006879.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006886": {
+    "path": "motion_traces/006886.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006892": {
+    "path": "motion_traces/006892.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006896": {
+    "path": "motion_traces/006896.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006897": {
+    "path": "motion_traces/006897.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006905": {
+    "path": "motion_traces/006905.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006911": {
+    "path": "motion_traces/006911.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006915": {
+    "path": "motion_traces/006915.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006929": {
+    "path": "motion_traces/006929.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006949": {
+    "path": "motion_traces/006949.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006953": {
+    "path": "motion_traces/006953.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006955": {
+    "path": "motion_traces/006955.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006960": {
+    "path": "motion_traces/006960.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006963": {
+    "path": "motion_traces/006963.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006964": {
+    "path": "motion_traces/006964.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006965": {
+    "path": "motion_traces/006965.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006968": {
+    "path": "motion_traces/006968.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006974": {
+    "path": "motion_traces/006974.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "006980": {
+    "path": "motion_traces/006980.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006997": {
+    "path": "motion_traces/006997.png",
+    "source_frames": 91,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "006998": {
+    "path": "motion_traces/006998.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007001": {
+    "path": "motion_traces/007001.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007008": {
+    "path": "motion_traces/007008.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007009": {
+    "path": "motion_traces/007009.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007016": {
+    "path": "motion_traces/007016.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007018": {
+    "path": "motion_traces/007018.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007024": {
+    "path": "motion_traces/007024.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007028": {
+    "path": "motion_traces/007028.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007029": {
+    "path": "motion_traces/007029.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007034": {
+    "path": "motion_traces/007034.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007035": {
+    "path": "motion_traces/007035.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007064": {
+    "path": "motion_traces/007064.png",
+    "source_frames": 91,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007073": {
+    "path": "motion_traces/007073.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007075": {
+    "path": "motion_traces/007075.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007080": {
+    "path": "motion_traces/007080.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007085": {
+    "path": "motion_traces/007085.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007094": {
+    "path": "motion_traces/007094.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007096": {
+    "path": "motion_traces/007096.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007102": {
+    "path": "motion_traces/007102.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007107": {
+    "path": "motion_traces/007107.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007108": {
+    "path": "motion_traces/007108.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007111": {
+    "path": "motion_traces/007111.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007117": {
+    "path": "motion_traces/007117.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007119": {
+    "path": "motion_traces/007119.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007128": {
+    "path": "motion_traces/007128.png",
+    "source_frames": 120,
+    "GT_frames": 121,
+    "model_frames": 121,
+    "all_native_frames_used": true
+  },
+  "007129": {
+    "path": "motion_traces/007129.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007138": {
+    "path": "motion_traces/007138.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007140": {
+    "path": "motion_traces/007140.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007141": {
+    "path": "motion_traces/007141.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007161": {
+    "path": "motion_traces/007161.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007168": {
+    "path": "motion_traces/007168.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007169": {
+    "path": "motion_traces/007169.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007174": {
+    "path": "motion_traces/007174.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007183": {
+    "path": "motion_traces/007183.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007186": {
+    "path": "motion_traces/007186.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007190": {
+    "path": "motion_traces/007190.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007193": {
+    "path": "motion_traces/007193.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007200": {
+    "path": "motion_traces/007200.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007208": {
+    "path": "motion_traces/007208.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007211": {
+    "path": "motion_traces/007211.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007217": {
+    "path": "motion_traces/007217.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007230": {
+    "path": "motion_traces/007230.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007235": {
+    "path": "motion_traces/007235.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007252": {
+    "path": "motion_traces/007252.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007259": {
+    "path": "motion_traces/007259.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007260": {
+    "path": "motion_traces/007260.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007272": {
+    "path": "motion_traces/007272.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007295": {
+    "path": "motion_traces/007295.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007298": {
+    "path": "motion_traces/007298.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007321": {
+    "path": "motion_traces/007321.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007326": {
+    "path": "motion_traces/007326.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007346": {
+    "path": "motion_traces/007346.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007355": {
+    "path": "motion_traces/007355.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007370": {
+    "path": "motion_traces/007370.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007389": {
+    "path": "motion_traces/007389.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007409": {
+    "path": "motion_traces/007409.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007413": {
+    "path": "motion_traces/007413.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007415": {
+    "path": "motion_traces/007415.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007417": {
+    "path": "motion_traces/007417.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007429": {
+    "path": "motion_traces/007429.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007444": {
+    "path": "motion_traces/007444.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007451": {
+    "path": "motion_traces/007451.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007460": {
+    "path": "motion_traces/007460.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007470": {
+    "path": "motion_traces/007470.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007473": {
+    "path": "motion_traces/007473.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007474": {
+    "path": "motion_traces/007474.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007487": {
+    "path": "motion_traces/007487.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007489": {
+    "path": "motion_traces/007489.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007491": {
+    "path": "motion_traces/007491.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007497": {
+    "path": "motion_traces/007497.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007498": {
+    "path": "motion_traces/007498.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007510": {
+    "path": "motion_traces/007510.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007516": {
+    "path": "motion_traces/007516.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007517": {
+    "path": "motion_traces/007517.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007526": {
+    "path": "motion_traces/007526.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007528": {
+    "path": "motion_traces/007528.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007531": {
+    "path": "motion_traces/007531.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007536": {
+    "path": "motion_traces/007536.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007544": {
+    "path": "motion_traces/007544.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007549": {
+    "path": "motion_traces/007549.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007559": {
+    "path": "motion_traces/007559.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007563": {
+    "path": "motion_traces/007563.png",
+    "source_frames": 91,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007571": {
+    "path": "motion_traces/007571.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007572": {
+    "path": "motion_traces/007572.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007576": {
+    "path": "motion_traces/007576.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007584": {
+    "path": "motion_traces/007584.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007592": {
+    "path": "motion_traces/007592.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007593": {
+    "path": "motion_traces/007593.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007604": {
+    "path": "motion_traces/007604.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007607": {
+    "path": "motion_traces/007607.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007609": {
+    "path": "motion_traces/007609.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007612": {
+    "path": "motion_traces/007612.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007613": {
+    "path": "motion_traces/007613.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007621": {
+    "path": "motion_traces/007621.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007623": {
+    "path": "motion_traces/007623.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007635": {
+    "path": "motion_traces/007635.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007636": {
+    "path": "motion_traces/007636.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007637": {
+    "path": "motion_traces/007637.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007666": {
+    "path": "motion_traces/007666.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007675": {
+    "path": "motion_traces/007675.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007679": {
+    "path": "motion_traces/007679.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007688": {
+    "path": "motion_traces/007688.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007720": {
+    "path": "motion_traces/007720.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007730": {
+    "path": "motion_traces/007730.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007746": {
+    "path": "motion_traces/007746.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007767": {
+    "path": "motion_traces/007767.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007772": {
+    "path": "motion_traces/007772.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007788": {
+    "path": "motion_traces/007788.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007789": {
+    "path": "motion_traces/007789.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007790": {
+    "path": "motion_traces/007790.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007792": {
+    "path": "motion_traces/007792.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007794": {
+    "path": "motion_traces/007794.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007795": {
+    "path": "motion_traces/007795.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007808": {
+    "path": "motion_traces/007808.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007811": {
+    "path": "motion_traces/007811.png",
+    "source_frames": 90,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007814": {
+    "path": "motion_traces/007814.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007823": {
+    "path": "motion_traces/007823.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007829": {
+    "path": "motion_traces/007829.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007832": {
+    "path": "motion_traces/007832.png",
+    "source_frames": 120,
+    "GT_frames": 90,
+    "model_frames": 90,
+    "all_native_frames_used": true
+  },
+  "007853": {
+    "path": "motion_traces/007853.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  },
+  "007858": {
+    "path": "motion_traces/007858.png",
+    "source_frames": 120,
+    "GT_frames": 120,
+    "model_frames": 120,
+    "all_native_frames_used": true
+  }
+}

@@ -1,0 +1,2908 @@
+[
+  {
+    "sample_id": "000004",
+    "original_text": "don't stand in the beginning",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "文本仅删除开头站立，模型把参考回环跑改为长距离少转向持续跑，最大相对位移6.41米，明显超出Source/GT范围。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看24时段前/侧三页并核对全帧事实。Source/GT不作逐列语义对齐。GT直接跑且持续转向，模型前后段仍单向跑远；路径/距离改变保留1个AI图像候选。不是完整原速视频或全部原生帧观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000004.html"
+  },
+  {
+    "sample_id": "000044",
+    "original_text": "do it harder 4 times and sidestep left",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "模型长时段额外头颈后伸上仰；局部pitch 10.6至38.0度，Source -15.6至4.4度、GT -40.4至-15.3度，超过两参考上界加15度连续1.8秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图均已查看，再核对全帧范围与持续时长；只将额外上仰头保留为1例，出拳不足与侧步失败不充作非目标动作。此为AI图像候选，未看全原生帧/原速视频。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000044.html"
+  },
+  {
+    "sample_id": "000091",
+    "original_text": "need to use the opposite leg",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "换另一条腿时额外把头颈持续后仰；参考本有较轻仰头，模型将其放大并持续保持，属于中等证据候选。"
+      }
+    ],
+    "notes": "全身三页24时段双视角实际已查看，并读取完整帧facts。并非参考从未仰头，准确说法为未要求的仰头放大及持续化，强度弱于000096。Source/GT本已有行走位移，不把均值位移差另计为独立移动案例。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000091.html"
+  },
+  {
+    "sample_id": "000096",
+    "original_text": "use the opposite leg",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "只要求换腿，模型额外产生持续的极端仰头姿态，Source及真实目标都没有这种幅度。"
+      }
+    ],
+    "notes": "实际看完三页24时段双视角并核对全帧facts。Source原有轻度抬头已考虑，仍远低于模型全程幅度；头yaw在大pitch下会放大，未据此再单列大幅转头。此例与000091使用相关参考动作，不能把两条输出算成两个独立动作机制。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000096.html"
+  },
+  {
+    "sample_id": "000101",
+    "original_text": "open legs less",
+    "findings": [
+      {
+        "part": "left_arm",
+        "kind": "extra_observed",
+        "change": "只要求双腿少张开，模型还把双臂原有伸到头顶的过程改成较低的U形举臂，额外缩小了上肢动作幅度。"
+      }
+    ],
+    "notes": "根助手独立抽查了三页24时段双视角及原facts。保留未要求的双臂轨迹幅度减小；肘角完整范围与参考有重叠，故撤去任何“模型独有更大屈肘”的强表述。也可能存在上下肢开合的自然协同，仍为观察候选，未当因果或人工标注真值。",
+    "stage": "followup",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000101.html"
+  },
+  {
+    "sample_id": "000106",
+    "original_text": "do it to the diagonal right, faster, after turning",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "调整转身后的动作方向和速度时，模型额外长时把下巴抬高，仰头幅度与持续程度比Source和GT明显增大。"
+      }
+    ],
+    "notes": "根助手实际复看三页24时段前侧图并读完整范围。中等证据：头部全程范围与参考上沿有部分重叠，未达到完整上沿加15度的连续阈值；根据持续姿态及均值差保留，不能说每个模型帧均独有。开头短促抬腿/后坐不另计。",
+    "stage": "followup",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000106.html"
+  },
+  {
+    "sample_id": "000124",
+    "original_text": "Do the same faster the second time.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求第二次动作更快，模型额外大幅仰头，幅度超出Source及GT所有时段。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "模型额外把右手抬到头旁，Source及GT都没有这么高的右手位置。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角。头颈局部pitch模型均值52.58度，Source16.58、GT16.77；Source本已能抬至43.20度，因此准确描述为额外加大仰头幅度，模型最高79.39度，超过两者全帧上限再留15度余量38.3%，最长1.4秒。右腕最高模型72.20厘米、Source29.70、GT15.95厘米（相对骨盆），超出双方全片范围再留10厘米余量21.7%，最长0.87秒。仅修改速度不要求这两项幅度/位置变化。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/000124.html"
+  },
+  {
+    "sample_id": "000169",
+    "original_text": "hit lower with knees bent",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "只要求屈膝向低处击打，模型约1.3–1.67秒额外踢出左腿；Source与GT全24采样时段均为换步和拳击，不含同类直腿前踢。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段双视角后保留直腿前踢；初查写右腿，现按解剖侧和左膝伸直的事实核对更正为左腿。膝角范围本身没达到预设越界裕量，不把均值当证明；这里证据是完整可见的向前伸腿踢击轨迹与文本/两参考全片动作类型不同。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000169.html"
+  },
+  {
+    "sample_id": "000219",
+    "original_text": "Take smaller careless steps instead of hasty.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "文本只改小而随意的步子，模型额外持续偏头仰看；局部pitch超过两参考上界加15度连续3.90秒，yaw亦偏出两参考范围，未称180度转头。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图均实际查看后核全帧范围。保留非目标头颈偏转/上仰1例；步行消失或转身不足不充作无关新增动作。AI图像候选，未观看全原生帧视频。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000219.html"
+  },
+  {
+    "sample_id": "000236",
+    "original_text": "sit down quicker.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求坐下快些，模型前半站立时额外持续极端低头；局部head_pitch最低−83.6度，两参考最低−22.7度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段确认极端颈屈不是坐下时序差异；全片局部head_pitch低于两参考最低值再减15度占51.7%、最长2.07秒。坐下慢与路径遗漏是另一主编辑问题。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000236.html"
+  },
+  {
+    "sample_id": "000289",
+    "original_text": "the first kick should happen slightly later and second kick lower",
+    "findings": [
+      {
+        "part": "whole_body",
+        "change": "开头新增低蹲姿态及随后起身",
+        "kind": "new_output_candidate"
+      }
+    ],
+    "notes": "复核后保留候选：踢腿时间/高度编辑新增开头低蹲及起身片段。它涉及双腿联合姿态，单个膝角的整体分布不能完整描述。初版侧视大幅踢腿阶段有裁切，已安排v2修复；相关低蹲部分完整可见。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000289.html"
+  },
+  {
+    "sample_id": "000298",
+    "original_text": "keep your legs still and rotate your arms instead of extending them on top of your head.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "文本只改腿保持与臂旋转，模型额外极端颈/头前屈；head_pitch最小−78.3度，源最小−47.4、GT−30.7。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "实际看三页24时段并读全片facts后保留头颈前屈。head_pitch为上胸参考下的颈头局部方向，低于两参考最低值再减15度占39.2%、最长1.40秒；不是全局头朝向结论。GT本身仍有开合跳和举臂，不用GT与源某单时刻差异确认此项。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000298.html"
+  },
+  {
+    "sample_id": "000336",
+    "original_text": "Flip sides, i.e. start with your right arm and left leg, facing opposite",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "kind": "extra_observed",
+        "change": "要求交换动作侧别和朝向，模型额外出现更大的身体侧倒，最大约39度；参考虽然有较小侧倾，但没有模型这种幅度。"
+      }
+    ],
+    "notes": "根助手实际复看三页24时段双视角并新增有方向的侧倾核对。纠正“参考只前俯”的绝对说法：参考也有侧倾。总torso_tilt大小相近不能判定平面相同，按骨盆横轴分量核对后仅保留放大的侧倾片段，不称全程新侧倒。",
+    "stage": "followup",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000336.html"
+  },
+  {
+    "sample_id": "000465",
+    "original_text": "just take a single step",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "单步编辑伴随前半段持续深低头，局部pitch比两参考下界低15度以上连续2.30秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_leg",
+        "change": "模型后段额外深蹲，左膝超过两参考完整上界加15度连续0.80秒，骨盆相对当前踝最低0.535米。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_leg",
+        "change": "右膝同样深蹲，超过两参考完整上界加15度连续0.70秒，参考主要为较直腿弯腰。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "实际看三页24时段前侧图并核对全Source/GT范围及持续时间，保留深低头/深蹲合为1例。弯腰伸手缺失不算新增。AI图像候选，非完整视频或全原生帧视觉观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000465.html"
+  },
+  {
+    "sample_id": "000524",
+    "original_text": "keep hands placed outside of the hips.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "持续额外低头：模型比GT平均再低约56.2°",
+        "kind": "new_output_candidate"
+      },
+      {
+        "part": "whole_body",
+        "change": "应保留的坐下动作丢失",
+        "kind": "preservation_loss"
+      }
+    ],
+    "notes": "复核后保留：手放在髋外的编辑新增持续明显低头。Source与GT本有自然头部变化，不能因均值差超过旧5°门槛就忽略模型更极端的额外低头。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000524.html"
+  },
+  {
+    "sample_id": "000525",
+    "original_text": "Get up slightly later.",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "只要求稍晚起身，模型把起始椅坐改为持续低位深蹲，左膝超过两参考上界加15度连续1.93秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_leg",
+        "change": "右腿同为深蹲支撑而非参考椅坐，膝屈最高153.2度、骨盆相对当前踝最低0.164米；非起身时序变化本身。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图均已实际查看，再核全帧事实。起始椅坐变深蹲保留1个AI图像候选，起身早晚失败另记；采用相对当前踝高度避免把全局漂移当站姿差。未看完整原速视频。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000525.html"
+  },
+  {
+    "sample_id": "000540",
+    "original_text": "Instead of making a full turn, turn to the right about 90 degrees.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "只要求改变爬行转身角度，模型额外持续把下巴抬高，头颈后仰明显超过Source和GT的全程幅度。"
+      },
+      {
+        "part": "torso_pelvis",
+        "kind": "extra_observed",
+        "change": "爬行过程中，模型骨盆相对当前支撑侧低踝的平均高度比GT高约11厘米；属于附加姿态抬高候选。"
+      }
+    ],
+    "notes": "实际看完三页24时段双视角及全帧facts。主要转角失败与额外抬下巴/抬臀分别记录，后者是同一案例内多项观察，不增加样本数；骨盆高度使用当前帧低踝参照，避免把global Z漂移错叫抬臀。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000540.html"
+  },
+  {
+    "sample_id": "000569",
+    "original_text": "take a smaller left step and sit leaning your back more",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "额外反向转身约120°后坐下",
+        "kind": "new_output_candidate"
+      }
+    ],
+    "notes": "复核后保留：更小左步及后仰坐下的编辑新增约120°的反向转身。初查“接近半圈”只是视觉描述，量化后修正为约120°。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000569.html"
+  },
+  {
+    "sample_id": "000581",
+    "original_text": "sit slightly higher ",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "坐下后右手额外抬向胸前，最高比GT高约23.9厘米",
+        "kind": "new_output_candidate"
+      }
+    ],
+    "notes": "复核后只保留右手额外抬高。初查“双手额外抬高”过宽，左手单独变化不予确认。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000581.html"
+  },
+  {
+    "sample_id": "000849",
+    "original_text": "Lower the left elbow and raise the opposite hand while gesturing.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "只要求调整肘和手的手势，模型额外让头部持续大幅侧歪并后靠；这是基于前侧mesh的姿态观察，未把head yaw误当侧倾角。"
+      }
+    ],
+    "notes": "三页24时段双视角已实际查看，facts也已核对。GT末段本有轻微歪头，准确结论为模型新增更极端且全程固定的歪头姿态；现有头俯仰、转向曲线不直接测量侧倾，未以其范围重叠否认或量化侧歪。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000849.html"
+  },
+  {
+    "sample_id": "000899",
+    "original_text": "take bigger steps and move your arms less",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "要求增大步幅、减少摆臂，模型却在开始约0.77秒额外极深低头，幅度显著超过Source及GT。"
+      }
+    ],
+    "notes": "已实际看三页24时段双视角及完整帧facts。保留的是起始一段新增低头而非仅模型与GT均值不同；接近垂直低头时yaw出现数值放大，不计近180度转头。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/000899.html"
+  },
+  {
+    "sample_id": "001022",
+    "original_text": "do not rotate the arm around",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "模型额外抬起左臂并弯曲左肘，Source和GT左臂均低垂。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "both_legs",
+        "change": "模型还额外扩大双脚间距，真实水平距离比GT平均大约12.7厘米。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，保留左臂抬高和双脚变宽两项；一条输出仍只计一个案例。左上臂抬角模型均值41.58度、GT12.52度，模型81.7%的帧超过两参照完整上限再留15度余量，最长3.27秒。左腕均高模型18.05厘米、GT-6.00厘米（相对骨盆）。双脚真实水平距离均值模型35.57厘米、GT22.88厘米，额外约12.69厘米；此处用真实水平距离，和旧报告髋参考横向投影定义有别，不混用逐帧显示值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/001022.html"
+  },
+  {
+    "sample_id": "001114",
+    "original_text": "turn 90 degrees right ",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "kind": "extra_observed",
+        "change": "仅要求爬行时右转90度，模型却在结尾额外抬膝、抬臀，变成接近脚支撑的前弯蹲姿；Source与GT没有起身过程。"
+      }
+    ],
+    "notes": "已实际查看三页24时段前侧双视角和完整帧facts。不是将global Z曲线升高称为起身：本例global脚踝反而下降，真实变化依据末段膝支撑消失及骨盆相对当前踝增高。末段新姿态与主转向失败分开。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001114.html"
+  },
+  {
+    "sample_id": "001190",
+    "original_text": "don't swinging arm to the right.",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求别向右摆臂，模型增加贯穿多时段的头部侧倾，参考两片段头较正；侧倾判断来自前侧图，现有pitch/yaw标量不代表roll量。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "实际查看全部三页24时段前/侧图并核完整参考范围。头侧倾保留1个AI图像候选；不将pitch/yaw正常误作无侧倾证据，也不把手臂时序不足算额外。未看完整原速视频。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001190.html"
+  },
+  {
+    "sample_id": "001218",
+    "original_text": "take a jump at the end",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求末段加跳，模型额外将已有轻低头加深为持续极端颈屈；局部head_pitch模型−89.7至−50.5度，源−44.0至−8.3度、GT−9.9至46.7度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段双视角及全帧facts后保留；低于两参考最低值再减15度占83.3%、最长2.50秒。用强化的极端颈屈表述，未声称源从未低头。跳跃遗漏与本项分开。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001218.html"
+  },
+  {
+    "sample_id": "001262",
+    "original_text": "slow down",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求放慢蹲起，模型末段额外举双手过头，左腕相对骨盆最大高度0.778米，参考最高0.588米。",
+        "kind": "extra"
+      },
+      {
+        "part": "right_arm",
+        "change": "右手同时过头，右腕相对骨盆最高0.801米，参考最高0.575米。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段双视角确认前举轨迹变成末段过头，不依赖逐帧阶段对应。抬臂角局部范围并未超过GT全范围，不能用该角度虚称越界；采用mesh及腕相对骨盆高度，全片左/右腕超参考最高值加10厘米最长1.23/1.27秒。额外身体高度漂移尚未单独认定。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001262.html"
+  },
+  {
+    "sample_id": "001289",
+    "original_text": "cross your legs",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "只要求交叉双腿，模型额外持续极深低头；这种颈部屈曲幅度在Source和GT均没有出现。"
+      }
+    ],
+    "notes": "实际查看三页24时段双视角及全帧facts。纠正初查可能误称Z上浮：坐姿高低和地面接触错误不等于坐标向上漂移。只以极深头颈前屈作为清晰额外变化，交叉腿失败单独记录。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001289.html"
+  },
+  {
+    "sample_id": "001338",
+    "original_text": "limp more quickly",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求跛行更快，模型额外持续极端颈/头前屈，局部head_pitch模型−74.7至−53.7度，两参考最低−45.1度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "实际看三页24时段并读全帧范围；局部head_pitch低于两参考最低值再减15度占98.3%、最长3.93秒。模型head_yaw在极端俯仰下有角度奇异风险，不把−156度均值写成真实回头；仅保留mesh清晰支持的极端颈屈。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001338.html"
+  },
+  {
+    "sample_id": "001554",
+    "original_text": "don't bow as deep or as quickly",
+    "findings": [
+      {
+        "part": "right_arm",
+        "kind": "extra_observed",
+        "change": "只要求鞠躬更浅、更慢，模型额外使双臂持续向身体两侧张开，连站直阶段也出现；右臂证据更强，左臂幅度较小。"
+      }
+    ],
+    "notes": "实际查看三页24时段双视角与完整帧facts。不是把本来要求的鞠躬深度差记成额外变化；主要观察站直阶段参考手臂自然贴身而模型向外张开，并且进入鞠躬后仍保持更大张臂角。此例幅度中等，左右臂两项变化仍只计一个输出案例。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001554.html"
+  },
+  {
+    "sample_id": "001562",
+    "original_text": "do it little slower",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只要求稍慢，模型把左手由腰腹前往返改为持续胸前收肘；肘屈101至109度、腕相对骨盆高0.231至0.272米，参考Source腕最高0.166、GT0.231米，且主要在腰腹。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "全部三页24时段前/侧图实际查看，再核全帧范围。GT某些帧肘角接近模型，不能以超界判定；但模型全段胸前高位和收肘轨迹改变清楚，保留1个AI图像候选。速度失败与空间姿态额外变化分开。非完整视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001562.html"
+  },
+  {
+    "sample_id": "001569",
+    "original_text": "move the hands slower",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求慢些，模型增加左肘深收及双手靠近嘴颈的姿态，左肘119至131度，超过两参考上界加15度连续2.97秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "head_neck",
+        "change": "模型头部持续偏向侧方并较参考更斜，局部yaw超过两参考完整上界加15度达4秒；不解释为世界朝向或180度转头。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际看三页24时段双视角，核全Source/GT范围及持续时间。源本有偏头及脸侧手势，但模型收拢双手和加深头部侧偏不是简单减速；保留1例、多部位不膨胀计数。AI图像候选，非完整原速视频。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001569.html"
+  },
+  {
+    "sample_id": "001571",
+    "original_text": "move the hands faster",
+    "findings": [
+      {
+        "part": "arms",
+        "change": "速度编辑伴随双手额外分开约13.7厘米",
+        "kind": "new_output_candidate"
+      }
+    ],
+    "notes": "复核后保留：只要求手部更快，却新增双手相互分开的姿态偏移，模型比GT平均多约13.7厘米。没有根据相同时刻或手腕高度差来判定。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001571.html"
+  },
+  {
+    "sample_id": "001588",
+    "original_text": "rotate the hand slower",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只要求转手慢一点，模型却持续把左手从腰腹位置抬到脸前。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角。左腕相对骨盆均高Source11.36、GT8.00、模型49.92厘米；模型最低44.50厘米，仍高于Source/GT所有帧的最高24.22厘米，全部120帧超出完整参考上限再留10厘米余量，持续4秒。文本虽涉及同一只手，但只要求速度改变，不能把模型额外举手自动归到要求内。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001588.html"
+  },
+  {
+    "sample_id": "001806",
+    "original_text": "stand up straight",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求站直，模型最初左肘额外升至肩上并折臂；抬角最大101.6度，两参考最大55.3度。",
+        "kind": "extra"
+      },
+      {
+        "part": "right_arm",
+        "change": "模型初段右肘额外弯曲、手向外摊，屈肘最大106.6度，两参考最大51.1度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段及全帧facts后保留左抬肘/双臂异常弯曲，左臂超过两参考最大值加15度最长0.30秒；右肘屈曲超过参考最大值加15度最长0.63秒。GT开始也会张臂，但没有模型同样抬肘折臂姿势，不能只说参考手臂完全不变。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001806.html"
+  },
+  {
+    "sample_id": "001811",
+    "original_text": "keep legs closer together",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求双腿靠近，模型额外持续极端低头，幅度远大于Source及GT。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角。头颈局部pitch模型均值-74.49度，Source-16.93、GT-27.72；模型全帧-82.39至-68.63度，Source/GT完整下限-33.98度，全部90帧超过低头方向15度余量，持续3秒，保留持续极端低头。另如实记录起始约0.17秒左臂过高，但因仅在边界短暂出现，不把它计成另一例或同等稳定的手臂现象。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001811.html"
+  },
+  {
+    "sample_id": "001900",
+    "original_text": "gyrate hips",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "仅要求髋绕动，模型约0.63–1.43秒另举右臂过头；Source与GT全片无同类高举，右臂抬角最大155.3度，两参考最大41.6度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "实际看三页24时段双视角并读全帧facts后保留右臂高举候选；初查把它记作左臂，现按人体解剖侧及right_arm_elevation纠正为右臂。全片右臂抬角超过两参考最大值再加15度的比例38.9%、最长1.17秒。GT相对Source确实改变了手臂位置，但均未出现过头高举；此结论是非预期编辑候选，不是训练伪相关成因证明。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/001900.html"
+  },
+  {
+    "sample_id": "002403",
+    "original_text": "move slightly faster",
+    "findings": [
+      {
+        "part": "root_motion",
+        "kind": "extra_observed",
+        "change": "只要求稍加快动作，却把参考中的近原地抬腿动作变成持续平面走移；模型最大离开起点约2.07米，Source/GT最高约0.13米。"
+      }
+    ],
+    "notes": "实际查看三页24时段前侧双视角、完整原始帧轨迹和verified_facts。镜头跟随人物骨盆，不能从人体始终居中推断未移动，因此另用原始世界坐标XY位移核对。全局Z漂升与姿态高度分开，未把膝部动作不够或前俯不足扩充为独立额外动作。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/002403.html"
+  },
+  {
+    "sample_id": "002404",
+    "original_text": "move to the opposite sides",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "只要求动作换到另一侧，模型中后段额外将右手举过头顶，Source与GT均无这一动作。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角及全帧补充量化。保留中后段额外右臂过头动作：右上臂抬角模型最高111.06度、Source63.16、GT62.53度，超出双方全片上限再留15度余量持续0.43秒；右腕相对骨盆模型最高78.26厘米、Source30.10、GT26.98厘米，超出全片上限再留10厘米余量持续0.53秒。侧弯模型最高38.34度，但Source/GT原本也有最高约27度的侧倾，所以只称伴随加大侧弯，不单独冒充GT从未发生的动作。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/002404.html"
+  },
+  {
+    "sample_id": "002560",
+    "original_text": "instead of clockwise do counterclockwise motion 4 times and then counterclockwise",
+    "findings": [
+      {
+        "part": "right_arm",
+        "kind": "extra_observed",
+        "change": "只要求调整原有圆周动作的方向与次数，模型后段额外将非主要操作侧的右臂抬起张开，Source/GT没有相应大幅右臂抬举。"
+      }
+    ],
+    "notes": "三页24时段双视角与全帧facts均实际核对。准确定位为约3秒后的右臂抬举，不是左臂原本就要求做的圆周；原始文本本身重复写counterclockwise，已原样保留，未擅自改写指令。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/002560.html"
+  },
+  {
+    "sample_id": "002626",
+    "original_text": "move more slowly",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "只要求卷腹动作慢一点，模型额外抬高骨盆并展开躯干，产生近臀桥姿态。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，保留仅要求减速却额外抬髋的候选。为排除全局Z平移，使用每帧骨盆减当帧最低脚踝：Source范围3.82至6.27厘米、GT-0.93至7.53厘米，模型22.24至41.55厘米，全部90帧超过两者完整上限再留10厘米余量，持续3秒。脚踝自身相对初始高度仅小幅变化，额外抬髋不是整个人单纯上移。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/002626.html"
+  },
+  {
+    "sample_id": "002681",
+    "original_text": "don't shift weight on feet",
+    "findings": [
+      {
+        "part": "root_motion",
+        "kind": "extra_observed",
+        "change": "要求消除脚上重心转移，模型却新增明显的整体转向，约64度；Source及GT没有这种转向幅度与方向。"
+      }
+    ],
+    "notes": "实际查看三页24时段双视角并读取相对初始骨盆朝向全帧曲线。纠正初查可能夸大的背向说法，只报告约64度侧转；每条片段仅去除初始固定yaw，未用初始朝向差代替动作中转向。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/002681.html"
+  },
+  {
+    "sample_id": "002691",
+    "original_text": "slide in opposite direction",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "仅要求反方向滑，模型末段新增双腿低蹲；左膝超过两参考完整上界加15度连续0.57秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_leg",
+        "change": "右膝同时明显深屈，超过两参考完整上界加15度连续0.67秒；骨盆相对当前踝最低0.562米，对照最低0.734米。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "实际看三页24时段双视角后核全帧范围和持续时间。双膝低蹲有超出参考完整姿态支持，保留1个AI图像候选。主滑行/反向移动未完成另记，不当新增动作；非完整原速视频复核。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/002691.html"
+  },
+  {
+    "sample_id": "002921",
+    "original_text": "don't rotate the right army face on left side and move hands from front of body to the side of the hips",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "要求脸向左并改手轨迹，模型却全段持续极端颈/头前屈；局部pitch -73.6至-69.7度，参考最低-31.1度，超两参考下界减15度连续3.0秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "实际看三页24时段前侧图再核全帧事实。明确保留深低头1个AI图像候选，不能把极端pitch时局部yaw的-115度解释为世界回头或180转头。手部冻结/向左转脸失败另记；未看完整原速视频。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/002921.html"
+  },
+  {
+    "sample_id": "002975",
+    "original_text": "rotate wrists in clockwise direction",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "只要求顺时针转手腕，模型额外持续低头，Source与真实目标保持近平视。"
+      },
+      {
+        "part": "right_arm",
+        "kind": "extra_observed",
+        "change": "模型额外将右上臂抬到更高位置并固定，超出Source和GT完整幅度；左臂没有同等超出。"
+      }
+    ],
+    "notes": "实际查看三页24时段双视角与完整帧facts。量化头部为相对上胸的颈头角度，右臂以躯干为参考抬举角核对。Source/GT原有较宽站姿已考虑，不把GT脚较近的均值差单独扩充案例。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/002975.html"
+  },
+  {
+    "sample_id": "003001",
+    "original_text": "keeping hands fixed tilt head left then right then return to center and rotate neck anticlockwise",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "只要求保持手固定并转动头颈，模型额外出现约21厘米的整体平移。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_arm",
+        "change": "模型左肘额外屈曲、手移到髋前，GT左手保持低垂。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角并核对全帧数值。模型相对起始根节点最大水平偏移21.09厘米，Source1.56、GT1.49厘米；超出双方完整范围再留10厘米余量占47.5%，连续1.9秒。左肘模型42.05至48.34度，Source最高30.53、GT最高27.96，变化持续且与保持手固定不符。手位/肘部变化幅度中等，整体位移证据更明确。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/003001.html"
+  },
+  {
+    "sample_id": "003007",
+    "original_text": "start by tilting head to the right and then rotate neck anticlockwise once",
+    "findings": [
+      {
+        "part": "both_arms",
+        "change": "仅编辑头颈，模型额外把双臂举到身前。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "both_legs",
+        "change": "模型额外变成宽站屈膝姿态，双脚间距约为GT的四倍。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "模型额外产生约31厘米的整体水平位移，Source和GT基本原地。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，并核对全帧四肢和根节点。双脚真实水平距离均值Source14.85、GT19.98、模型78.50厘米，模型每帧均比两参照完整上限再多10厘米以上。左右上臂模型均抬高，全部120帧超出两参照完整范围再留15度余量。相对初始位置的最大水平位移模型30.64厘米，Source3.19、GT1.49厘米。三种额外变化均在只编辑头颈的指令之外，整条输出仍只算一个案例。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/003007.html"
+  },
+  {
+    "sample_id": "003026",
+    "original_text": "first tilt neck on the left return to center then rotate anticlockwise from the left",
+    "findings": [
+      {
+        "part": "both_legs",
+        "change": "只要求头颈倾斜和旋转，模型额外持续宽站并轻度屈膝，双脚距离增加约17厘米。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角并核对全帧。双脚真实水平距离均值Source19.96、GT19.98、模型36.97厘米；模型范围35.42至38.56厘米，Source/GT完整上限20.15厘米，全部120帧超过完整上限再留10厘米余量。双膝也更弯，但只是约22至23度的轻度屈膝，不夸写为深蹲。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/003026.html"
+  },
+  {
+    "sample_id": "003101",
+    "original_text": "turn from the right side instead of left",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "仅要求改转身侧，模型后段右手持续抬过头顶：右上臂最高122.5度、参考最高53.2度；腕相对骨盆最高0.712米、参考0.432米，超参考上界加0.1米连续1.27秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段双视角实际看完并核全帧范围。保留右手额外高举1例；撤回初查独立后仰头描述（局部pitch均值与Source相近），头转向与主要求有关不单列。AI图像候选，非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003101.html"
+  },
+  {
+    "sample_id": "003165",
+    "original_text": "instead of moving both legs from side to side spread arms",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "要求把侧移腿改为张臂，模型额外持续双腿半坐蹲姿；骨盆相对当前踝低于两参考完整下界减0.1米连续3.53秒，结合前侧图支持新低姿。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_leg",
+        "change": "右腿同步持续深屈；单帧膝角完整范围接近Source，但持续半蹲形态/高度与两参考明显不同。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "实际查看三页24时段前侧图并核全帧范围及持续时间。保留持续双腿半蹲1个AI图像候选，张臂未完成另记。相对当前踝高度排除全局Z误判；不是完整原速视频或全部原生帧观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003165.html"
+  },
+  {
+    "sample_id": "003213",
+    "original_text": "jump twice instead of lifting feet",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "要求跳两次，模型增加反复的小幅屈伸/弹起周期，图像与全帧高度曲线一致支持超过两个周期；不精确声称每峰都是双脚离地跳。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_leg",
+        "change": "右腿同步重复小屈伸/弹起，与左腿合为多余重复动作候选。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已逐页看三页24时段前侧图，并查看既有全帧motion_traces/003213.png、核完整参考范围。保留重复小弹起1例；GT两次主要高度峰，模型多次较小峰且采样图有反复低蹲/弹起。接触事件未逐帧验证，需人工视频复核精确跳数。AI图像候选，非完整视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003213.html"
+  },
+  {
+    "sample_id": "003322",
+    "original_text": "instead of crawling out in the right direction straight",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "方向编辑额外增加起始半站到爬姿的下降准备阶段，GT全程低位爬行。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "24时段双视角显示模型约0–0.8秒增加从半站/蹲姿下降到四肢爬姿的准备动作，GT在全片均为低位爬行，文本仅改爬方向。全帧同帧骨盆−脚踝范围模型0.27–0.75米、GT0.29–0.33米支持起始高姿；Source末尾有起身，因此不声称该姿态完全不在Source出现。保留相对GT多出的起始下降阶段。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003322.html"
+  },
+  {
+    "sample_id": "003344",
+    "original_text": "shake the head while doing the action and don't tilt the head on the left side",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "头部指令伴人物左臂额外高抬肘并向额头前伸，GT为侧扶头。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。文本只改头部动作；GT虽有左手扶头，但从未出现模型的高抬肘、向脸前伸手的整段姿态，保留左臂额外形变候选。全帧左上臂抬角模型最大105.5度、GT76.4度、Source45.5度，平均70.3/56.7/29.5度；未把头主目标失败另计。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003344.html"
+  },
+  {
+    "sample_id": "003365",
+    "original_text": "in stead of dancing macarena make waves with arms",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "波浪臂编辑伴初段持续深蹲前倾。",
+        "kind": "unrequested_extra_candidate"
+      },
+      {
+        "part": "root_motion",
+        "change": "模型额外整体转到侧向，GT基本维持朝向。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。保留波浪臂编辑伴初段深屈膝前倾和整体转向；GT后段虽有轻跳、不能把所有膝屈都算额外，但无模型初段持续深蹲。全帧同帧骨盆−脚踝最低0.63米(模型)/0.76米(GT)；躯干倾角最大39.2/14.7度；相对初始根部转角最大63.6/15.0度，Source不超过约12度。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003365.html"
+  },
+  {
+    "sample_id": "003370",
+    "original_text": "sit a bit higher",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "坐高编辑伴持续额外深低头，GT未有。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。只保留文本未要求的持续深低头；GT未出现，Source偶有轻低头但不及模型。颈头相对上胸俯仰均值模型-49.6度/GT+11.2度/Source-9.2度，模型最小-71.3、参考最小-34.2度。坐高失败另记，躯干均值8.8度与GT相同，不能把视觉头颈弯曲夸成独立大幅躯干前屈。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003370.html"
+  },
+  {
+    "sample_id": "003374",
+    "original_text": "put hands slower up and closer to each other do not turn to the sides",
+    "findings": [
+      {
+        "part": "left_leg",
+        "kind": "extra_observed",
+        "change": "调整抬手速度和两手距离时，模型额外把双脚站距增宽约19厘米；Source和GT的脚距全程基本稳定。"
+      }
+    ],
+    "notes": "已实际查看三页24时段前侧双视角与全帧facts。以真实XY踝间距核对，不把身体转向造成的单视角投影误认作脚距。双脚同一事件只计一个输出样本。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003374.html"
+  },
+  {
+    "sample_id": "003404",
+    "original_text": "delay the downward movement just a little bit",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "延迟坐下编辑伴更大的整体侧转，GT未到该朝向。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。只延迟下降的文本下，模型在下降后转到侧向，GT/Source基本仍原朝向。全帧相对初始根部偏航模型最小-45.0度，GT-21.4度、Source-15.1度；保留额外整体转向幅度候选，未称完整转背。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003404.html"
+  },
+  {
+    "sample_id": "003408",
+    "original_text": "start later and do one jump instead of a few",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只跳一次编辑伴新增开合跳式双臂高举。",
+        "kind": "unrequested_extra_candidate"
+      },
+      {
+        "part": "right_arm",
+        "change": "右臂同样高举，真实GT保持低位。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。文本只要求推迟且只跳一次，GT跳一次时双臂低位；模型加入开合跳式双臂高举，Source也无高臂。全帧双上臂最高约103度，GT与Source均低于28度；保留额外双臂高举，跳多次另记主次数失败。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003408.html"
+  },
+  {
+    "sample_id": "003497",
+    "original_text": "keep the legs straight instead of crossing the left leg on the right one",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "腿部编辑伴随躯干额外前倾约20.3°",
+        "kind": "new_output_candidate"
+      }
+    ],
+    "notes": "复核后保留：取消翘腿的编辑伴随持续额外躯干前倾，较GT平均增加约20.3°。Source与GT躯干本来基本保持，旧文本筛查把运动链范围放得过宽。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003497.html"
+  },
+  {
+    "sample_id": "003640",
+    "original_text": "do it slower",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "放慢动作伴更大整体侧转并保持，未要求且GT未达到该幅度。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。文本仅慢一些，模型主要侧转后静止，GT仍小幅正向摆动。保留更大侧转候选、纠正初查转背措辞：模型相对初始偏航最低-48.6度，GT-27.1度、Source-21.6度，不能称转背。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003640.html"
+  },
+  {
+    "sample_id": "003687",
+    "original_text": "bring arm down lower and make a swiping motion upwards",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "手臂编辑伴持续额外仰头，真实GT没有。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。降低再上挥手臂的文本下，模型全程额外仰头，GT没有。颈头相对上胸俯仰模型20.8–33.0度、均值27.8度，GT-3.0–4.8度，Source1.6–15.3度；mesh躯干直立也支持这是头颈额外伸展。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003687.html"
+  },
+  {
+    "sample_id": "003705",
+    "original_text": "don't turn back",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "不转身的爬行编辑中，模型末段额外起身至近站姿，GT保持爬行。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。保留末段约2.3秒后额外起身，GT全片低位爬行，Source末尾也仅低位单膝、不是模型近站姿；文字只要求别转回去。全帧同帧骨盆−最低踝模型最高0.84米，Source0.45米、GT0.33米；转向失败与额外起身分开。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003705.html"
+  },
+  {
+    "sample_id": "003710",
+    "original_text": "don't do the initial motion and cross your legs",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "交腿指令之外，模型在近固定团坐姿态下产生约0.19m全局持续下沉，Source和GT未出现该方向及幅度的脚部global漂移。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留全局下沉候选，而非凭静态团坐/未交腿判额外。全120帧最低踝相对初始M-0.193至0m，低于两参考全范围下界减0.1m占44.2%、连续1.77秒；global骨盆0.360降至0.175m，距当前踝高度只在0.167–0.204m。三页显示姿态几乎恒定，轨迹辅助显示global高度持续下降；旧轨迹右上标题实际仍画global高度，本结论以verified_facts区分字段。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003710.html"
+  },
+  {
+    "sample_id": "003746",
+    "original_text": "turn 90 degrees more",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "增加转向的爬行编辑伴持续额外垂头，GT并未垂到此程度。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。补充并主要保留未要求的持续低头：颈头相对上胸俯仰模型全范围-46.8至-26.3度，GT-1.4至27.2度，Source-13.9至10.0度。原初查“近站立”不准确，模型仍蹲伏撑手；骨盆较高也是原爬姿保持失败，不称站立。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003746.html"
+  },
+  {
+    "sample_id": "003795",
+    "original_text": "crawl to the opposite side",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "反方向爬行编辑多出起始脚蹲到跪爬的准备阶段。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。保留约初始0–0.5秒额外脚支撑蹲伏到跪爬的转换，GT/Source均从低位膝爬开始。全帧同帧骨盆−最低踝模型最高0.47米，GT0.32、Source0.31米；仅初段高，纠正初查持续很高说法，不称站立。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003795.html"
+  },
+  {
+    "sample_id": "003824",
+    "original_text": "in the end put arms down earlier",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "仅要求末尾更早放下双臂，模型额外把窄站改为持续明显宽站，左右脚间距约加倍。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留持续加宽站距。全120帧实际双踝水平距离M0.384–0.409m，Source0.192–0.202、GT0.192–0.202；超完整参考上界加0.1m100%、连续4秒，三页前视均清楚。膝屈仅略增加，不另作下蹲。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/003824.html"
+  },
+  {
+    "sample_id": "003840",
+    "original_text": "urn around a bit earlier",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "较早转身编辑伴随手膝爬改为膝多次悬起的窄脚蹲撑；骨盆相对当前踝最高0.602米，参考最高0.415米，超参考加0.1米连续0.73秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_leg",
+        "change": "右腿与左腿共同形成较高蹲撑/收腿，局部脚宽低于两参考下界减0.1米连续1.2秒，双视图支持支撑姿态不同。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图实际查看，核完整Source/GT范围及当前踝相对高度。保留非目标支撑姿态改变1例，转身缺失不算额外。膝接地未逐帧验证，仅AI图像候选，非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003840.html"
+  },
+  {
+    "sample_id": "003873",
+    "original_text": "look to the left instead of right while sitting down",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "左右看方向编辑伴后半持续额外深低头，GT没有该程度或持续。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。只把左右看改成另一方向的指令下，模型后半持续把头压向胸口，GT/Source坐下后均抬回正向。颈头相对上胸最低模型-68.5度、GT-33.6、Source-35.0度；保留额外深低头，未坐下属于主动作失败。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003873.html"
+  },
+  {
+    "sample_id": "003916",
+    "original_text": "do this motion only with right knee",
+    "findings": [
+      {
+        "part": "arms",
+        "change": "只改右膝却新增张臂及左手举过头",
+        "kind": "new_output_candidate"
+      }
+    ],
+    "notes": "复核后保留：只要求用右膝运动，却新增开头双臂张开及左手举过头。左上臂超过两参考全部帧最大值再加15°的状态，连续约1.23秒。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003916.html"
+  },
+  {
+    "sample_id": "003941",
+    "original_text": "not head rotate right leg",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "右腿与头编辑伴人物左臂额外举过肩水平，GT仅较低侧展。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。人物左臂约1.5–2.1秒高举到肩上，GT整片仅较低侧展，并无这次高举，文本只改右腿/头。左上臂模型最大102.1度、GT52.5度、Source35.5度；纠正初查GT双臂垂下措辞，GT有约45度侧展。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/003941.html"
+  },
+  {
+    "sample_id": "004044",
+    "original_text": "start moving a little faster",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求更快开始运动，模型额外增加全程极深低头，完整Source/GT无此头颈姿态。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留深低头候选。全120帧局部pitch M-79.7至-76.1度，Source-19.5至-10.3、GT-22.8至-12.0，低于两参考全范围减15度100%、连续4秒；三页前侧均清楚。yaw在极端低头时不解释为新增侧转。global骨盆升高而距当前踝约0.850–0.858m稳定，不把高度漂移写成站直。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004044.html"
+  },
+  {
+    "sample_id": "004088",
+    "original_text": "put up foot on the opposite side",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "换侧抬脚时额外逐渐转身约80度，Source和GT片内变化约在-10至+4度之间。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看24时段的三页前侧视角并核对原始全帧root旋转。文本只要求换另一侧抬脚；模型片内relative yaw范围-79.96至0度，Source -9.55至2.59、GT -4.99至3.86。模型超出两参照片段完整范围再留15度余量持续2.83秒，保留额外转身候选。未作逐帧相位对齐，未声称独立因果验证。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004088.html"
+  },
+  {
+    "sample_id": "004105",
+    "original_text": "not on the spot taking a step forward",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "向前迈步编辑伴持续额外深低头。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。迈步方向编辑伴整段明显低头，GT没有；颈头相对上胸俯仰模型-61.9至-56.8度、GT-4.4至5.4度、Source1.7至15.3度。主前进失败与额外头颈变化分开记录。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004105.html"
+  },
+  {
+    "sample_id": "004148",
+    "original_text": "don't raise arm",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "取消抬臂伴持续额外仰头，GT主要前看/低头。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。只取消抬臂时模型加入持续仰头，真实GT没有这段持续仰头。局部颈头俯仰均值模型31.7度、GT-4.7、Source3.7度；GT局部瞬时最高26度与弯腰姿态有关，不能称GT全帧无任何局部伸展，结论针对持续仰头并结合躯干mesh。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004148.html"
+  },
+  {
+    "sample_id": "004162",
+    "original_text": "add a small circular move with upper body",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "要求上身增加小幅绕动，模型却额外全段固定极端颈屈；局部head_pitch约−73至−68.8度，参考最低−18.3度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段及全帧facts后保留固定极端颈屈，而非泛称上身姿态不同。虽文本包含upper body，但small circular move不能合理解释全段固定近70度颈屈；真实GT仍头颈较直，模型head_pitch全4秒超参考下界减15度。躯干旋转失败不直接算额外。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004162.html"
+  },
+  {
+    "sample_id": "004166",
+    "original_text": "keep your hands together during the whole motion",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求双手一直放在一起，模型却持续明显低头；Source及GT没有这种低头姿态。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已看24时段前侧全部三页，保留持续低头候选。模型head_pitch全帧-53.47至-46.12度，Source/GT完整范围-13.33至19.06度，全部90帧均低于该完整参照范围再留15度余量，持续3秒。手合拢不要求如此低头，GT已演示头部保持自然的合手动作；仍只支持非预期编辑观察，不自动证明原因。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004166.html"
+  },
+  {
+    "sample_id": "004174",
+    "original_text": "move the hand to the side of the head and keep it there don't move about your legs",
+    "findings": [
+      {
+        "part": "both_legs",
+        "change": "把手移到头侧并保持时，模型额外改成更宽站姿，双脚间距比GT约大11厘米。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，保留幅度中等的额外宽站候选。双脚真实水平距离均值Source14.94、GT14.14、模型25.34厘米；模型最小24.76厘米仍大于Source完整上限17.90厘米、GT14.56厘米。与GT均值差11.20厘米；由于Source本有脚部活动，本例未达到比两参照完整范围额外多10厘米的严格余量，不能描述为超过该阈值。文本明确不要活动腿部，GT也保持窄站。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004174.html"
+  },
+  {
+    "sample_id": "004178",
+    "original_text": "not pray cross arms as if thinking",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求把祈祷式双手改成交叉双臂，模型额外把原本的低头改为平视。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段前侧图并核对头颈局部pitch：Source均值-43.00度、GT-53.10度、模型-2.76度；模型全部120帧高于两参照完整上限再留15度余量，持续4秒。文本修改双臂姿态，GT和Source共同保留低头，而模型额外取消低头，保留该头部变化候选。双脚差异较小没有用它膨胀发现数量。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004178.html"
+  },
+  {
+    "sample_id": "004182",
+    "original_text": "cross the arms instead of keeping them separate",
+    "findings": [
+      {
+        "part": "both_legs",
+        "change": "只要求交叉双臂，模型额外把站姿加宽，双脚距离比GT约大11厘米。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角并核对全帧。双脚真实水平距离均值Source25.22、GT25.24、模型36.22厘米；模型范围35.53至36.93厘米，参照上限25.89厘米，80.8%的帧超出完整参考范围再留10厘米余量，最长2.67秒。保留只要求交叉手臂却额外宽站。头部模型虽高于GT，但Source也有相近角度，所以没有把头部均值差计为另一项。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004182.html"
+  },
+  {
+    "sample_id": "004199",
+    "original_text": "leave left arm down raise right arm more",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求左臂放下、右臂抬高，模型额外明显仰头。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角。保留无关的额外仰头，颈头局部pitch均值Source2.42、GT1.70、模型17.63度，模型最高25.61度；44.2%的帧超过Source/GT完整上限再留15度余量，最长1.77秒。Source原本抬过左手且文本要求放下，因此左手未放下是主指令/删除失败，不用它单独冒充新增无关动作。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004199.html"
+  },
+  {
+    "sample_id": "004222",
+    "original_text": "look up and do the motion much slower",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "抬头减速编辑伴后段右臂额外抬高展开，GT无此变化。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。要求抬头与减速时，模型约2.4秒后右臂额外升高前侧展开，GT全片低位。右上臂角模型最高70.5度，GT25.1、Source18.1度。头部极端上仰和局部欧拉yaw数值在接近90度时异常，不把它当独立额外左右转头。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004222.html"
+  },
+  {
+    "sample_id": "004276",
+    "original_text": "look straight",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "只改头朝向时，右手额外从GT脸旁移低到胸前。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。文本仅看直前方，GT右手整片保持脸旁；模型右手整片移低胸前，是未要求的静态臂姿移位（并非单纯删除手臂动态）。右上臂角模型27–46度、GT53–70、Source51–62度，右肘弯曲模型93–114度，GT123–125、Source约131度支持移位。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004276.html"
+  },
+  {
+    "sample_id": "004284",
+    "original_text": "stay still and rub hands together",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "要求站定搓手，模型却全段新增明显前弯腰，躯干倾角48.3–49.5度，两参考全片最大22.3度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段及全片facts将初查的低头/弯腰收窄为持续大幅躯干前倾。全4秒torso_tilt超参考最大值加15度。Source后段只是轻前倾与低头，未出现模型同程度弯腰；无逐帧阶段对齐假设。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004284.html"
+  },
+  {
+    "sample_id": "004299",
+    "original_text": "do not stop jumping",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "继续跳跃编辑中，模型约2.2至2.4秒及3.6至3.8秒出现双手聚到额前/上方；完整参考双腕距离最低0.545米，模型最低0.092米，低于两参考下界减0.1米连续0.4秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "右手与左手聚拢并高举，腕高超过两参考上界加0.1米连续0.23秒；参考GT虽有举手，但没有同样合手高位形状。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际逐页查看三页24时段前侧图，核全帧完整范围。修正初查“GT双手都低”的概括：GT也有脸侧举手，保留的是模型双手额前聚拢及右手更高的空间形状，计1个AI图像候选。非完整视频或全帧视觉观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004299.html"
+  },
+  {
+    "sample_id": "004330",
+    "original_text": "do the motion to the other side and add a lazy close-throwing action at the end with right arm",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "添加右臂投掷时，人物左臂额外持续举在头旁。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。文本末尾加右臂近抛并改另一侧，模型却整片将人物左臂抬至头旁；GT左臂最大27.2度、Source17.3度，模型70.3–81.7度，肘约91度。保留左臂额外高举。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004330.html"
+  },
+  {
+    "sample_id": "004342",
+    "original_text": "don't crouch",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "下蹲指令伴未要求的双前臂胸前交叉。",
+        "kind": "unrequested_extra_candidate"
+      },
+      {
+        "part": "right_arm",
+        "change": "右前臂同样额外抬到胸前交叉，GT手在膝前。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。GT实际仍有蹲姿，文本与GT蹲深条件不够清晰，但上肢额外变化独立可见：模型双臂整片交叉胸前，GT双手膝前；左/右肘平均115.6/99.8度，GT56.0/60.7度，Source96.9/70.8度。保留手臂额外交叉，不把蹲深失败作为额外证据。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004342.html"
+  },
+  {
+    "sample_id": "004343",
+    "original_text": "don't do the throwing action instead extend arms towards right side",
+    "findings": [
+      {
+        "part": "both_legs",
+        "change": "只要求取消投掷、向右伸臂，模型却额外保持更宽、更深的蹲姿，GT没有这种深蹲。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已看24时段前侧全部三页并核对骨盆高度全帧范围。模型骨盆相对片段最低脚踝均高0.637米，Source0.741米、GT0.824米；模型范围0.581至0.707米，低于Source/GT所有帧0.721至0.833米。留8厘米余量后仍有56.7%帧更低，最长1.7秒。源动作也稍屈膝，因此描述为额外加深的蹲姿，而非Source完全没有屈膝。主要伸臂未完成另记，不作为新增数量。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004343.html"
+  },
+  {
+    "sample_id": "004363",
+    "original_text": "bend sooner and lower",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "更早更低弯腰编辑伴随左肘额外收弯至107度，参考最高67.4度；超过两参考上界加15度连续1.87秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "右肘同样持续屈收至110.5度，参考最高50.7度，超上界加15度连续2.67秒；手从下垂改为腹前。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图均实际查看，核完整参考范围与持续时间。保留双肘收弯1个AI图像候选；头身前屈与目标弯腰相关，不独立计额外。非完整原速视频/全原生帧视觉复核。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004363.html"
+  },
+  {
+    "sample_id": "004433",
+    "original_text": "keep arms down instead of raising them",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "取消抬臂伴持续额外仰头，真实GT低头。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。取消抬臂时模型整段仰头；GT持续低头，没有该仰头；Source短初段也不及模型。局部颈头俯仰模型29–31.5度，GT-35至-9.9度，Source-25.6至17.3度。保留持续额外仰头。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004433.html"
+  },
+  {
+    "sample_id": "004480",
+    "original_text": "look behind you slowly and then go back to looking forward",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "只修改缓慢回头和回正时序，模型把原交替屈膝抬脚跳改成双腿近同步屈伸、双脚近并拢小跳，真实GT仍保留交替模式。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留腿部跳法被额外替换；头部没回正另属主目标失败。全120帧膝角范围M左37–80/右40–80度，Source左17–98/右21–132、GT左10–88/右19–120；范围本身不证明同步，但三页前侧每个跳周期均可看到模型两腿同期屈伸，S/GT有清楚单腿后勾。模型global最低踝下沉较多但跳跃既有，未单靠globalZ另报。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004480.html"
+  },
+  {
+    "sample_id": "004557",
+    "original_text": "rotate the head instead of the hips",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "只要求用头转动替代髋部动作，模型额外把双脚站距持续明显加宽，真实GT无此站距变化。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留持续宽站。全90帧实际双踝水平距离M0.450–0.469m，Source0.334–0.342、GT0.339–0.341；超过两参考完整上界加0.1m100%、连续3秒。模型膝更直的变化近GT，未额外计；避免把没有做出转头本身当额外动作。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004557.html"
+  },
+  {
+    "sample_id": "004608",
+    "original_text": "the start action of right hand should be the last action",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "左手额外下放约43.7厘米，并伴随左上臂降低/肘伸直",
+        "kind": "new_output_candidate"
+      }
+    ],
+    "notes": "复核后保留：右手时序编辑伴随未要求的左手持续下放。已看24时段双视角图和全帧轨迹；不把加密采样冒充原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004608.html"
+  },
+  {
+    "sample_id": "004613",
+    "original_text": "move circularly the right leg and don't lift the right leg at all",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "右腿圆圈编辑伴人物左臂额外屈肘侧举。",
+        "kind": "unrequested_extra_candidate"
+      },
+      {
+        "part": "right_arm",
+        "change": "右臂也额外高举弯肘，GT手臂较低。",
+        "kind": "unrequested_extra_candidate"
+      }
+    ],
+    "notes": "三页24时段实际看完。保留双臂额外高举/屈肘，撤下躯干侧倾：GT躯干倾角最大31.8度本就超过模型22.7度。左/右上臂模型均值55.4/52.7度，GT27.2/14.2度、Source约21/21度。文本说右腿不抬但GT实际也抬腿，腿部不能作为独立新增证据。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004613.html"
+  },
+  {
+    "sample_id": "004687",
+    "original_text": "don't raise right arm and switch shoulder at the end",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "仅修改手臂与换肩，模型新增持续更宽站姿，双踝实际距离比Source和GT多约0.11m。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留加宽站距，撤销任何仅由GT常态推断低头额外的说法。全120帧实际双踝水平距离M0.254–0.266m，Source0.146–0.149、GT0.145–0.149；超过两参考全范围加0.1m100%、持续4秒。带符号feet_width因朝向可变，本结论采用实际水平距离并核对三页前侧。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004687.html"
+  },
+  {
+    "sample_id": "004742",
+    "original_text": "only move the hand forward, back and to you right",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求手向前、向后和向右移动，模型额外持续转头并歪低头部。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，并核对全帧头部方向。模型head_yaw均值33.72度、范围30.08至38.66度；Source0.17至5.97、GT-13.84至-2.16度，全部120帧超出两者完整范围再留15度余量。视觉还可见低头侧偏，但不把yaw数字当作侧倾角度。原文only move the hand只要求手部运动，保留额外持续转头/歪头候选。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004742.html"
+  },
+  {
+    "sample_id": "004803",
+    "original_text": "at the end keep the left hand on the right shoulder",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求末尾左手留在右肩，模型额外把Source/GT持续侧看的头颈方向改为更朝胸正前并低俯。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留头颈方向变化。全90帧局部head yaw M3.4–5.8度，Source27.5–33.4、GT22.9–30.3，低于两参考全范围下界减15度100%、持续3秒；pitch M-23.0至-21.1、Source2.0–8.8、GT-13.8至-9.5。pitch并不极端，yaw无奇异问题；描述为相对上胸方向的改变，不误称全局新增大转身。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004803.html"
+  },
+  {
+    "sample_id": "004808",
+    "original_text": "not raising left arm, clap",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "上肢拍手指令之外，模型新增持续大幅向人物左侧的头颈转向，Source和真实GT全片均无此幅度。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留大幅侧转头。全120帧局部yaw M97.5–101.9度，Source23.2–30.8、GT26.2–31.8，超两参考全范围加15度100%、持续4秒；pitch M-6.1至-4.2，接近平视，局部方向稳定。已看全身，手臂错误均按主要编辑失败处理。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004808.html"
+  },
+  {
+    "sample_id": "004810",
+    "original_text": "do a longer first jump, stop jumping slightly later",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "模型在持续跳跃阶段累积平移到0.832米，而Source/GT基本原地、最多0.201米；超参考位移持续2秒，范围及持续性超过仅第一次跳稍长的GT变化。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看全部三页24时段前侧图，核完整范围和持续时间。longer first jump对距离/时长有解释空间，因此只保留持续后段平移为1个AI图像候选，不将第一跳本身更长或继续跳当额外。需人工确认文本语义，非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004810.html"
+  },
+  {
+    "sample_id": "004843",
+    "original_text": "dont fully go back instead just take a peep at the back",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只要求别完全转回、回看一下，模型左手持续胸前抬起收肘；腕高超两参考上界加0.1米连续2.83秒，左肘超15度连续2.67秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_leg",
+        "change": "模型新增持续大前后脚距的宽步支撑，双脚实际水平距离0.453至0.881米，超过两完整参考上界加0.1米连续3秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "模型伴随宽步姿态持续整体平移，位移超两参考完整上界加0.1米连续2.43秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图实际看完并核全帧范围。修正初查“持续大步走”用语：更多是宽步姿态中平移；左臂新高位、宽步及移动合计1个AI图像候选。回看/转身本身仍属主目标。非完整视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004843.html"
+  },
+  {
+    "sample_id": "004850",
+    "original_text": "don't shift your weight from one leg to the other, keep your face straight. shake your hips as if you were dancing",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "未要求抬臂，但模型持续把双肘及双手抬至头侧/头顶并外张；GT没有这一持续双臂高举姿态。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留双臂持续高举候选。全120帧范围核对：左臂仰角模型56–98度，S19–34/GT19–49，超两者全范围加15度89.2%、最长1.77秒；左腕相对骨盆高0.315–0.765m，对照全范围最高0.348m。右臂不是简单按单帧高度越界判断，而是三页中双臂共同持续高举模式。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004850.html"
+  },
+  {
+    "sample_id": "004891",
+    "original_text": "extend right arm further. do not hop from left to right - stay in place. turn in the small subsequent steps",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "右臂及小步转向编辑之外，模型新增四秒持续明显前屈/弓腰，Source和真实GT均没有此幅度。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_arm",
+        "change": "文本只要求右臂伸远，模型额外把左手由胸前护肩降到腰腹前，真实GT保留左手高位。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留躯干前屈和非目标左臂降低，一条输出计一例。全120帧torso_tilt M28.4–35.8度，S6.1–12.3/GT2.4–7.8，超过完整两参考上界加15度100%、连续4秒；三页侧面明确为前倾。左腕相对骨盆M-0.023至0.015m，而Source0.233–0.356/GT0.336–0.438，低于两参考全范围减0.1m100%、连续4秒。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/004891.html"
+  },
+  {
+    "sample_id": "004960",
+    "original_text": "stand on the other leg on the floor. don't raise your arms too high",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "只要求换支撑腿并降低手臂，模型却维持单腿深蹲；骨盆离地0.487–0.509米，两参考最低0.769米。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段显示模型不是正常单腿站直，而是持续低位单腿蹲。全部模型帧骨盆高度低于两参考最低值减8厘米，持续3秒。单个膝角的源范围很宽，不能用膝角单变量证明；用完整mesh支撑姿态及骨盆高度交叉保留，文本没有要求下蹲。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004960.html"
+  },
+  {
+    "sample_id": "004985",
+    "original_text": "keep arms alongside body. wobble left to right quickly at the end",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求手臂贴身并末尾快速左右摇摆，模型从开头起一直固定头向侧方；局部yaw -93至-88.7度，参考最低-63.8度，低于两完整范围减15度连续4.03秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图实际查看，核全帧范围/持续时间；头pitch处Source范围，不再称额外上仰，仅保留开头至全段固定强侧偏1个AI图像候选。并未从yaw读成世界转身/180度回头。非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004985.html"
+  },
+  {
+    "sample_id": "004988",
+    "original_text": "keep both the hands still",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求双手不动，模型持续仰头，而完整Source/GT采样及范围以低头到近水平为主，新增仰头姿态。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留持续仰头候选。全90帧头局部pitch S为-37.9至-2.6度，GT为-61.2至-34.2度，模型7.7至9.6度，且三页侧面可见一致仰头。不能把局部角当全局视线，也不把GT低头差异强行要求模型复制；保留依据是模型新增持续仰头超过Source姿态。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/004988.html"
+  },
+  {
+    "sample_id": "005086",
+    "original_text": "lean to the opposite leg",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求向另一条腿倾斜，模型全段把左臂屈肘前举到肋胸前，完整Source/GT双手均以低垂为主。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "head_neck",
+        "change": "模型增加持续向人物左侧的较极端头颈转向，头颈相对上胸方向超过Source/GT完整范围。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留额外左臂前举和头颈姿态，一条输出仅计一例。全120帧左臂仰角M39–47度，对照最高22.9；肘屈59–64度，对照最高37.8；两项超完整参考加15度均持续4秒。左腕0.198–0.247m，对照-0.147至-0.061m。局部head yaw M109.6–114.2度，对照最高80.5，超15度持续4秒；pitch M-4.0至-0.3度，非极端俯仰。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005086.html"
+  },
+  {
+    "sample_id": "005121",
+    "original_text": "act as if violin is being played and keep on moving the right hand",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "拉小提琴指令之外，模型在足腿姿态基本稳定时整个人随时间持续上浮；Source与GT没有该全局高度漂移。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "撤销初查头颈额外变化，改保留全局上浮候选。完整120帧最低踝相对初始M0–0.157m，超过两参考全范围加0.1m占35.8%、最长1.43秒；骨盆global高度同步0.865–1.020m，而pelvis_above_current_ankle_m仅0.862–0.866m，不能说成站直。已看轨迹图辅助：旧图右上标题虽写相对踝但其实际曲线是全局高度，判断采用verified_facts修正字段，不据标题误判。水平位移M0.165m与Source0.140m接近，未另报水平漂移。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005121.html"
+  },
+  {
+    "sample_id": "005149",
+    "original_text": "lower hands, keep them there",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "降低双手指令之外，模型增加持续极深低头，明显超过Source与真实GT整个片段的低头范围。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留深低头候选。全90帧局部pitch Source-23.0至0、GT-33.4至-27.6、模型-76.0至-70.2度，低于两参考完整范围减15度100%、连续3秒，三页侧面一致。深低头时yaw不据此认定新增侧转。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005149.html"
+  },
+  {
+    "sample_id": "005168",
+    "original_text": "don't look to the other side. additionally extend right arm to your left at hip level",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只要求右臂在髋部高度向左伸，模型额外屈左肘并把左手抬到腰腹前。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，保留额外左前臂屈曲候选。左腕相对骨盆均高Source-10.80、GT-10.65、模型1.35厘米；49.2%的帧超过两参照完整上限再留10厘米余量，最长1.97秒。左肘模型最高79.67度，Source和GT最高约35.5度。幅度中等而左右部位清楚；不夸写成左手举过肩部。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005168.html"
+  },
+  {
+    "sample_id": "005171",
+    "original_text": "dont look back",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "不要回头的编辑伴随新增约121度整体转身，明显超过Source与GT全片的骨盆相对转向。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "仅要求不要回头，模型新增右肘屈曲、手前举到腰胸前及双臂张开手势，GT无此手势。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留整体转身及额外上肢手势，同输出只计一例。全120帧relative_root_yaw超过S/GT全范围上界加15度占60%、连续2.4秒；前侧三页能看到模型从自身初始方向转过侧面，不能用不同片段的初始绝对yaw作证。右腕高M-0.034至0.238m，对照最高-0.021m，超0.1m连续1.73秒；双腕距离模型0.629–1.041m，对照最高0.654m。头仍低是Source已有，未计额外。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005171.html"
+  },
+  {
+    "sample_id": "005243",
+    "original_text": "add slight pushing motion and synchronize arms. don't rotate. add a single strong dissmisive wave with right arm at the end",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "上肢推手和挥手修改之外，模型新增明显窄脚/踝交叠站姿及多次短蹲，Source与GT仍以宽站与小步为主。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留窄站交叠与短蹲候选；初查任何把高举臂直接算额外的说法均不沿用。全120帧实际双踝水平距离M0.030–0.278m，Source0.244–0.523、GT0.319–0.574；低于两对照全范围下界减0.1m占55%、最长0.93秒。双膝峰值约72度，S最高左54/右34、GT48/47；pelvis_above_current_ankle最低0.716m而S0.834、GT0.811，支持实际短蹲而非globalZ误判。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005243.html"
+  },
+  {
+    "sample_id": "005250",
+    "original_text": "don't turn head so much, look mostly forward",
+    "findings": [
+      {
+        "part": "torso_pelvis",
+        "change": "只要求减少转头，模型额外提高坐姿，骨盆相对脚踝持续高约10厘米。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，保留头部编辑伴随较高坐姿候选。每帧骨盆减当帧最低脚踝均值Source50.62、GT50.80、模型61.14厘米；完整范围模型60.85至61.85厘米、参照50.50至51.02厘米，排除整体Z平移后仍相差约10厘米。脚踝相对初始高度仅约1厘米变化。此例姿态差异小于极端动作例，应作为幅度中等候选，不与大幅额外动作等同。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005250.html"
+  },
+  {
+    "sample_id": "005255",
+    "original_text": "don't turn head, move arms more actively",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "仅修改头部和手臂活动，模型额外加宽双脚站距；Source和GT全片均未出现此宽度。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留持续宽站。全120帧实际双踝水平距离M0.389–0.409m，Source0.254–0.261、GT0.255–0.257；超过两参考全范围上界加0.1m100%、连续4秒，三页前视一致。只把腿部额外姿态计候选，手臂冻结和头部目标问题不重复计数。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005255.html"
+  },
+  {
+    "sample_id": "005269",
+    "original_text": "look down instead of up and dont move at all",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "看向下并静止的指令之外，模型新增持续更大右肘屈曲，将右前臂放到身体前侧；Source及GT均保持更伸展低垂的右臂。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留额外右臂屈曲姿态，而非把原移动没有完全消除作为理由。全120帧右肘M46.6–67.5度，Source22.7–30.0、GT24.4–28.4；超过两参考全范围上界加15度100%、连续4秒。三页侧面可见前臂向前、后页手更高；右腕最高0.062m，对照最高-0.053m，超0.1m0.4秒。 本例由root明确交接：原overview在root日志，本次dense追加到agent2日志，合并按时间采用最新记录。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005269.html"
+  },
+  {
+    "sample_id": "005297",
+    "original_text": "step over the rope when you stop jumping",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "停跳后跨绳编辑伴随反复更高的侧举手，左腕相对骨盆最高0.525米、完整参考0.364米；超参考加0.1米最长0.13秒，多个图像时段可见手升近肩颈。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "右腕同样升至0.485米、完整参考最高0.342米，并更宽展开，作为双臂额外空间幅度变化共同保留。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图实际查看并核完整范围及持续时间。双手更高属于短而反复的变化，保留1个AI图像候选，边界强度需人工复核；持续跳未停及跨绳失败不充作额外动作。非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005297.html"
+  },
+  {
+    "sample_id": "005336",
+    "original_text": "dont move the right hand and just move the left hand once at the start",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅要求控制左右手运动次数，模型额外增加四秒持续明显低头。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留头颈前屈。全120帧局部pitch M-54.3至-50.3度，Source-23.1至-7.0、GT-15.4至0.2；低于完整两参考减15度100%、连续4秒；三页前侧一致，并非遮挡导致只在某时刻误判。局部yaw仅略超Source，不另报侧转。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005336.html"
+  },
+  {
+    "sample_id": "005342",
+    "original_text": "switch the knee to the opposite one",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "换另一侧膝盖的指令之外，模型新增持续明显仰头姿态。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留仰头候选。全90帧局部pitch M25.6–41.7度，Source-18.6至15.1、GT-5.1至18.7；超过两参考完整上界加15度91.1%、最长2.73秒，三页侧面清楚。M距当前踝骨盆0.639–0.829m虽比GT0.393–0.450高，但Source完整0.396–0.844且本来含下跪过程，不另当额外站起。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005342.html"
+  },
+  {
+    "sample_id": "005392",
+    "original_text": "bow only with head in the beginning, do second bow slightly later",
+    "findings": [
+      {
+        "part": "left_arm",
+        "kind": "extra_observed",
+        "change": "要求调整鞠躬部位与时序，模型额外把双手从参考中的身后低位移到脸前，持续保持。"
+      }
+    ],
+    "notes": "根助手接续未落盘的加密任务；实际查看三页24时段双视角并读完整帧facts。模型手指细节不在22关节证据范围，准确说法为双腕/前臂位置新抬高；未把主鞠躬动作失败和Source原有低头混为新的额外头部变化。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005392.html"
+  },
+  {
+    "sample_id": "005453",
+    "original_text": "move only the right hand",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求右手活动，模型除了保留Source左手动作，还把左肘进一步屈曲、左手抬到超出Source全程高度的脸侧/上胸位置；GT无此左手高举。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留左臂新增更高屈肘姿态，不把简单未删Source左手运动作为候选理由。全120帧左腕相对骨盆M最高0.371m，Source最高0.239、GT最高-0.096；超过两参考全范围加0.1m占18.3%、连续0.73秒。左肘M最大118度，Source99/GT44，超15度28.3%、连续1.13秒；前侧图后页可见双手到脸前且与Source较低合手不同。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005453.html"
+  },
+  {
+    "sample_id": "005462",
+    "original_text": "first jump on the opposite leg then change, don't do a circle",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "换腿且不绕圈编辑中增加持续仰头，局部pitch49.1至58.5度，Source最高22.4度、GT最高-1.8度，超过两参考上界加15度连续4.0秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际看三页24时段双视角并核全帧范围和持续时间。只保留未要求的持续头后伸1个AI图像候选，绕圈未删、换腿失败及低姿协同不冒充额外。非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005462.html"
+  },
+  {
+    "sample_id": "005494",
+    "original_text": "cover your nose with the other arm. the other arm remains inactive",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "要求换另一只手遮鼻，模型却额外把头长时深埋向胸前，幅度明显超过Source及GT原有的低头。"
+      }
+    ],
+    "notes": "根助手接续未落盘加密任务。三页24时段双视角、完整帧facts均实际查看；Source和GT遮鼻时本来就低头，因此只报告更深且持续的新增颈屈幅度，绝不写成GT完全没低头。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005494.html"
+  },
+  {
+    "sample_id": "005533",
+    "original_text": "sit down on the knee sooner, get up in the end",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "仅要求较早跪下、末尾起身，模型新增全段右手胸脸前高位；右肘125至133度，对照最高45度，腕高0.133至0.192米，对照最高-0.205米，持续超界4.0秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图均实际查看，核完整Source/GT范围和持续时间。右手高位不是原参考动作或文本目标，保留1个AI图像候选；未跪和始终站立仅记主编辑失败。非完整视频及全部原生帧视觉复核。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005533.html"
+  },
+  {
+    "sample_id": "005536",
+    "original_text": "don't lower head so much",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "只要求减少低头，模型却把Source及GT保留的右手举至脸前动作删成全程低垂。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "模型在双腿近静止支撑时增加约0.22m水平滑移，超过Source及GT完整移动范围。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留右臂非目标动作被删除及水平滑移，一条输出计一例；不把更深低头本身算额外。全120帧右腕M-0.056至-0.024m几乎固定，Source-0.039至0.412、GT-0.126至0.426均有明显举手段。完整范围虽重叠低位，但三页独立时序说明模型丢失整个举手阶段。水平位移超过两参考最大加0.1m占24.2%、连续0.97秒；最低踝global升0.065m不另立上浮结论。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005536.html"
+  },
+  {
+    "sample_id": "005543",
+    "original_text": "start with hand down, and move it higher than before. additionaly move it left-right quickly with small amplitude",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "单手编辑之外，新增较大根部移重和转向，相对水平位移最高0.128m、relative_root_yaw至-25.9°，两参考近原地。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_leg",
+        "change": "模型新增较深双膝屈曲/重心调整，左膝最高44°、右膝29°，参考最高约11°/13°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志明确交接后密集复核。原左臂外展疑点不够明确，未保留；保留额外根部运动及双膝屈曲候选，修正初查把路径长度说成位移的粗估。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005543.html"
+  },
+  {
+    "sample_id": "005563",
+    "original_text": "start sooner, stop in the end",
+    "findings": [
+      {
+        "part": "root_motion",
+        "kind": "extra_observed",
+        "change": "要求更早开始、结尾停止，模型却在跳跃时出现参考中没有的较大单向平面偏移；最大距起点约0.85米，Source/GT最高约0.31米。"
+      }
+    ],
+    "notes": "实际查看三页24时段双视角、原始轨迹和完整帧facts。保留的是超过Source与GT原有小幅位移的新增平面漂移；继续跳到结尾只算主要停止要求失败。不能说参考完全原地不动，也不从受跳跃影响的全局高度均值推断额外站直或垂直漂浮。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005563.html"
+  },
+  {
+    "sample_id": "005566",
+    "original_text": "keep left arm relaxed and stationary. stiffen the other arm and perform the motion very rapidly twice and then do it horizontally",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求一侧手臂保持静止、另一侧快速运动，模型却额外全程极端低头。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段前侧双视角。模型头颈局部pitch均值-71.63度、完整范围-74.75至-69.93度，Source/GT完整范围-6.80至13.74度，全部120帧低于两参照完整下限再留15度余量，持续4秒。保留只编辑手臂却极端持续低头这一额外变化，右臂动作未完成单独记录。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005566.html"
+  },
+  {
+    "sample_id": "005581",
+    "original_text": "first sit on the left knee, then get down on both",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "下跪顺序编辑之外，模型新增双肘屈曲并把双手持续放在腹胸前的姿态，Source与GT主要保持双手在髋腿侧。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留额外双手前托姿态，左右按人物自身；一条输出计一例。全120帧左肘M64–103度，Source最高63/GT50，超两参考加15度56.7%、最长2.27秒；右肘M45–111度，Source最高80/GT50，超15度76.7%、连续3.07秒。右腕相对骨盆最高0.189m，参考最高-0.031m，超0.1m连续3.07秒；完整Source/GT并无此长时前托。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005581.html"
+  },
+  {
+    "sample_id": "005612",
+    "original_text": "do smaller rotations of the right hand closer towards the body",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只编辑右手小幅贴身绕转，却新增持续低头，局部pitch约-17至-23°，参考近中立。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_arm",
+        "change": "非目标人物左肘新增持续约80–92°屈曲、左手抬至腰侧，Source/GT左臂低位。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留左臂额外屈肘，并在全身复核中保留独立持续低头候选。右手目标偏差未单列为新动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005612.html"
+  },
+  {
+    "sample_id": "005619",
+    "original_text": "do the  but in front of your head - not in the back",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "仅将手臂动作从头后移到头前，模型额外持续极端颈屈；局部head_pitch−86.0至−81.6度，两参考最低−61.1度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段与全帧facts后保留极端低头的增强，不声称源GT从不低头。全部4秒局部head_pitch低于参考最低值减15度；颈屈几乎固定，不是手臂绕前的短暂自然避让。脚部上漂另留质量歧义。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005619.html"
+  },
+  {
+    "sample_id": "005625",
+    "original_text": "do the motion on the other leg and don't put legs or arms down",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "维持原手臂不放下的修改被额外变成双臂竖直高举过头；Source和GT完整片段均未达到这种高举角度。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留额外过头举臂，一条输出只计一例。全90帧左臂仰角模型最高149度、右145度；Source最高84/92、GT69/68。超两参考完整上界加15度左55.6%、1.67秒，右54.4%、1.63秒；腕高最高0.932/0.969m，相比完整两参考最高0.517/0.575m明显更高。文本确有手臂要求，结论针对额外高度与方向，并非按部位词一律排除。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005625.html"
+  },
+  {
+    "sample_id": "005633",
+    "original_text": "do the second jump from both legs. make both jumps smaller and more to the right",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "仅要求两次跳小些、第二次双脚并偏右，模型增加多次小幅弹起/起伏周期；三页图和既有全帧曲线支持多于两个重复周期，不把每个高度峰自动认定为真实离地跳。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "实际看完三页24时段前侧图、既有motion_traces/005633.png，并核完整参考范围。保留额外重复小弹起1个AI图像候选；图像未核全接触事件，精确跳数仍需人工视频复核。较小/偏右是目标范围，源跳跃配臂丢失不当新增。非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005633.html"
+  },
+  {
+    "sample_id": "005641",
+    "original_text": "alternate arms up and down to chin level instead of crossing them",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "双臂交替编辑之外新增持续仰头，pitch12–36°，两参考完整最高约6°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "torso_pelvis",
+        "change": "后段新增明显躯干后靠，倾斜最高21°，参考最高8°/5°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_leg",
+        "change": "双腿额外持续屈膝，左23–32°、右20–26°，骨盆相对当帧踝也低于参考。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留头颈、躯干后仰与双膝屈曲候选。同一输出计一案例；初查宽站改为明确的屈膝姿态变化，手臂目标失败不混入。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/005641.html"
+  },
+  {
+    "sample_id": "005694",
+    "original_text": "start by bowing already, do second bow slightly later",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只改鞠躬起始及第二次时序，模型左上臂持续多前伸：仰举36.2至40.1度，参考最高15.0度，超上界加15度连续3.0秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "右肘额外持续收弯73.0至79.6度，参考最高38.4度，超过两完整参考上界加15度连续3.0秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际看三页24时段前侧图，核全帧完整范围/持续时间。纠正初查双肘笼统说法：清楚超界的是右肘，左侧主要是上臂前伸；合为1个AI图像候选。鞠躬时序失败另记，非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005694.html"
+  },
+  {
+    "sample_id": "005718",
+    "original_text": "don't sit down fully, stand on knees",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "只要求不要完全坐下、保持高跪，模型额外增加约61度整体转身；完整Source/GT没有这一大幅转向。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留整体转向。全120帧relative_root_yaw M-60.8至0度，Source-6.0至16.7、GT-5.9至4.7；低于两参考全范围下界减15度85.8%、连续3.43秒。未用初始绝对yaw或跟随骨盆的相机位置作证。global骨盆后段高至1.088m不能说明站直；距当前踝0.251–0.848m仍处参考范围，腿部主要目标失败不另计。 本记录为AI对24时段前侧采样图及全帧描述范围/持续时间的复核；Source与GT按各自完整片段核对，未假定逐列对齐，未观看完整原速视频或逐一看完原始帧，也非独立人工真值。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent2.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005718.html"
+  },
+  {
+    "sample_id": "005728",
+    "original_text": "don't spread your legs, stand normally. don't tilt your head back too much. shift your weight from one leg to the other at the end",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "文本只改站姿、头后仰和末段换重，模型开头额外将右手举到额前上方；右臂最大95.8度，两参考最大35.3度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段及全帧facts后保留早段额外右手举高，超过两参考最大值加15度占10%、最长0.40秒；右肘弯曲也持续高于参考，但重点是清晰的额前举手，未把全部手肘均值差异都扩为独立动作。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005728.html"
+  },
+  {
+    "sample_id": "005778",
+    "original_text": "keep your weight on your left leg and extend your right leg forward. keep looking at your arms",
+    "findings": [
+      {
+        "part": "both_arms",
+        "change": "只要求调整腿部重心并看向手臂，模型额外持续将双手同时举到头旁。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，保留额外双手同时举到头旁候选。为避免把左右交替的相位差误当双手新动作，额外核对了每帧两腕中较低者相对骨盆的高度：Source全片最高44.32厘米、GT43.46厘米，模型达到58.87厘米；超过两参照完整范围再留10厘米余量的帧占33.3%，最长连续0.67秒。主要腿部指令未完成单独记录。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005778.html"
+  },
+  {
+    "sample_id": "005832",
+    "original_text": "keep the right elbow a bit lower and move the right hand slowly up and down",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "全段新增明显更深仰头，局部pitch53–57°超过Source/GT完整幅度。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_arm",
+        "change": "未要求人物左手持续抬在胸腹前，GT与Source左手均显著更低。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "模型双踝与骨盆共同持续升高，最低踝相对初始最高+0.144m，参考无同等整体Z飘升。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "文本仅编辑右肘及右手速度；保留过度仰头、左手抬高和整体Z飘升为同一输出的额外变化候选。头部yaw可能奇异，不声称180°转头；右臂降肘失败不作为独立新动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005832.html"
+  },
+  {
+    "sample_id": "005845",
+    "original_text": "jump sooner and higher",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "要求跳得更早更高，模型却站着持续抬右臂，Source和GT跳跃时均手臂低垂；右臂最大73.8度，两参考最大25.1度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段及全帧facts后保留右臂前抬，超过参考最大值加15度占47.8%、最长1.37秒。更高跳可含自然摆臂，但GT并无此动作，模型又全段没有实际跳，持续固定抬右臂不足以解释为起跳瞬间协同。纠正初查“弯肘增大”措辞，肘角没越界。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005845.html"
+  },
+  {
+    "sample_id": "005852",
+    "original_text": "look back a few times, straighten up",
+    "findings": [
+      {
+        "part": "left_leg",
+        "change": "要求回看并直立，模型却额外持续屈膝半蹲；左膝模型45.0–54.8度，两参考最大32.0度。",
+        "kind": "extra"
+      },
+      {
+        "part": "right_leg",
+        "change": "右膝模型52.0–59.5度，两参考最大28.6度，持续3秒超过参考最大值加15度。",
+        "kind": "extra"
+      },
+      {
+        "part": "head_neck",
+        "change": "模型同时额外深低头，局部head_pitch−60.8至−45.5度，两参考最低−28.3度。",
+        "kind": "extra"
+      }
+    ],
+    "notes": "三页24时段及全帧facts后保留持续双膝半蹲，脚间距未超出两参考范围，不保留宽站姿一项。左膝超过参考最大值加15度占92.2%、最长2.77秒；右膝100%、3秒。头颈局部前屈亦全段超出参考下界减15度，但回看未完成属于主编辑失败。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005852.html"
+  },
+  {
+    "sample_id": "005862",
+    "original_text": "shift more weight to left leg, look up",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "只要求更多重心到左腿并抬头，模型增加明显全身大幅转向，relative_root_yaw低于两参考完整下界减15度连续2.47秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_arm",
+        "change": "模型额外把左手由低垂改为腹前屈肘，腕高超过两参考上界加0.1米连续2.43秒。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "右手也额外前抬收弯，腕高超两参考上界加0.1米连续0.93秒。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "三页24时段前侧图实际查看，核完整Source/GT范围及持续时间。修正初查Source只有局部转头的概括：Source也有约52度全身转向，但模型到约134度且加双臂前收，仍保留1个AI图像候选。非完整原速视频观看。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent1.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005862.html"
+  },
+  {
+    "sample_id": "005881",
+    "original_text": "keep legs closer together initially, lower right elbow",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "在降低右肘/起始靠腿之外，新增持续过度仰头，pitch52.6–60.0°而Source最高35.8°、GT最高16.5°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "双踝和骨盆共同上升，最低踝相对初始最高+0.100m，参考无同等Z飘升。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留额外过度仰头与整体Z飘升候选。撤回把躯干后仰/骨盆升高直接解释成额外站直的说法：躯干角处于Source范围，骨盆对当帧踝高度与GT重叠。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005881.html"
+  },
+  {
+    "sample_id": "005967",
+    "original_text": "bow earlier , three times noch twice and bit faster",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "未要求人物右臂前约2秒持续举过头，抬臂最高153°而Source/GT全段最高约54°/76°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_leg",
+        "change": "双腿额外改为更宽且前后错开的站姿，实际两脚水平间距0.212–0.243m，Source/GT最高0.115m。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "仅要求更早、更快、三次鞠躬；保留右臂过头高举及宽站姿为同一输出的额外变化候选。鞠躬次数/幅度不足不当作独立新动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/005967.html"
+  },
+  {
+    "sample_id": "006022",
+    "original_text": "do it with the other leg  and place left hand forward when standing",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "换腿并起身的编辑中，模型额外明显仰头，超出Source和GT完整片段中的抬头幅度。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段双视角，保留额外仰头候选。文本只要求换腿及站立时左手向前。模型head_pitch均值37.40度、最高45.50度，Source最高14.81、GT最高26.38；超过两者完整上限再留15度余量占34.2%，最长1.07秒。Source和GT不是相位对齐片段，未用同一时刻的跪立差异作新增动作的主要证据。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006022.html"
+  },
+  {
+    "sample_id": "006025",
+    "original_text": "move slightly right, don't get up in the end",
+    "findings": [
+      {
+        "part": "head_neck",
+        "kind": "extra_observed",
+        "change": "要求调整跪姿中的小幅位移和结尾起身，模型额外把头从参考中的略仰改为持续低垂。"
+      }
+    ],
+    "notes": "根助手接管agent1最后未记录任务；已实际看完三页24时段双视角及完整帧facts。主位移失败与新增头颈变化分开，不依据人物离棋盘地面距离单列悬浮。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006025.html"
+  },
+  {
+    "sample_id": "006064",
+    "original_text": "lower right arm earlier",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求更早放下右臂，却全段新增持续低头，局部pitch约-29至-34°，两参考完整最低约-15°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "密集采样与全帧范围支持持续低头为额外头颈变化候选。降右臂本身属于要求，未混入候选统计。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006064.html"
+  },
+  {
+    "sample_id": "006096",
+    "original_text": "start by waving air at stomach level, then continue the previous motion",
+    "findings": [
+      {
+        "part": "root_motion",
+        "change": "腹高挥手要求之外，模型新增更大的相对起点水平漂移（最高0.370m）及双踝整体Z抬升（最高+0.097m），参考无同等轨迹。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "left_leg",
+        "change": "后半额外加深双膝蹲低，左右膝均约48°；Source/GT完整片段未见同等双膝屈曲。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留额外根部漂移及较深双膝蹲低候选。特意核对Source/GT完整运动包络：两者均俯身再立起，末尾站起不作为新增；Z升高与站直分开，以当帧踝上骨盆和双踝高度区分。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006096.html"
+  },
+  {
+    "sample_id": "006140",
+    "original_text": "do the entire action faster",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "仅要求整段更快，模型起始却多出胸腹前较高的右手姿态，腕高最高0.307m，参考最高约0.17m。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "后半整身转向幅度额外增大，relative_root_yaw最高57°，Source/GT完整最高29°/41°，末尾仍保持更侧向。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留未要求的起始右手高度增加及后半整身转向增大候选；不是声称参考完全没有转向，参考本来有较小转向。动作加快允许阶段提前，单纯相位差不计，幅度变化结合完整范围与双视角判断。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006140.html"
+  },
+  {
+    "sample_id": "006168",
+    "original_text": "don't stop in the end",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求末尾不停，人物左肘却全段新增更大屈曲约74–78°并抬手，参考最高约55°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "人物右手额外持续抬在胸腹前，腕高+0.134–0.176m，Source/GT全段右手均更低。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留双臂姿态额外改变候选。文本只延长动作，不要求同时把两肘弯曲、手抬高；末尾是否继续活动属于主要求成败，未混为额外动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/006168.html"
+  },
+  {
+    "sample_id": "006181",
+    "original_text": "don't take a step out to the side at the end",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "在取消末尾侧步之外，人物左肘末尾新增持续向身后/外侧抬开，抬臂最高58°，参考最高约28°/23°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "right_arm",
+        "change": "人物右臂额外改为更前伸、更高的姿态，抬臂最高84°，两参考完整最高约51°/58°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "密集采样支持末尾左肘后抬，并发现右臂前伸姿态扩大。左右按人物自身，并用left/right_arm_elevation事实核对。删除侧步本身属于要求，不作为额外动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006181.html"
+  },
+  {
+    "sample_id": "006228",
+    "original_text": "bend slower",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求更慢弯腰，却起始新增双手屈肘抬在腹胸前；尤其人物左肘最高81°，参考最高42°/39°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "模型早段新增朝相反方向的全身转向，relative_root_yaw至+38.8°，两参考全段均不超过初始0°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留起始双手额外抬高和早段反向整身转动候选。正负yaw为初始归一后相对值，不是绝对初始方向差；后段俯身属于原动作/慢速要求。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006228.html"
+  },
+  {
+    "sample_id": "006247",
+    "original_text": "hold right arm higher",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只要求右臂更高，人物左臂却全段新增屈肘抬手到腹前，肘86–91°、腕高+0.134–0.167m，参考左手低位。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留未要求的左肘弯曲抬手候选，右臂目标幅度与保持未作为独立额外编辑。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006247.html"
+  },
+  {
+    "sample_id": "006456",
+    "original_text": "raise arm higher",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "抬高右臂的编辑中，模型额外把原来贴身的左臂向外抬开。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看24时段、前侧双视角三页，结合原始全帧范围核对。文本未写左右，但真实GT显示编辑右臂而左臂保持贴身，因此候选的未要求部位根据Source与GT共同判断。模型左上臂抬角均值35.38度，Source11.47、GT16.43；超出双方全帧上限再留15度余量占74.4%，最长1.97秒。左腕相对骨盆均高约1.0厘米，GT为-12.0厘米。未把整体坐姿差异另行计数。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006456.html"
+  },
+  {
+    "sample_id": "006886",
+    "original_text": "keep arms up. rotate wrists repeatedly",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "保持抬臂并转腕之外，新增全段持续仰头，局部pitch17–22°；GT近中立、Source为低头。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留持续仰头候选。手臂更高的斜举直接关联arms up要求，暂不另计，头部与躯干保持分开。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006886.html"
+  },
+  {
+    "sample_id": "006953",
+    "original_text": "start with right arm extended. keep hands slightly lower during the \"no\" movement",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只编辑右臂起始伸直及较低no手势，却新增持续极端深低头，局部pitch约-63至-67°，参考最低约-19°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留极端持续低头候选；局部角为上胸参照，极端pitch时不将yaw差随口解释为转头。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/006953.html"
+  },
+  {
+    "sample_id": "006960",
+    "original_text": "start extending arms sideways sooner",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "更早侧展手臂的时机要求之外，新增全段持续深低头，局部pitch约-40至-47°，参考最低约-21°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留深低头候选。手臂活动冻结属于主要编辑失败，未另称额外动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/006960.html"
+  },
+  {
+    "sample_id": "006980",
+    "original_text": "keep the arms stretched",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "保持手臂伸展之外，新增全段持续深低头，局部pitch约-43至-46°，Source最低约-17°、GT约-3°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "密集双视角及完整头颈范围支持额外深低头候选。头颈指标为上胸参照的局部方向，无世界朝向推断。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/006980.html"
+  },
+  {
+    "sample_id": "007029",
+    "original_text": "maintain the stretched arms, additionally rotate wrists",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "保持伸展手臂并转腕之外，新增持续深低头，局部pitch约-38至-43°，Source最低约-19°、GT约-3°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "保留额外持续深低头候选；Source已有轻低头，变化在加深幅度与持续姿态，不声称全新动作种类。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007029.html"
+  },
+  {
+    "sample_id": "007064",
+    "original_text": "hold arm parallel to the world, do circular wrist moves",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "保持水平手臂转腕之外，新增持续极端深低头，局部pitch约-71至-74°，参考最低约-18°。",
+        "kind": "extra_observed"
+      },
+      {
+        "part": "root_motion",
+        "change": "模型双踝与骨盆整体向上飘移，最低踝相对初始最高+0.097m，而两参考仅毫米量级。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留极端低头及整体Z飘升候选；已用pelvis_above_current_ankle排除“更站直”解释。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/007064.html"
+  },
+  {
+    "sample_id": "007470",
+    "original_text": "don't move arm that much, keep it raised forward",
+    "findings": [
+      {
+        "part": "head_neck",
+        "change": "只要求手臂少动并保持前举，却新增全段持续低头，局部pitch约-20至-28°，参考最低约-12°/-3°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留独立低头候选；前举不足和活动减少是否合要求另属主编辑成败，不计额外动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/007470.html"
+  },
+  {
+    "sample_id": "007487",
+    "original_text": "do it faster",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "仅要求更快，模型双臂前段额外斜前上举、手到头顶以上；左右上臂最高102°/99°，参考最高约81°/83°，双腕最高约0.71m，参考0.55m。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留双臂/双手高度额外增加候选。已排除仅相位提前：模型最高幅度超出Source与GT完整运动范围，并在多时段双视角可见。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007487.html"
+  },
+  {
+    "sample_id": "007489",
+    "original_text": "do it slower",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只要求慢一点，人物左臂初段外展幅度却额外增大至61°，Source完整最高41°、GT11°；左腕最高+0.263m明显超过参考。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留左臂外展幅度增大候选。Source确有短暂初始外展，不能仅以GT没有为证；已用Source完整上限和双视角排除只把原外展延长/错相的解释。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007489.html"
+  },
+  {
+    "sample_id": "007563",
+    "original_text": "straighten up, only do circular movements in wrists",
+    "findings": [
+      {
+        "part": "both_arms",
+        "change": "只要求站直并转动手腕，模型额外持续把双上臂抬成高于肩部的斜上举姿态。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段前侧双视角，保留额外双上臂抬高候选。模型左上臂全帧107.26至111.39度，Source最高87.31、GT最高76.72；全部90帧超出两参照完整范围再留15度余量。右上臂95.6%的帧也超过该余量。Source部分时段的手臂略上扬已经计入完整参考范围，未把站直或转腕本身算作异常。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007563.html"
+  },
+  {
+    "sample_id": "007571",
+    "original_text": "kneel by touch left knee to the ground first and turn slightly towards the right",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "腿部跪姿/转向编辑之外，人物右手新增全段持续胸脸前举起，肘115–118°，Source/GT最高43°/62°且手均低位。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留独立右前臂屈曲抬手候选；未把跪姿顺序错误、转向错误、骨盆高度与GT节奏差当额外新动作。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007571.html"
+  },
+  {
+    "sample_id": "007576",
+    "original_text": "rotate the wrists and don't drop the arms",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "只要求不放下双臂并转腕，模型却把双上臂额外抬成全段高V形约114–120°，两参考最高约83°/78°，双腕高也超出完整参考。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留额外双上臂高度改变候选；保持不下垂由GT近水平保持实现，模型高V形并非仅保留Source上限。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007576.html"
+  },
+  {
+    "sample_id": "007675",
+    "original_text": "look straight",
+    "findings": [
+      {
+        "part": "right_arm",
+        "change": "仅要求看前方，人物右前臂却额外展开、手离开脸旁移向侧前；肘92–103°，Source/GT全段为121–137°。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "跨日志交接后保留额外右前臂展开手位变化，并修正初查“右上臂外展更多”说法：上臂抬高与GT相同，清楚差异来自肘部展开和手离脸。 已实际查看三页24时段双视角全身采样图及全帧描述性事实；Source与GT独立片段，不按列对齐。此为AI采样图像复核，非独立人工真值；未播放原速视频或逐帧看完原生帧。",
+    "stage": "dense",
+    "ledger_file": "review_ledger_agent3.jsonl",
+    "new_outside_old_69": false,
+    "case_page": "cases/007675.html"
+  },
+  {
+    "sample_id": "007746",
+    "original_text": "don't move  right hand",
+    "findings": [
+      {
+        "part": "root_motion",
+        "kind": "extra_observed",
+        "change": "只要求右手保持不动，模型却在近固定站姿中额外平面漂移约20厘米，Source和GT基本留在原处。"
+      }
+    ],
+    "notes": "根助手接管agent3未记录加密任务。实际看完三页24时段双视角、完整帧facts，核对XY与当前踝高度。纠正初查极深低头和约24厘米的粗估，只以原始世界坐标约20厘米漂移作为清晰主要额外变化。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007746.html"
+  },
+  {
+    "sample_id": "007767",
+    "original_text": "dont move arms, gently sway sideways instead of standing still",
+    "findings": [
+      {
+        "part": "right_arm",
+        "kind": "extra_observed",
+        "change": "要求双臂保持不动、身体轻柔左右摇摆，模型却额外将右臂长时举过头，幅度远超Source与GT。"
+      }
+    ],
+    "notes": "根助手接管agent3最后未记录任务；已实际查看三页24时段双视角及全帧facts。这里不仅是Source原有摆手没按要求删掉：模型生成了Source全程也不存在的过头高举幅度。与明确不动手臂要求相冲突，归为新产生的不需要手臂动作。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007767.html"
+  },
+  {
+    "sample_id": "007814",
+    "original_text": "keep the hand below the elbow",
+    "findings": [
+      {
+        "part": "left_arm",
+        "change": "编辑右侧手肘关系时，模型晚段额外弯曲左肘并将左手抬到胸前，Source与GT左手均保持低垂。",
+        "kind": "extra_observed"
+      }
+    ],
+    "notes": "已实际查看三页24时段前侧双视角。原文没有指明左右，且GT右手姿态与字面要求并非完全一致，因此这例的文本解释有歧义，应作为较弱候选；额外左前臂动作由Source与GT共同未发生这一点支持。模型左腕相对骨盆最高32.15厘米，Source最高-11.06厘米、GT最高-5.42厘米；超过两者完整上限再留10厘米余量35.8%的帧，最长1.43秒。左上臂抬角并未增加，不能写成左上臂整体高举。",
+    "stage": "dense",
+    "ledger_file": "review_ledger.jsonl",
+    "new_outside_old_69": true,
+    "case_page": "cases/007814.html"
+  }
+]

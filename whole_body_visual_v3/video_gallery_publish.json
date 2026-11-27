@@ -1,0 +1,18 @@
+{
+  "cases": 166,
+  "videos": 166,
+  "new_outside_old_69": 129,
+  "main_entry": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\index.html",
+  "single_current_version": true,
+  "historical_presentations_removed": true,
+  "screenshot_review_sections_in_result_pages": false,
+  "gallery_layout": "Four-column case list, videos only on detail pages",
+  "columns": [
+    "案例 mesh",
+    "样本编号",
+    "文本要求编辑涉及的运动属性",
+    "额外编辑涉及的运动属性"
+  ],
+  "attribute_labels": "Fixed 22 metric names with explicit uncovered semantics; no new numerical measurements",
+  "annotations": "Source, GT and model share identical red anatomical observation regions"
+}

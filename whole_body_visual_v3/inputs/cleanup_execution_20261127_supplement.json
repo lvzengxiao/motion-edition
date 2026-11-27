@@ -1,0 +1,39 @@
+{
+  "started_utc": "2026-11-27T08:35:56.0337895Z",
+  "policy": "Windows Recycle Bin only",
+  "plan_sha256": "D7A9C5C56E360C3AF01DD538E48E6A1FD81450781D99FC3EA7E9D32FA5A6BE7F",
+  "completed": true,
+  "items": [
+    {
+      "path": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\MotionFix_report_single_file.html",
+      "recycled": true,
+      "bytes": 99057233,
+      "files": 1
+    },
+    {
+      "path": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\case_list_browser_validation.json",
+      "recycled": true,
+      "bytes": 1365,
+      "files": 1
+    },
+    {
+      "path": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\case_list_qa_desktop.png",
+      "recycled": true,
+      "bytes": 188704,
+      "files": 1
+    },
+    {
+      "path": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\case_list_qa_mobile.png",
+      "recycled": true,
+      "bytes": 102032,
+      "files": 1
+    },
+    {
+      "path": "E:\\human edition\\MotionFix\\motionfix-main\\experiments_spurious\\paired_gt_v1\\whole_body_visual_v3\\case_list_qa_video.png",
+      "recycled": true,
+      "bytes": 413687,
+      "files": 1
+    }
+  ],
+  "completed_utc": "2026-11-27T08:36:01.7671260Z"
+}

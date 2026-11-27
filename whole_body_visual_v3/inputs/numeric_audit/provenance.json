@@ -1,0 +1,15 @@
+{
+  "data_mode": "raw_recomputation",
+  "data_file": "E:\\human edition\\MotionFix\\motionfix-main\\data\\motionfix-dataset\\motionfix_test.pth.tar",
+  "data_sha256": "a9cdebad40a1651c6ed7d25f147476f06055c92aa283f565664612475269c7f4",
+  "text_review_sha256": "961fc5682e3cf5c5eeb59dd0cfcd3971e520bd49e81620f2b94658ab37245485",
+  "audit_code_sha256": "77328ae5a05d842fb8c10cd2b9421dae059a5712aacef36893e8326c8997a786",
+  "attribute_review_notes_sha256": "8973b106a700fbca31f2e9106dc1a0dc33c12449adaa3d87799e088fad70208d",
+  "source_tables": {
+    "experiments_spurious\\metrics\\official_official.csv": "7498f1ac12e1b093f45aeead1092b816ed6eaad349dcc6934c4418848c513915",
+    "experiments_spurious\\metrics\\attributes.csv": "e6866b9afc28b4f84c2e276b80b545ba59d008a2b1ea15741aa6ed3542c59225",
+    "experiments_spurious\\manifests\\annotation_manifest.csv": "2179818bf6968ba39f72229a805ad9b4bc8357220db94f1f17012f3d558b8a47",
+    "experiments_spurious\\paired_gt_v1\\full_curve_attribute_audit.csv": "f9c6e26a9148c5af7cdf924feb135f2d53d5aa68b4ed216258eaf343bdc89f5e"
+  },
+  "prediction_file_count": 1013
+}

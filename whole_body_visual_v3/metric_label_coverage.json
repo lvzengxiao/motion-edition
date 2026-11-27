@@ -1,0 +1,10 @@
+{
+  "cases": 166,
+  "vocabulary_size": 22,
+  "new_measurements_computed": false,
+  "semantic_or_candidate_verdicts_changed": false,
+  "requested_without_direct_metric": 93,
+  "requested_with_uncovered_semantics": 140,
+  "extra_without_direct_metric": 7,
+  "extra_with_uncovered_semantics": 36
+}

@@ -1,0 +1,12 @@
+{
+  "predictions": {
+    "count": 1013,
+    "archive_bytes": 112618468,
+    "sha256": "13a7e2034c323f75b09b18920354fca3b78e5017ffe667cdc30f4a1353f1fae9"
+  },
+  "test_payload": {
+    "bytes": 109126119,
+    "sha256": "a9cdebad40a1651c6ed7d25f147476f06055c92aa283f565664612475269c7f4"
+  },
+  "source": "Existing original-text official-model reproduction, no new inference or training"
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "metric_id": "left_arm_elevation",
+    "label": "左上臂抬高角度"
+  },
+  {
+    "metric_id": "right_arm_elevation",
+    "label": "右上臂抬高角度"
+  },
+  {
+    "metric_id": "left_elbow_flexion",
+    "label": "左肘弯曲角度"
+  },
+  {
+    "metric_id": "right_elbow_flexion",
+    "label": "右肘弯曲角度"
+  },
+  {
+    "metric_id": "head_yaw",
+    "label": "头部左右转动角度"
+  },
+  {
+    "metric_id": "head_pitch",
+    "label": "头部俯仰角度"
+  },
+  {
+    "metric_id": "torso_tilt",
+    "label": "躯干整体倾斜角度"
+  },
+  {
+    "metric_id": "left_knee_flexion",
+    "label": "左膝弯曲角度"
+  },
+  {
+    "metric_id": "right_knee_flexion",
+    "label": "右膝弯曲角度"
+  },
+  {
+    "metric_id": "feet_width_m",
+    "label": "双脚横向投影间距"
+  },
+  {
+    "metric_id": "wrist_distance_m",
+    "label": "双手腕间距"
+  },
+  {
+    "metric_id": "root_speed",
+    "label": "根节点移动速度"
+  },
+  {
+    "metric_id": "left_wrist_height_m",
+    "label": "左腕相对骨盆高度"
+  },
+  {
+    "metric_id": "right_wrist_height_m",
+    "label": "右腕相对骨盆高度"
+  },
+  {
+    "metric_id": "lower_of_both_wrists_height_m",
+    "label": "两腕中较低者相对骨盆高度"
+  },
+  {
+    "metric_id": "pelvis_floor_height_m",
+    "label": "骨盆相对整个片段最低脚踝的高度"
+  },
+  {
+    "metric_id": "pelvis_above_current_ankle_m",
+    "label": "骨盆相对当前帧最低脚踝的高度"
+  },
+  {
+    "metric_id": "lowest_ankle_relative_initial_m",
+    "label": "最低脚踝相对初始位置的高度变化"
+  },
+  {
+    "metric_id": "root_horizontal_displacement_m",
+    "label": "相对起点的水平位移"
+  },
+  {
+    "metric_id": "feet_actual_horizontal_m",
+    "label": "双脚实际水平距离"
+  },
+  {
+    "metric_id": "relative_root_yaw_deg",
+    "label": "相对初始朝向的整体转身角度"
+  },
+  {
+    "metric_id": "trunk_lateral_tilt_deg",
+    "label": "躯干左右侧倾角度"
+  }
+]

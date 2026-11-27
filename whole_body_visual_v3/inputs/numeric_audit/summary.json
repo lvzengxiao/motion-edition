@@ -1,0 +1,76 @@
+{
+  "scope": "Original-text official seed101 outputs; unexpected-edit statistics only",
+  "original_test_samples": 1013,
+  "attributes_per_sample": 12,
+  "attribute_checks": 12156,
+  "all_ids_checked": true,
+  "raw_identity_rechecked": true,
+  "numeric_candidate_outputs": 259,
+  "numeric_candidate_records": 358,
+  "assistant_text_reviewed_outputs": 259,
+  "assistant_text_reviewed_geometric_records": 358,
+  "missing_semantic_reviews": 0,
+  "independent_human_reviews": 0,
+  "unexpected_candidate_outputs": 69,
+  "unexpected_candidate_records": 88,
+  "strong_outputs": 50,
+  "strong_records": 60,
+  "previous_outputs": 40,
+  "added_outputs": 32,
+  "previous_retained_outputs": 37,
+  "previous_reclassified_outputs": [
+    "003374",
+    "004042",
+    "004284"
+  ],
+  "hip_reference_rejected_outputs": [
+    "002403",
+    "003827",
+    "004042"
+  ],
+  "sample_status_counts": {
+    "not_flagged": 753,
+    "ambiguous": 113,
+    "requested": 75,
+    "strong": 50,
+    "candidate": 19,
+    "measurement_review": 2,
+    "coordinate_review": 1
+  },
+  "attribute_status_counts": {
+    "GT_changed": 7617,
+    "not_flagged": 4179,
+    "ambiguous": 142,
+    "requested": 125,
+    "strong": 60,
+    "candidate": 28,
+    "measurement_review": 3,
+    "coordinate_review": 2
+  },
+  "candidate_counts_by_attribute": {
+    "feet_width_m": 22,
+    "head_pitch": 14,
+    "right_elbow_flexion": 11,
+    "left_elbow_flexion": 11,
+    "head_yaw": 10,
+    "wrist_distance_m": 5,
+    "right_knee_flexion": 4,
+    "left_knee_flexion": 4,
+    "right_arm_elevation": 3,
+    "left_arm_elevation": 2,
+    "torso_tilt": 2
+  },
+  "max_difference_from_previous_curve_values": 2.842170943040401e-14,
+  "inference_seeds": [
+    101
+  ],
+  "new_inference_performed": false,
+  "limitations": [
+    "Assistant text review is not independent human review.",
+    "W1 and quantiles do not establish temporal equivalence; source/GT clips are not frame-aligned.",
+    "Strong tier additionally requires near-static Source/GT and a persistent directional model change.",
+    "No primary-edit-completion requirement; failures and collateral changes may coexist.",
+    "Only these 12 physical attributes are covered; not every possible motion defect.",
+    "One archived generation per sample; no stochastic repeatability or training-cause claim."
+  ]
+}

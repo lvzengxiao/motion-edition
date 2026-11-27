@@ -1,0 +1,29 @@
+{
+  "query": "generated",
+  "gallery": "real paired target",
+  "full_test": {
+    "m2m/R01": 14.313919052319841,
+    "m2m/R02": 23.790720631786773,
+    "m2m/R03": 30.60217176702863,
+    "m2m/R05": 39.09180651530109,
+    "m2m/R10": 52.81342546890424,
+    "m2m/MedR": 9.0,
+    "m2m/AvgR": 54.1974333662389,
+    "m2m/len": 1013.0
+  },
+  "gallery32": {
+    "m2m/R01": 62.903225806451616,
+    "m2m/R02": 76.61290322580645,
+    "m2m/R03": 82.86290322580645,
+    "m2m/R05": 89.11290322580645,
+    "m2m/R10": 95.26209677419355,
+    "m2m/MedR": 1.0483870967741935,
+    "m2m/AvgR": 2.6441532258064515,
+    "m2m/len": 32.0
+  },
+  "full_sample_n": 1013,
+  "gallery32_sample_n": 992,
+  "gallery32_batch_seed": 0,
+  "tie_policy": "Repository all_contrastive_metrics_mot2mot averaging, unchanged",
+  "interpretation": "Existing official-model baseline only; no new method or improvement has been evaluated"
+}
