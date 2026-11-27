@@ -1,0 +1,6 @@
+{
+  "expected_test_samples": 1013,
+  "rendered_samples": 1013,
+  "visually_reviewed_samples": "Read review_ledger.jsonl; never inferred from rendering",
+  "sampled_frames_per_clip": 8
+}
